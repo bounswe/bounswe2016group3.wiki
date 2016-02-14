@@ -21,7 +21,7 @@
 
  
 **Action Items:**
-  *	Filling the doodle until 13/02/16, Saturday-8:00pm.
+  *	Filling the doodle until 8:00pm,13/02/16, Saturday.
   *	Research:
 	*  Subject: Slack app notification for GitHub
 	*  Due Date: 8:00pm, 14/02/16, Sunday
