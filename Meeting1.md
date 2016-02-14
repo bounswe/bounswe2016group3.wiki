@@ -27,7 +27,7 @@
 	*  Due Date: 8:00pm, 14/02/16, Sunday
 	*  Assigned to: Safa 
   *	Research:
-	*  Subject: GitHub & wiki page features 
+	*  Subject: GitHub, git versioning system and wiki page features 
 	*  Due Date: 8:00pm, 14/02/16, Sunday
 	*  Assigned to: Every team member	
 
