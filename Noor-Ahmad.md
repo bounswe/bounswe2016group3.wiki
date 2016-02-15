@@ -1,4 +1,4 @@
-![](/Users/noorahmad/Downloads/noor.jpg)
+![NA](/Users/noorahmad/Desktop/noor.jpg)
 #Personal Information#
 I am a senior Computer engineering student at Bogazici University.   
  
