@@ -1,5 +1,5 @@
-#####Hi all,
-My name is Ekrem. I am 3rd year undergraduate student at Bogazici University.
+#####About me
+Hi, my name is Ekrem. I am 3rd year undergraduate student at Bogazici University.
 
 **Contact info:** 
 
