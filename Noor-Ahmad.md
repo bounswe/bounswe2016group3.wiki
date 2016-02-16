@@ -1,4 +1,4 @@
-![](http://tinypic.com/r/14ub7fo/9)
+![](http://oi66.tinypic.com/256xqv9.jpg)
 ###Personal Information#
 I am a senior Computer engineering student at Bogazici University.   
  
