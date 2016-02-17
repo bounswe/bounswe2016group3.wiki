@@ -1,7 +1,7 @@
 # Team Members: #
  
  * [Noor Ahmad] (Noor Ahmad)
- * [Safa Andaç](Safa)
+ * [Safa Andaç](Safa Andac)
  * [Behiye Avcı](Behiye)
  * [Sinem Dalkılıç](Sinem)
  * [Ekrem Öztürk](Ekrem)
