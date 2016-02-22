@@ -20,7 +20,7 @@
 
 **Action Items:**
   
-  * Every team member shall open an issue for the following assignments.
+  * Every team assigned(two members) shall open an issue for the following assignments.
   * Every team member shall add more about themselves to personal pages.
 
   * Research:
