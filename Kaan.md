@@ -18,4 +18,4 @@ Hobbies and Interests:
 * Board member of Boğaziçi University Gastronomy Club
 * Economics, Politics, Travelling, Gastronomy
 
-`linkedin.com/in/kuzdogan`
+[LinkedIn Profile](http://linkedin.com/in/kuzdogan)
