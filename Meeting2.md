@@ -24,7 +24,7 @@
   * Every team member shall add more about themselves to personal pages.
 
   * Research:
-   *  Subject: Watch all videos and explore new videos,articles etc.
+   *  Subject: Watch all videos, comment about them on Github and explore new videos,articles etc.
    *  Due Date: 12:00am, 23/02/16, Tuesday
    *  Assigned to: Every team member
 
