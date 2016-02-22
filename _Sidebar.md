@@ -16,5 +16,5 @@
 
 #Documentations: #
 
-* [Scrum: An Agile Software Development Methodology](Scrum)
-* [Patrick Lencioni: Five Dysfunctions Of a Team](Team)
+* [Scrum: An Agile Software Development Methodology](Scrum: An Agile Software Development Methodology)
+* [Patrick Lencioni: Five Dysfunctions Of a Team](Patrick Lencioni: Five Dysfunctions Of a Team)
