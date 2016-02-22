@@ -6,7 +6,7 @@ Senior computer engineering student at Bogazici University. I also attended to e
 
 + Android Developer at Solid ICT (December 2015 - current)
 + R&D Engineering Intern at Arçelik A.Ş. (August 2015- September 2015)
-+ Software Q&A Engineering Intern (July 2014 - September 2014) 
++ Software Q&A Engineering Intern at sahibinden.com (July 2014 - September 2014) 
 
 **Programming Languages**
 + Java
