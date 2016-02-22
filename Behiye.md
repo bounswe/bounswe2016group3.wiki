@@ -1,6 +1,6 @@
 **About**
 
-Senior computer engineering student at Bogazici University. I also attended to erasmus programme at Utrechte Universty Game and Media Technology Master Programme (Feb 2015-July 2015).
+Senior computer engineering student at Bogazici University. I also attended to erasmus programme at Utrecht Universty, Game and Media Technology Master Programme (Feb 2015-July 2015).
 
 **Experience**
 
