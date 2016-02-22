@@ -1,4 +1,4 @@
-# Patrick Lencioni: Five Dysfunctions Of a Team
+# Patrick Lencioni: Five Dysfunctions Of A Team
 
 ![](http://christophercummings.com/images/misc/books/lenc-team-model.jpg)
 
