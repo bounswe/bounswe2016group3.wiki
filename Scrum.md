@@ -31,8 +31,8 @@ The Scrum Master acts as a facilitator for the Product Owner and the team. The S
  
 * *"Burn-down Chart"* is graphical representation of remaining work for a particular sprint versus time. The remaining work of a burn-down chart goes toward to zero. For this reason, the slope of the graph (burn-down velocity) can be calculated easily and burn-down velocity gives information about following concepts:
 
-+ Average productivity for each day
-+ Estimated completion day of sprint  
+1. Average productivity for each day
+2. Estimated completion day of sprint 
 
 #### _Daily Scrums_ ####
 After Sprint Planning, all team members working on sprint backlog meet every day for Daily Scrum. This meeting is kept short and every team member tries to answer the following questions during the meeting: 
