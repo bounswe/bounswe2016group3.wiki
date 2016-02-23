@@ -15,10 +15,10 @@ The Product Owner should be a person with vision, authority, and availability. T
 * **Scrum Master**:
 The Scrum Master acts as a facilitator for the Product Owner and the team. The Scrum Master does not manage the team. The Scrum Master works to remove any impediments that are obstructing the team from achieving its sprint goals. This helps the team remain creative and productive while making sure its successes are visible to the Product Owner.
 * **Team**:
-    * Developers: The development team is responsible for self organizing to complete work.Each sprint, the team is responsible for determining how it will accomplish the work to be completed. The team has autonomy and responsibility to meet the goals of the sprint.
-    * Testers
-    * Customers
-    * Executives
+    * **Developers:** The development team is responsible for self organizing to complete work.Each sprint, the team is responsible for determining how it will accomplish the work to be completed. The team has autonomy and responsibility to meet the goals of the sprint.
+    * **Testers**
+    * **Customers**
+    * **Executives**
 
 ### Workflow ###
 ***
@@ -31,8 +31,8 @@ The Scrum Master acts as a facilitator for the Product Owner and the team. The S
  
 * *"Burn-down Chart"* is graphical representation of remaining work for a particular sprint versus time. The remaining work of a burn-down chart goes toward to zero. For this reason, the slope of the graph (burn-down velocity) can be calculated easily and burn-down velocity gives information about following concepts:
 
-1. Average productivity for each day
-2. Estimated completion day of sprint 
+    1. Average productivity for each day
+    2. Estimated completion day of sprint 
 
 #### _Daily Scrums_ ####
 After Sprint Planning, all team members working on sprint backlog meet every day for Daily Scrum. This meeting is kept short and every team member tries to answer the following questions during the meeting: 
