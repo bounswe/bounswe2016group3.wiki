@@ -23,3 +23,4 @@
 * [The Puzzle Of motivation](The Puzzle Of Motivation)
 * [Communication](Communication)
 * [Good and Bad Practices](Good and Bad Practices)
+* [Kaizen and 5S](Kaizen-and-5S)
