@@ -40,6 +40,9 @@ After Sprint Planning, all team members working on sprint backlog meet every day
 
 #### _Burn-down Chart_ ####
 
+Progress on a Scrum project can be tracked by means of a release burndown chart. The ScrumMaster should update the release burndown chart at the end of each sprint.
+
+The horizontal axis of the sprint burndown chart shows the sprints; the vertical axis shows the amount of work remaining at the start of each sprint. Work remaining can be shown in whatever unit the team prefers -- story points, ideal days, team days and so on.
 
 ### References ###
 ***
