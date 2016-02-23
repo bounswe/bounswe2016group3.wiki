@@ -41,9 +41,6 @@ After Sprint Planning, all team members working on sprint backlog meet every day
 + What will I do today to help the Team meet the Sprint Goal?
 + Do I see any impediment that prevents me or the Team from meeting the Sprint Goal?
 
-#### _Burn-down Chart_ ####
-
-
 ### References ###
 ***
 
