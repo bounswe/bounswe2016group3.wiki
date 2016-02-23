@@ -11,3 +11,7 @@ Modern psychology is leaning more towards intrinsic motivators – the desire to
 
 *** 
 Dan’s talk focuses on autonomy. Management is an example that improves compliance, but decreases autonomy for most workers. Modern approaches can increase autonomy – giving people a personal project. Atlassian for example is a software company that makes engineers take a day off their normal work to develop whatever they want – as long as it is unrelated to their normal work and they deliver something by the end of the day. This approach was so successful that they adopted Google’s famous approach, which lets people allocate 20% of their time to personal projects. Around half of Google’s new products come from engineer’s personal projects.
+  
+Dan’s ultimate example was Microsoft Encarta vs Wikipedia. Encarta was build by well paid professionals and managers, incentivized with standard extrinsic motivators. Wikipedia was built by unpaid (autonomous) volunteers for fun, and because they believed in the project. In 1999 no economist would have tipped that Encarta’s model would be overtaken by Wikipedia’s, but it has.
+
+If we get past the simplistic ‘carrots vs sticks’ ideology, and allow people to be more motivated by autonomy, mastery and purpose, we can make our businesses stronger and maybe change the world.
