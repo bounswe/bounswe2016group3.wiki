@@ -26,6 +26,7 @@ The development team is responsible for self organizing to complete work.Each sp
 ***
 
 ####  _Sprint Backlog_ ####
+It is a record of a list of requirements which need to be developed and function during a sprint. These requirements do not change during the sprint. Through the sprint process if desired to add additional requirements, these new requirements are incorporated into product backlog. If a task in the sprint list encounters a problem that can not be solved,immediately sprint is cancelled and a new sprint is created.
 
 #### _Burn-down Chart_ ####
 
