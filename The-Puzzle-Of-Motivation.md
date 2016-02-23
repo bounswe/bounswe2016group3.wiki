@@ -4,6 +4,6 @@ Extrinsic motivators do however work well for ’20th century tasks’ – with 
 
 Modern psychology is leaning more towards intrinsic motivators – the desire to do more for personal reasons. In the business setting it revolves around
 
-autonomy – the desire to direct our own lives
-mastery – the urge to get better, or develop skills
-and purpose – the need to do what we do for reasons bigger than ourselves.
+* autonomy – the desire to direct our own lives
+* mastery – the urge to get better, or develop skills
+* and purpose – the need to do what we do for reasons bigger than ourselves.
