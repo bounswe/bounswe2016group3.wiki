@@ -14,6 +14,9 @@ SDLC is a well-organized sequence of stages in software engineering to develop t
 * Disposition
 
 ##Waterfall Model ##
+Waterfall model is the earliest SDLC model. According to this model, each phase must be completed before next phase starts. In this way, this model do not have any overlaps between phases. 
+
+![](http://www.tutorialspoint.com/sdlc/images/sdlc_waterfall_model.jpg) 
 
 ##Iterative Model ##
 
