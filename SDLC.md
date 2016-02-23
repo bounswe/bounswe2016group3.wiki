@@ -49,11 +49,16 @@ Waterfall model is the earliest SDLC model. According to this model, each phase 
 * Does not follow any process
 
 ##Agile Model##
+* Focuses on customer satisfaction.
 * According to this model, every project is approached differently.
-* A list of feature is delivered within certain time for releases.
-* After each release, delivered features increase. Final build holds all required features.
+* A list of feature is released within certain amount of time.
+* After each release, delivered features increase. Final build holds all required features. (iterative)
+
+![](http://www.allaboutagile.com/wp-content/uploads/2011/05/agile-development-cycle.jpg)
 
 ## References & Further Readings ##
 * Sums up the basic concepts: https://techazzist.files.wordpress.com/2012/05/sdlc-big.jpg
 * Waterfall model advantages & disadvantages: http://istqbexamcertification.com/what-is-waterfall-model-advantages-disadvantages-and-when-to-use-it/
 * Spiral model details: http://www.tutorialspoint.com/sdlc/sdlc_spiral_model.htm
+* Agile model: http://www.tutorialspoint.com/sdlc/sdlc_agile_model.htm
+               http://www.allaboutagile.com/agile-development-cycle/
