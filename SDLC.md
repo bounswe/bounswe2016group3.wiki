@@ -14,9 +14,13 @@ SDLC is a well-organized sequence of stages in software engineering to develop t
 * Disposition
 
 ##Waterfall Model ##
-Waterfall model is the earliest SDLC model. According to this model, each phase must be completed before next phase starts. In this way, this model do not have any overlaps between phases. 
+Waterfall model is the earliest SDLC model. According to this model, each phase must be completed before next phase starts. For this reason, this model do not have any overlaps between phases. 
 
 ![](http://www.tutorialspoint.com/sdlc/images/sdlc_waterfall_model.jpg) 
+
+#Advantages:# It is easy and simple to use and understand. Stages can be clearly defined. For this reason, it is easy to manage process of each phase.
+
+#Disadvantages:# It has high amount of risk because it is hard to go back when application is in an advanced stage like testing due to insufficient revision and reflection. 
 
 ##Iterative Model ##
 
