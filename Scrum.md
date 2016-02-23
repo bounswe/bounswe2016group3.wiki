@@ -1,7 +1,12 @@
 
 ### The Backlog System ###
 ***
+The product backlog is a feature list which has the description of desired functionalities determined by the end user. The product owner and scrum team prioritize backlogs. A scrum backlog has the following different types of items:
 
++ Features
++ Bugs
++ Technical work
++ Knowledge acquisition
 
 ### The Scrum Team ###
 ***
