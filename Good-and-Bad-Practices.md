@@ -45,3 +45,36 @@ Establish an enforceable change control mechanism where
 Change requests are prioritized
 Impact of the change request is assessed
 Plan put in place to introduce change in a particular iteration
+
+# Disadvantages of Teamwork
+
+### 1. Delays
+
+When generating new ideas, the team will have to discuss them. This requires a meeting.
+The meeting should have a purpose and a goal so that it is efficient and not waste the time of team members.
+Unfortunately, team meetings can often become social gathering, if not managed properly. It causes delays.
+
+### 2. Conflict
+
+After forming a team, conflict is a common result.
+Cognitive conflict results from problems related to differences of opinion.
+Affective conflict results from personal differences between the team members.
+Latter is more destructive, resulting in arguments, hostility and resentment.
+
+### 3. Decision Process
+
+One person can make decisions more quickly than a team.
+The needs input from several people can prolong the decision-making process and complicate making even the simplest decisions.
+Consensus can become part of the team’s culture. This can stifle creativity and innovation.
+
+### 4. Productivity
+
+Productivity may diminish because of several reasons. 
+A period of adjustment may occur after forming new teams. 
+The adjustment may require training and can slow down productivity. 
+Members of a team may not participate equally. 
+A member of a team is given to a part of the task to complete and may not complete in the required time because of his/her unwillingness.
+It is difficult to identify the weak performers and address the problems accordingly. 
+Many teams are not conducive to using imagination and restrain individuals who do not work well within a team.
+Some people prefer to work on their own.
+
