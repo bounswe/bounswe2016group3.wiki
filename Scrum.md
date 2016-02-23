@@ -26,6 +26,11 @@ The development team is responsible for self organizing to complete work.Each sp
 * Team starts with a 'Product Backlog' which is a list of requirements that the team sustains for a feasible product.
 
 #### _Daily Scrums_ ####
+After Sprint Planning, all team members working on sprint backlog meet every day for Daily Scrum. This meeting is kept short and every team member tries to answer the following questions during the meeting: 
+
++ What did I do yesterday that helped the Team meet the Sprint Goal? 
++ What will I do today to help the Team meet the Sprint Goal?
++ Do I see any impediment that prevents me or the Team from meeting the Sprint Goal?
 
 ### Artifacts ###
 ***
@@ -42,3 +47,4 @@ It is a record of a list of requirements which need to be developed and function
 * "Scrum of scrums": https://www.mountaingoatsoftware.com/agile/scrum/team
 * "Product Backlog": http://www.scrumhub.com/breaking-down-your-scrum-backlog/
 * "Scrum Product Backlog": https://www.mountaingoatsoftware.com/agile/scrum/product-backlog
+* "Daily Scrum": https://www.scruminc.com/daily-scrum/
