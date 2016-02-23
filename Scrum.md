@@ -41,3 +41,4 @@ It is a record of a list of requirements which need to be developed and function
 
 * "Scrum of scrums": https://www.mountaingoatsoftware.com/agile/scrum/team
 * "Product Backlog": http://www.scrumhub.com/breaking-down-your-scrum-backlog/
+* "Scrum Product Backlog": https://www.mountaingoatsoftware.com/agile/scrum/product-backlog
