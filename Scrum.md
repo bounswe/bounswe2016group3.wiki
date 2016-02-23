@@ -29,7 +29,10 @@ The Scrum Master acts as a facilitator for the Product Owner and the team. The S
 
 * Sprints are short duration milestones for teams to reach ship-ready state. Sprint ranges from 2 days to 20 days. *"Sprint Backlog"* is a record of a list of requirements which need to be developed and function during a sprint. These requirements do not change during the sprint. Through the sprint process if desired to add additional requirements, these new requirements are incorporated into product backlog. If a task in the sprint list encounters a problem that can not be solved,immediately sprint is cancelled and a new sprint is created.
  
-* 
+* *"Burn-down Chart"* is graphical representation of remaining work for a particular sprint versus time. The remaining work of a burn-down chart goes toward to zero. For this reason, the slope of the graph (burn-down velocity) can be calculated easily and burn-down velocity gives information about following concepts:
+
++ Average productivity for each day
++ Estimated completion day of sprint  
 
 #### _Daily Scrums_ ####
 After Sprint Planning, all team members working on sprint backlog meet every day for Daily Scrum. This meeting is kept short and every team member tries to answer the following questions during the meeting: 
@@ -40,9 +43,6 @@ After Sprint Planning, all team members working on sprint backlog meet every day
 
 #### _Burn-down Chart_ ####
 
-Progress on a Scrum project can be tracked by means of a release burndown chart. The ScrumMaster should update the release burndown chart at the end of each sprint.
-
-The horizontal axis of the sprint burndown chart shows the sprints; the vertical axis shows the amount of work remaining at the start of each sprint. Work remaining can be shown in whatever unit the team prefers -- story points, ideal days, team days and so on.
 
 ### References ###
 ***
@@ -51,3 +51,4 @@ The horizontal axis of the sprint burndown chart shows the sprints; the vertical
 * "Product Backlog": http://www.scrumhub.com/breaking-down-your-scrum-backlog/
 * "Scrum Product Backlog": https://www.mountaingoatsoftware.com/agile/scrum/product-backlog
 * "Daily Scrum": https://www.scruminc.com/daily-scrum/
+* "Release Backlog": http://www.scrumhub.com/scrum-guide/release-backlog/
