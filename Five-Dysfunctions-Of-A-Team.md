@@ -9,4 +9,5 @@
 
 ## Further Resources & Readings ##
 
-* The power of vulnerability (An interesting TedTalk about vulnerability): https://www.youtube.com/watch?v=iCvmsMzlF7o
+* The power of vulnerability (An interesting TED Talk about vulnerability): https://www.youtube.com/watch?v=iCvmsMzlF7o
+* 
