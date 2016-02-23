@@ -14,6 +14,7 @@ SDLC is a well-organized sequence of stages in software engineering to develop t
 * Disposition
 
 ##Waterfall Model ##
+
 Waterfall model is the earliest SDLC model. According to this model, each phase must be completed before next phase starts. For this reason, this model do not have any overlaps between phases. 
 
 ![](http://www.tutorialspoint.com/sdlc/images/sdlc_waterfall_model.jpg) 
@@ -24,7 +25,16 @@ Waterfall model is the earliest SDLC model. According to this model, each phase 
 
 ##Iterative Model ##
 
+* Starts with simple implementation of requirements.
+* After implementing simple requirements, reviews completed part to determine further requirements.
+* Evolves each version iteratively using the steps explained above until reaching complete system which is ready to deployment.
+
 ##Spiral Model ##
+
+* Combination of waterfall model and iterative model. 
+* It provides incremental refinements around the spiral.
+
+![](http://www.tutorialspoint.com/sdlc/images/sdlc_spiral_model.jpg)
 
 ##V Model ##
 
@@ -38,6 +48,12 @@ Waterfall model is the earliest SDLC model. According to this model, each phase 
 * Requires little planning, lots of programming and lots of funds
 * Does not follow any process
 
+##Agile Model##
+* According to this model, every project is approached differently.
+* A list of feature is delivered within certain time for releases.
+* After each release, delivered features increase. Final build holds all required features.
+
 ## References & Further Readings ##
 * Sums up the basic concepts: https://techazzist.files.wordpress.com/2012/05/sdlc-big.jpg
 * Waterfall model advantages & disadvantages: http://istqbexamcertification.com/what-is-waterfall-model-advantages-disadvantages-and-when-to-use-it/
+* Spiral model details: http://www.tutorialspoint.com/sdlc/sdlc_spiral_model.htm
