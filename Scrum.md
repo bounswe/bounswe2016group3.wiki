@@ -34,6 +34,8 @@ The Scrum Master acts as a facilitator for the Product Owner and the team. The S
     1. Average productivity for each day
     2. Estimated completion day of sprint 
 
+In this way, a team can easily measure their completed work and whether they will finish given release on time or not.
+
 #### _Daily Scrums_ ####
 After Sprint Planning, all team members working on sprint backlog meet every day for Daily Scrum. This meeting is kept short and every team member tries to answer the following questions during the meeting: 
 
