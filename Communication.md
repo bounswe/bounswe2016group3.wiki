@@ -1,7 +1,7 @@
 # Tips on having better conversations
 
 * Listen! Do not text, check twitter. Multitasking kills the conversation.
-* Be present. A dumb mistake that you made 5 years ago is not important than your the conversation.
+* Be present. A dumb mistake that you made 5 years ago is not important than the conversation.
 * Be brief and clear. Avoid complex explanations. Insignificant details bore your colleague and even cause him to miss crucial points.
 * Unless it is important, do not rephrase.  
 * If you do not know, say it.
