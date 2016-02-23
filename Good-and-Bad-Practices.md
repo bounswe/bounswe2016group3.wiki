@@ -78,3 +78,6 @@
 + Many teams are not conducive to using imagination and restrain individuals who do not work well within a team.
 + Some people prefer to work on their own.
 
+## References ##
++ http://www.slideshare.net/shannielmorgan/advantages-and-disadvantages-of-teamwork
++ http://smallbusiness.chron.com/disadvantages-teams-organization-20531.html
