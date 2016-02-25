@@ -1,1 +1,0 @@
-Hi, I'm an undergraduate student in Computer Engineer at Bogazici University.
