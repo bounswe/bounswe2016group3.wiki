@@ -15,7 +15,7 @@
 * [Meeting2-19/02/16](Meeting2)
 
 #Group Works: #
-* [03.02.16-Lecture-Group-Work](03.02.16 Lecture Group Work)
+* [03.02.16 Lecture Group Work](03.02.16-Lecture-Group-Work)
 
 #Documentations: #
 
