@@ -1,1 +1,1 @@
-PS: You can find a good explanation about user stories and acceptance criteria at this [link] (http://www.seguetech.com/blog/2013/03/25/characteristics-good-agile-acceptance-criteria)
+**PS:** You can find a good explanation about user stories and acceptance criteria at this [link] (http://www.seguetech.com/blog/2013/03/25/characteristics-good-agile-acceptance-criteria).
