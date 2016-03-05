@@ -19,7 +19,7 @@
 
 * As a pregnant women, I want to see the ingredient of foods at restaurants so that I can find restaurants which serve foods contains more nutritious foods easily.
 
-* As a pregnant woman I want to be able to reach the menus of places around me so that I can find a meal I crave.
+* As a pregnant woman I want to be able to reach the menus of places around me so that I can find a food I crave.
 
 ### Allergic
 
