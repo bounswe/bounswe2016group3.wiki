@@ -7,7 +7,7 @@
 ### Fit Person
 * As a fit person I want an app that allows me to find nutritional information of food so that I can choose my meals according to my diet.
 
-* As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals. // This might also be a acceptance criteria
+* As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals. // This might also be an acceptance criteria
 
 * As a fit person, I want to see how much running and swimming it takes to burn calories that I have just consumed so that I can reconsider my preferences.
 
