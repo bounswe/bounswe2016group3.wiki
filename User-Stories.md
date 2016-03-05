@@ -1,19 +1,27 @@
-### Vegetarian
+### Vegetarian / Special Diets
 
 * As a vegetarian/allergic person I want to have a filter the foods based on my preferences so that I can easily find restaurants which do not brake my nutritional habit.
+
+* As a person on paleo diet, I want to see where can I eat eggs, fish and veggies on campus so that I will not break my diet by consuming processed foods.
 
 ### Fit Person
 * As a fit person I want an app that allows me to find nutritional information of food so that I can choose my meals according to my diet.
 
 * As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals. // This might also be a acceptance criteria
 
+* As a fit person, I want to see how much running and swimming it takes to burn calories that I have just consumed so that I can reconsider my preferences.
+
 ### Athlete
+
+* As an athlete, I want to see the detailed list of ingredients ( especially fat, carbs and protein amounts) of foods on campus so that it will not disturb my balance. 
+
+* As an athlete, I want to keep a log of my meals and weekly calorie intake so that I can evaluate my diet with my nutritionist.
 
 ### Foodie
 
 * As a foodie I want to comment and rate food/servers and keep them at my profile page so that I can give information about foods/servers to my followers.
 
-* As a foodie I want to have a list of my favorite places to eat so that I can easily make recommendations to people.
+* As a foodie I want to have a list of my favourite places to eat so that I can easily make recommendations to people.
 
 ### Pregnant
 
@@ -22,6 +30,8 @@
 * As a pregnant woman I want to be able to reach the menus of places around me so that I can find a food I crave.
 
 ### Allergic
+
+* As a person who has gluten intolerance, I want to see appropriate foods ( more veggies, fruits and meat ) for me so that I will not experience an adverse reaction.
 
 ### Fat Guy
 
