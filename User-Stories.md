@@ -32,8 +32,9 @@
 
 ### Allergic
 
-* As a person who has gluten intolerance, I want to see appropriate foods ( more veggies, fruits and meat ) for me so that I will not experience an adverse reaction.
-*Az an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it. 
+* As a person who has gluten intolerance, I want to see appropriate foods ( more veggies, fruits and meat ) for me so that I will not experience an adverse reaction.  
+
+* Az an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it. 
 ### Fat Guy
 
 ### Meat-lover
