@@ -10,10 +10,83 @@
 
 ![](http://media.fooducate.com/assets/users/sporty_gavsus.png)
 
+ Fooducate is a mobile application and a website which helps user eat healthy by reaching nutritional information of food products quickly.
 
+_**Some Features:**_
 
+ * Scan a product barcode and see a nutritional grade (A to D)
+ * Publishing trending recipes
+ * Provides a summary of nutrition information
+ * Shows top and recently consumed food products
+ * Different tagging labels
+ * Provides daily tips
+ * Exercise tracker
+ * Sign up via Facebook or Gmail
+ * Opening discussions
+ * Browse foods
 
+### Shopwell
 
+![](https://lh6.ggpht.com/1gO5Jxh4MY_lh_9cUGi2pnuNixjaaytlCtFoXsKv9U3dYw51Pbt99tJ_tn1Xs9dQZA=w300)
+ 
+Shopwell is a free website and iPhone/Android app that scores foods on how well they meet users' unique needs.
+
+_**Some Features:**_
+
+* Suggesting similar products
+* Provides health news
+* Browse foods
+* Sign up via Facebook, Twitter
+* Can share on Twitter, Facebook and Gmail
+* Rating food products
+* Provides personal scores on food products according to your preferences
+* Scan a product barcode
+
+### Nutrino
+
+![](http://a2.mzstatic.com/us/r30/Purple69/v4/5f/e7/93/5fe793f8-3d32-3704-a839-c99f7f5a3bb1/icon175x175.png)
+
+Nutrino is website and an application designed to plan meals and achieve nutritional goals.
+
+_**Some Features:**_
+
+* Works with other applications
+* Works with wearable devices
+* Discussing on blogs
+* Keeping a log
+* Special features for pregnants
+* Builds personalised meal plan according to nutritional goals (eating healthy, losing weight, building muscle) and dietary restrictions (gluten-free, lactose-intolerant, halal)
+
+### MyFitnessPal
+ 
+![](http://quantifiedself.com/wp-content/uploads/2015/01/MFP.png)
+
+MyFitnessPal is a website and an application provides calorie and nutrients counter.
+
+_**Some Features:**_
+
+* Provides a food database
+* Can search according to tags
+* Detailed analysis of a food product and its servers are provided
+* Can set diet goals
+* Exercise tracker
+* Directing to its shop 
+
+### HealthyOut
+
+![](http://doctorjacq.com/wp-content/uploads/2014/07/healthy-out-app-icon.jpg)
+
+The application and the website help users to find healthy restaurant dishes and prepared grocery items.
+
+_**Some Features:**_
+
+* Search a food, restaurant
+* Order a food
+* Rating food products of a restaurant
+* Nutritional information of foods
+* Provides healthy modifications
+* Supports various diet plans
+ 
 Last years related projects:
 
 * https://github.com/bounswe/bounswe2015group1
