@@ -11,6 +11,7 @@
 ### Foodie
 
 -*Vedat Milör*-
+
 He is 61 years old. He received his bachelor degree in Economics at Bogazici University and doctoral degree in Sociology at University of California. After he worked as a professor at several universities in USA, he came back Turkey in 2005. 
 
 He works as a food and wine critic after coming back Turkey. He has a TV show called "Vedat Milör'le Tadı Damağımda" on NTV. In this show, he goes to several restaurants and taste some foods and wine, and evaluate them. He also has a column at "Milliyet". This is also about food and wine evaluation of restaurants. 
