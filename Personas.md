@@ -15,7 +15,7 @@
 ***
 ### Foodie
 
--*Vedat Milör*-
+-*Vedat Milor*-
 
 He is 61 years old. He received his bachelor degree in Economics at Bogazici University and doctoral degree in Sociology at University of California. After he worked as a professor at several universities in USA, he came back Turkey in 2005. 
 
