@@ -7,6 +7,10 @@
 ***
 ### Athlete
 
+-*Egemen*-
+ Egemen is a 21 year old MIS student at Bogazici University. He is also a sailor athlete since 2007 and now he is preparing for Rio Olympics 2016. He is aware of that how much fitness affects his techniques on boat so he tries to improve his balance, strength, speed, endurance and quick decision making skills with an intense training routine. He goes to gym for weight lifting workouts, runs 5-10 miles, swims, rides bicycle.
+
+ Besides his busy training schedule, he tries to catch up his classes. Hence, he spends a lot of time on campus. His nutritionist gave him a weekly diet plan and Egemen needs to lose couple of pounds and gain more muscles. If he cannot prepare his meals, he must go to restaurants on campus. He thinks that tracking each meal and calculating carb, fat and protein intake is very hard and time-consuming. He wants to see which restaurants serve the most healthy meals. Further, he wants to see macro and micronutrient percentages and quantities of a meal and keep a log of each meal he eats easily on a platform. He has a daily calorie restriction as well, therefore he wants to arrange his meals accordingly.    
 ***
 ### Foodie
 
