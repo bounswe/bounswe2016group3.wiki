@@ -33,6 +33,12 @@ Now, he is also wants to find restaurants easily for his TV show based on ingred
 ***
 ### Social Media Addict
 
+-*Ecemsu*-
+
+Ecemsu is a female university student at Boğaziçi University. She enjoys travelling, shopping and spending time with her friends. She's a quite active social media user and shares moments of her life on internet so that she can show her friends and people around her what she is up to right now and what she enjoys doing. She always has her smartphone in her hand either texting, exploring her social media timeline or chatting with friends as long as her battery life allows her. Around 6-7 hours a day she spends time on social media. She likes being appreciated and interacted through likes or comments. 
+
+Ecemsu would like to have a platform where she can share what food she eats or likes and interact with her friends. She doesn't want to miss out the chance to post media online especially when she's eating a 'cool' meal. She would prefer a simple interface that lets her easily share as she's been busy with several social apps.
+
 ***
 
 ### Food Server
