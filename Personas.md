@@ -31,6 +31,24 @@ Now, he also wants to find restaurants easily for his TV show based on ingredien
 
 ***
 ### Fat Guy
+-*Kemal*-
+
+Kemal is a 22 years old WLL student at Boğaziçi university. He enjoys watching football, playing
+FM, eating and travelling.But he does not like playing football. He stays at college dorm so he does not have
+cooking facilities.He is already clumsy about it.Everything in the garden is rosy for him except one thing.
+He is roughly 120 kilos and wants to lose weight.
+
+Firstly, he went to a dietician and had a diet plan. He must obey the diet plan otherwise he can not lose
+weight. So it is important to know what he eats, there are how much calories in the food he eats. As I said, 
+he stays at dorm and he is obligatory to choose school cafeteria or any restaurant for eating something.
+ 
+Secondly, he wants to know which restaurant serves the most suitable foods for his diet plan.He also wants to
+know which food contains how many calories. Becasue there is a daily calorie restriction for him and he should not
+exceed the daily calorie limit.It is very crucial for his diet program.
+
+Lastly, I hope he can follow the diet program and lose weight to be more healthy.
+
+
 
 ***
 ### Meat-lover
