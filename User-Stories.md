@@ -34,10 +34,17 @@
 
 * As a person who has gluten intolerance, I want to see appropriate foods ( more veggies, fruits and meat ) for me so that I will not experience an adverse reaction.  
 
-* Az an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it. 
+* As an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it. 
 ### Fat Guy
 
+* As a fat guy, I want to know the calorie of foods, so that I can apply my diet program accordingly.
+
+* As a fat guy, I want to search the foods which are in my diet program, so that I can find the restaurants 
+containing them around me easily.
+
 ### Meat-lover
+
+* As a meat lover I want to see the highest rated steakhouses around me so that I can taste the best meat foods.
 
 ### Social Media Addict
 
