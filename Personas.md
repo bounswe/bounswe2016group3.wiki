@@ -28,6 +28,12 @@ Now, he also wants to find restaurants easily for his TV show based on ingredien
 
 ***
 ### Allergic
+-*Zeynep*-
+Zeynep is 20 months old. She is quite energetic. She loves to go to playground and play with her friends. To obtain her energy back, she has to eat properly. Luckily she has no distaste and enjoys eating.
+
+Her mother has an allergy aganist walnut, therefore she took Zeynep to allergy-immunology clinic. Tests showed Zeynep has nut allergy including almonds, hazelnuts and peanuts. Couple of months later further tests showed she cannot eat peaches, grapes, parsley and almost all tropical fruits. Later, she became allergic to cosmetics which means her mother has to be more careful, new allergens are springing. 
+
+Her mother takes note of everything Zeynep eats, and always asks ingredients when they eat out. She wants to pass this habit to Zeynep, but she is afraid of Zeynep's being inattentive when she grow up. For this reason she wants a platform that restaurants add ingredients and possible allergens in foods they serve. In case of emergency, she wants Zeynep's previous meals history can be easily reachable, so that she or a healthcare professional doctor Zeynep up.
 
 ***
 ### Fat Guy
