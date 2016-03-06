@@ -50,6 +50,8 @@ containing them around me easily.
 
 * As a social media addict, I want to share the meals I have with people around me so that they know what I like and will be able to interact with me.
 
+* As a social media addict, I want to tag my friends so that people can see whom I am with.
+
 ### Food Server
 
 * As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or improve them.
