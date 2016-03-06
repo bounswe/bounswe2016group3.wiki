@@ -29,6 +29,7 @@ Now, he also wants to find restaurants easily for his TV show based on ingredien
 ***
 ### Allergic
 -*Zeynep*-
+
 Zeynep is 20 months old. She is quite energetic. She loves to go to playground and play with her friends. To obtain her energy back, she has to eat properly. Luckily she has no distaste and enjoys eating.
 
 Her mother has an allergy aganist walnut, therefore she took Zeynep to allergy-immunology clinic. Tests showed Zeynep has nut allergy including almonds, hazelnuts and peanuts. Couple of months later further tests showed she cannot eat peaches, grapes, parsley and almost all tropical fruits. Later, she became allergic to cosmetics which means her mother has to be more careful, new allergens are springing. 
