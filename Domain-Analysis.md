@@ -1,5 +1,6 @@
 # General Knowledge About The Domain 
 
+In our project, we will create a platform which not only customers can see micro/macro nutrients of what they eat but also food providers can share their products in detail and take action based on customer's comments and ratings. We will provide everyone to keep track of nutritional information of foods they consumed everyday and to filter food choices based on their preferences. There are several applications in this domain which is developed for generally giving healthy food information to their users and bringing food servers and customers together at their platform.
 
 # Customers and Users 
 
