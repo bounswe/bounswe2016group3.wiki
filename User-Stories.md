@@ -4,6 +4,10 @@
 
 * As a person on paleo diet, I want to see where can I eat eggs, fish and veggies on campus so that I will not break my diet by consuming processed foods.
 
+* As a vegetarian, I want to attach priority to B12 and protein rich foods so that I can see these foods on top when I enter a food server's profile.
+
+* As a person on a rare special diet, I want to prescribe my diet and add among other special diets so that people can see and start my diet.
+
 ### Fit Person
 * As a fit person I want an app that allows me to find nutritional information of food so that I can choose my meals according to my diet.
 
@@ -34,13 +38,18 @@
 
 * As a person who has gluten intolerance, I want to see appropriate foods ( more veggies, fruits and meat ) for me so that I will not experience an adverse reaction.  
 
-* As an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it. 
+* As an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it.
+
+* As an allergic person, I want a publicly open eating log so that in case of my being unconscious doctors can check against possible allergens in my log.
+ 
 ### Fat Guy
 
 * As a fat guy, I want to know the calorie of foods, so that I can apply my diet program accordingly.
 
 * As a fat guy, I want to search the foods which are in my diet program, so that I can find the restaurants 
 containing them around me easily.
+
+* As a fat guy, I want to set a calorie threshold that gives a warning when I exceed so that I will be sure I do not go off the diet.
 
 ### Meat-lover
 
