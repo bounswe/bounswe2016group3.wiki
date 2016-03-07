@@ -94,6 +94,18 @@ _**Some Features:**_
 * Nutritional information of foods
 * Provides healthy modifications
 * Supports various diet plans
+
+_**Users:**_
+
+HealthyOut is used to find healthy meals from local restaurants.
+
+_**Environment:**_
+
+Currently going %100 mobile. Available on both iOS and Android platforms.
+
+_**Differences:**_
+
+HealthyOut is only available in United States. It is basically about finding and ordering healthy meals around users based on their dietary preferences. It provides its users a weekly healthy meal plan. The user can cancel or change a meal, but cannot make unhealthy choices. Compared to average restaurant meals, dishes on HealthyOut are only the ones which have 1/2 less calories and fat.  In our application, the user can see every dish the food server serves up and is independent of making choices. We also provide more options for food allergenicity. 
  
 Last years related projects:
 
