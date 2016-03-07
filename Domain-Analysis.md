@@ -131,6 +131,31 @@ _**Differences:**_
 
 Even though both products have common features, they differ on purposes of use and some functionalities. Zomato is a more "social" app in the way that its recommendation based. Whereas our product is designed for personal use as users have a log of what they eat, what they contain and what nutritional values of their meals are. Also our product focuses on meals rather that restaurants as in the case of Zomato. It has filtering on dietary preferences (allergic, vegetarian) and does inform user about how many kilometers have to be run to burn the calories taken. Zomato takes the social aspect into account by letting users lists and collections that can be shared with others and by assigning an experience level to them. 
 
+
+### Foursquare
+
+<img src=https://pbs.twimg.com/profile_images/568178302259453952/lybUngI1.png="200" width="200">
+
+Foursquare is a local searching and discovery service that is commonly used for restaurants. It consists of all types of places (parks, neighbourhoods, shops...) and works together with the social platform Swarm.
+
+_**Some Features:**_
+
+* Search places by specific filters such as rating, distance etc.
+* Commenting is limited with 400 characters
+* Can do search on map
+* Custom lists can be created and shared with others
+* Users have profiles with tastes they are interested in
+* Users have a timeline of people according to check-ins on Swarm app
+
+_**Users:**_
+
+Anyone who's looking for information about a place. Travelers who want to benefit from comments and ratings. 
+
+_**Differences:**_
+
+Foursquare is a former social platform. After separating into Foursquare and Swarm it has evolved into a search and discovery service leaving its social features to Swarm. Still it is a collaborative service that consists of user context only. In contrast our app will have restaurant profiles that made mostly by restaurant managers. 4sq does not necessarily contain information on meals unless added by users but on our product, the main information is the meals itself. It also has more social feature such as list sharing whereas our product is a more "individual oriented" one. 
+
+
 Last years related projects:
 
 * https://github.com/bounswe/bounswe2015group1
