@@ -9,7 +9,7 @@ In our project, we will create a platform which not only customers can see micro
 
 ### Fooducate
 
-![](http://media.fooducate.com/assets/users/sporty_gavsus.png)
+<img src=http://media.fooducate.com/assets/users/sporty_gavsus.png height="200" width="200">
 
  Fooducate is a mobile application and a website which helps user eat healthy by reaching nutritional information of food products quickly.
 
@@ -28,7 +28,7 @@ _**Some Features:**_
 
 ### Shopwell
 
-![](https://lh6.ggpht.com/1gO5Jxh4MY_lh_9cUGi2pnuNixjaaytlCtFoXsKv9U3dYw51Pbt99tJ_tn1Xs9dQZA=w300)
+<img src=https://lh6.ggpht.com/1gO5Jxh4MY_lh_9cUGi2pnuNixjaaytlCtFoXsKv9U3dYw51Pbt99tJ_tn1Xs9dQZA=w300 height="200" width="200">
  
 Shopwell is a free website and iPhone/Android app that scores foods on how well they meet users' unique needs.
 
@@ -45,7 +45,7 @@ _**Some Features:**_
 
 ### Nutrino
 
-![](http://a2.mzstatic.com/us/r30/Purple69/v4/5f/e7/93/5fe793f8-3d32-3704-a839-c99f7f5a3bb1/icon175x175.png)
+<img src=http://a2.mzstatic.com/us/r30/Purple69/v4/5f/e7/93/5fe793f8-3d32-3704-a839-c99f7f5a3bb1/icon175x175.png height="200" width="200">
 
 Nutrino is website and an application designed to plan meals and achieve nutritional goals.
 
@@ -60,7 +60,7 @@ _**Some Features:**_
 
 ### MyFitnessPal
  
-![](http://quantifiedself.com/wp-content/uploads/2015/01/MFP.png)
+<img src=http://quantifiedself.com/wp-content/uploads/2015/01/MFP.png height="200" width="200">
 
 MyFitnessPal is a website and an application provides calorie and nutrients counter.
 
@@ -83,7 +83,7 @@ MyFitnessPal is a product just for consumers. It does not address to food server
 
 ### HealthyOut
 
-![](http://doctorjacq.com/wp-content/uploads/2014/07/healthy-out-app-icon.jpg)
+<img src=http://doctorjacq.com/wp-content/uploads/2014/07/healthy-out-app-icon.jpg height="200" width="200">
 
 The application and the website help users to find healthy restaurant dishes and prepared grocery items.
 
@@ -109,6 +109,12 @@ _**Differences:**_
 HealthyOut is only available in United States. It is basically about finding and ordering healthy meals around users based on their dietary preferences. It provides its users a weekly healthy meal plan. The user can cancel or change a meal, but cannot make unhealthy choices. Compared to average restaurant meals, dishes on HealthyOut are only the ones which have 1/2 less calories and fat.  In our application, the user can see every dish the food server serves up and is independent of making choices. We also provide more options for food allergenicity. 
  
 Last years related projects:
+
+### Zomato
+
+<img src=https://b.zmtcdn.com/images/logo/zomato.jpg height="200" width="200">
+
+
 
 * https://github.com/bounswe/bounswe2015group1
 * https://github.com/bounswe/bounswe2015group2
