@@ -6,7 +6,7 @@
 
 * As a vegetarian, I want to attach priority to B12 and protein rich foods so that I can see these foods on top when I enter a food server's profile.
 
-* As a person on a rare special diet, I want to prescribe my diet and add among other special diets so that people can see and start my diet.
+* As a person on a rare special diet, I want to prescribe my diet and add among other special diets so that people can view and start my diet.
 
 ### Fit Person
 * As a fit person I want an app that allows me to find nutritional information of food so that I can choose my meals according to my diet.
