@@ -134,7 +134,7 @@ Even though both products have common features, they differ on purposes of use a
 
 ### Foursquare
 
-<img src=https://pbs.twimg.com/profile_images/568178302259453952/lybUngI1.png="200" width="200">
+<img src=https://pbs.twimg.com/profile_images/568178302259453952/lybUngI1.png height="200" width="200">
 
 Foursquare is a local searching and discovery service that is commonly used for restaurants. It consists of all types of places (parks, neighbourhoods, shops...) and works together with the social platform Swarm.
 
