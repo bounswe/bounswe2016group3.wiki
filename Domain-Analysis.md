@@ -72,6 +72,14 @@ _**Some Features:**_
 * Exercise tracker
 * Directing to its shop 
 
+_**Users:**_
+
+People who wants to lose weight in a healthy way uses this product. 
+
+_**Differences:**_
+
+MyFitnessPal is a product just for consumers. It does not address to food servers. It is focused on the brands of food products. There is not any profile page for servers. Food providers cannot share their menus.Consumers cannot filter search according to specific criteria and cannot rate foods and restaurants. It is not specialised for specific preferences (Vegan, Vegetarian etc.) and does not give any warning about allergic ingredients. It does not calculate running/swimming distance. Our application will include all of these. On the other hand, it will not have certain features of this application such as the exercise and the shop section. Also, our application will not go into detail about brands since it is about servers. 
+
 ### HealthyOut
 
 ![](http://doctorjacq.com/wp-content/uploads/2014/07/healthy-out-app-icon.jpg)
