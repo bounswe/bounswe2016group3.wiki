@@ -55,6 +55,8 @@ containing them around me easily.
 
 * As a meat lover I want to see the highest rated steakhouses around me so that I can taste the best meat foods.
 
+* As a meat lover I want to get recommendations about meat restaurants around so that I can get help about where to eat when I can not decide.
+
 ### Social Media Addict
 
 * As a social media addict, I want to share the meals I have with people around me so that they know what I like and will be able to interact with me.
