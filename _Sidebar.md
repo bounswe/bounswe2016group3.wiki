@@ -31,7 +31,7 @@
 * [Kaizen and 5S](Kaizen-and-5S)
 
 #Project: #
-* [Themes](Features)
+
 * [Themes/Features](Themes/Features)
 * [Personas](Personas)
 * [User Stories](User Stories)
