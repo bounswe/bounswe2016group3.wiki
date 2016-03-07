@@ -1,5 +1,7 @@
 ### List of Themes/Features
 
+* Signing up
+* Logging in
 * Description of macronutrients and micronutrients based on recipes ( numerical analysis )
 * Accounts for food servers and users
 * Meal descriptions, daily menus, and a profile page for food servers
