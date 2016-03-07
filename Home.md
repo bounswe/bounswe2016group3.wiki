@@ -1,7 +1,8 @@
 Welcome to the bounswe2016group3 wiki!
 
-### Know What You Eat ###
+### Project Description ###
 
+##Know What You Eat##
 
 This project aims to serve people to learn more about what they are eating in terms of micro and macro nutrients.
  
