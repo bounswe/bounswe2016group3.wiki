@@ -44,7 +44,9 @@ Her mother takes note of everything Zeynep eats, and always asks ingredients whe
 ### Fat Guy
 -*Kemal*-
 
-Kemal is a 22 years old WLL student at Boğaziçi university. He enjoys watching football, playing
+![](http://i.hizliresim.com/D228Ao.png)
+
+Kemal is a 25 years old WLL student at Boğaziçi university. He enjoys watching football, playing
 FM, eating and travelling.But he does not like playing football. He stays at college dorm so he does not have
 cooking facilities.He is already clumsy about it.Everything in the garden is rosy for him except one thing.
 He is roughly 120 kilos and wants to lose weight.
