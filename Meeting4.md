@@ -22,14 +22,14 @@
       * Environment
       * Differences
     * Each part of the "Domain Analysis" part is assigned to team members as follows:
-      * General Knowledge: Behiye
-      * Customers & Users + Environment: Safa
-      * Zomato + Foursquare: Kaan
-      * Fooducate: Ahmed
-      * Shopwell: Emre
-      * Nutrino: Muharrem
-      * MyFitnessPal: Sinem
-      * HealthyOut: Ekrem   
+      * General Knowledge: **Behiye**
+      * Customers & Users + Environment: **Safa**
+      * Zomato + Foursquare: **Kaan**
+      * Fooducate: **Ahmed**
+      * Shopwell: **Emre**
+      * Nutrino: **Muharrem**
+      * MyFitnessPal: **Sinem**
+      * HealthyOut: **Ekrem**   
       * Due Date: 08/03/2016, 23:59
     * You can look at last year's this [project](https://github.com/bounswe/bounswe2015group2/wiki/DomainAnalysisOfTheProject) as an example structure.
   * Editing user stories:
