@@ -13,7 +13,8 @@
 
 * As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals. // This might also be an acceptance criteria
 
-* As a fit person, I want to see how much running and swimming it takes to burn calories that I have just consumed so that I can reconsider my preferences.
+* As a fit person, I want to see how many miles of running and swimming it takes to burn calories that I have just consumed which is calculated according to my pace and weight so that I can reconsider my preferences.
+
 * Az a fit person I want to see a list of most desired foods eaten  by other fit people like me so that i can easily choose them from the list of menus.
 
 ### Athlete
