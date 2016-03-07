@@ -108,13 +108,30 @@ _**Differences:**_
 
 HealthyOut is only available in United States. It is basically about finding and ordering healthy meals around users based on their dietary preferences. It provides its users a weekly healthy meal plan. The user can cancel or change a meal, but cannot make unhealthy choices. Compared to average restaurant meals, dishes on HealthyOut are only the ones which have 1/2 less calories and fat.  In our application, the user can see every dish the food server serves up and is independent of making choices. We also provide more options for food allergenicity. 
  
-Last years related projects:
-
 ### Zomato
 
 <img src=https://b.zmtcdn.com/images/logo/zomato.jpg height="200" width="200">
 
+Zomato is a geolocation based restaurant search and discovery service that operates in world metropols.
 
+_**Some Features:**_
+
+* Search places by specific filters such as price, rating, distance etc.
+* Most restaurants have their menus with prices in their profile
+* Can do search on map
+* Commenting and rating restaurants is available and heavily encouraged
+* Users have profiles and experience levels according to context they provide
+* Users can make custom lists and collections and share them 
+
+_**Users:**_
+
+Foodies. People searching for good food and count on other peoples reviews upon deciding to visit. Also people who are looking for general information (location, price, menu) about a restaurant.
+
+_**Differences:**_
+
+Even though both products have common features, they differ on purposes of use and some functionalities. Zomato is a more "social" app in the way that its recommendation based. Whereas our product is designed for personal use as users have a log of what they eat, what they contain and what nutritional values of their meals are. Also our product focuses on meals rather that restaurants as in the case of Zomato. It has filtering on dietary preferences (allergic, vegetarian) and does inform user about how many kilometers have to be run to burn the calories taken. Zomato takes the social aspect into account by letting users lists and collections that can be shared with others and by assigning an experience level to them. 
+
+Last years related projects:
 
 * https://github.com/bounswe/bounswe2015group1
 * https://github.com/bounswe/bounswe2015group2
