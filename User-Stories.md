@@ -61,11 +61,17 @@ containing them around me easily.
 
 * As a social media addict, I want to tag my friends so that people can see whom I am with.
 
+* As a social media addict, I want to comment about meals so that people can see what I think about them.
+
+* As a social media addict, I want to follow other people so that I can know what they like.
+
 ### Food Server
 
 * As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or improve them.
 
 *  As a food server, I want to see the highest ranked foods of regular customer so that I can recommend them foods based on their taste. 
+
+*  As a food server, I want to share menu with people so that they look at it online. 
 
 
 
