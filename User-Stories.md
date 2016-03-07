@@ -27,7 +27,7 @@
 
 * As a foodie I want to comment and rate food/servers and keep them at my profile page so that I can give information about foods/servers to my followers.
 
-* As a foodie I want to have a list of my favourite places to eat so that I can easily make recommendations to people.
+* As a foodie I want to be a regular customer of restaurants when I rate/comment a restaurant's at least 20 different meals so that I can get special offers from that restaurant.
 
 ### Pregnant
 
@@ -70,7 +70,7 @@ containing them around me easily.
 
 ### Food Server
 
-* As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or improve them.
+* As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or advertise the foods with highest rates.
 
 *  As a food server, I want to see the highest ranked foods of regular customer so that I can recommend them foods based on their taste. 
 
