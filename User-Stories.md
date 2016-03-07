@@ -1,6 +1,8 @@
 ### Vegetarian / Special Diets
 
 * As a vegetarian/allergic person I want to have a filter the foods based on my preferences so that I can easily find restaurants which do not brake my nutritional habit.
+ * There shall be a warning if a meal does not fit my diet
+ * A search shall return appropriate meals in a distance I specify
 
 * As a person on paleo diet, I want to see where can I eat eggs, fish and veggies on campus so that I will not break my diet by consuming processed foods.
 
