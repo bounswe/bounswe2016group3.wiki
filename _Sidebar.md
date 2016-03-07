@@ -32,8 +32,7 @@
 
 #Project: #
 
-* [Themes](Themes)
-* [Features](Features)
+* [Features](Themes/Features)
 * [Personas](Personas)
 * [User Stories](User Stories)
 * [Domain Analysis](Domain Analysis)
