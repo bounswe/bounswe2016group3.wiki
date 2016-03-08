@@ -86,6 +86,8 @@ containing them around me easily.
 ### Food Server
 
 * As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or advertise the foods with highest rates.
+ * Comment length cannot exceed 140 characters.
+ * Rating should be shown with a decimal showing one precision.
 
 *  As a food server, I want to see the highest ranked foods of regular customer so that I can recommend them foods based on their taste. 
 
