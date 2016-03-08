@@ -34,6 +34,9 @@
 
 * As a foodie I want to be a regular customer of restaurants when I rate/comment a restaurant's at least 20 different meals so that I can get special offers from that restaurant.
 
+  * There shall be the list of regular food servers at consumer's profile.
+  * There shall be special offer alert to keep consumer informed about offers simultaneously.
+
 ### Pregnant
 
 * As a pregnant women, I want to see the ingredient of foods at restaurants so that I can find restaurants which serve foods contains more nutritious foods easily.
@@ -78,6 +81,9 @@ containing them around me easily.
 * As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or advertise the foods with highest rates.
 
 *  As a food server, I want to see the highest ranked foods of regular customer so that I can recommend them foods based on their taste. 
+
+  * There shall be a regular customer parts at food server's profile.
+  * There shall be a functionality which returns the foods with similar ingredients at food server's menu.
 
 *  As a food server, I want to share menu with people so that they look at it online. 
 
