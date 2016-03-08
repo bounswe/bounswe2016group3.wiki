@@ -12,15 +12,22 @@
 
 
 * As a person on a rare special diet, I want to prescribe my diet and add among other special diets so that people can view and start my diet.
+ * Diet type should be indicated by time period(daily, weekly or monthly).
+ * Diets should be consisted of exactly three main meals. 
 
 ### Fit Person
 * As a fit person I want an app that allows me to find nutritional information of food so that I can choose my meals according to my diet.
+ * Number of information entries should not exceed 10.
+ * Each information entry should not exceed 140 characters.
 
 * As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals. // This might also be an acceptance criteria
 
 * As a fit person, I want to see how many miles of running and swimming it takes to burn calories that I have just consumed which is calculated according to my pace and weight so that I can reconsider my preferences.
+ * Running and swimming symbols should be smaller than the food picture.
+ * The shown miles font size should be similar with the running and swimming symbols.
 
-* Az a fit person I want to see a list of most desired foods eaten  by other fit people like me so that i can easily choose them from the list of menus.
+* As a fit person I want to see a list of most desired foods eaten by other fit people like me so that i can easily choose them from the list of menus.
+ * If the list is long, there should be 10 food for each page.
 
 ### Athlete
 
@@ -39,7 +46,7 @@
 
 ### Pregnant
 
-* As a pregnant women, I want to see the ingredient of foods at restaurants so that I can find restaurants which serve foods contains more nutritious foods easily.
+* As a pregnant woman, I want to see the ingredient of foods at restaurants so that I can find restaurants which serve foods contains more nutritious foods easily.
 
 * As a pregnant woman I want to be able to reach the menus of places around me so that I can find a food I crave.
 
