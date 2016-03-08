@@ -23,9 +23,6 @@ Recently Coffey revisited dairy - cheese, milk, eggs -- and soon her weight bega
 In addition to not having any desire to eat animals, Coffey has a wider concern for the world. Most of the livestock that is consumed by humans is grain fed.
 
 "The grain we feed animals could feed a lot of humans all over the world," she said. "And you can buy a lot of black beans for what you would spend on meat."
-...
-***
-
 
 ***
 ### Athlete
@@ -96,11 +93,6 @@ know which food contains how many calories. Becasue there is a daily calorie res
 exceed the daily calorie limit.It is very crucial for his diet program.
 
 Lastly, I hope he can follow the diet program and lose weight to be more healthy.
-
-
-
-***
-### Meat-lover
 
 ***
 ### Social Media Addict
