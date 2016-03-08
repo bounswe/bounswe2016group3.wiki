@@ -1,4 +1,4 @@
-### Vegetarian / Special Diets
+### Vegetarian / Special Diets 
 
 * As a vegetarian/allergic person I want to have a filter the foods based on my preferences so that I can easily find restaurants which do not brake my nutritional habit.
  * There shall be a warning if a meal does not fit my diet
@@ -99,4 +99,4 @@ containing them around me easily.
 
 
 
-**PS:** You can find a good explanation about user stories and acceptance criteria at this [link] (http://www.seguetech.com/blog/2013/03/25/characteristics-good-agile-acceptance-criteria).
+**PS:** You can find a good explanation about user stories and acceptance criteria at this [link] (http://www.seguetech.com/blog/2013/03/25/characteristics-good-agile-acceptance-criteria).****
