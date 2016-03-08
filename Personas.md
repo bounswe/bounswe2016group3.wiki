@@ -2,7 +2,7 @@
 
 -*Joan Coffey*-
 
-![](http://i.picresize.com/UCzl)
+![](http://i66.tinypic.com/igc3yr.jpg)
 
 Joan Coffey has been a devoted vegan for more than 30 years, but did not raise her son that way or insist that her husband join her.
 
