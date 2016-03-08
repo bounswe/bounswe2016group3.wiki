@@ -26,8 +26,6 @@
  * Running and swimming symbols should be smaller than the food picture.
  * The shown miles font size should be similar with the running and swimming symbols.
 
-* As a fit person I want to see a list of most desired foods eaten by other fit people like me so that i can easily choose them from the list of menus.
- * If the list is long, there should be 10 food for each page.
 
 ### Athlete
 
