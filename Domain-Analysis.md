@@ -69,6 +69,10 @@ _**Users:**_
 
 Those who want to lose weight, reach health and fitness goals.
 
+_**Environment:**_
+
+It provides both web and mobile applications.
+
 _**Differences:**_
 
 The main difference between nutrino and our application is that nutrino gives you personalized meal recommendations but in our application you can see the details of foods and choose which you want to eat. And the other difference is that  you can set your goals (like gaining muscle, reducing fat percentage) and nutrino gives you a meal plan to help you reach them in the time you want. But in our application there is no such feature. Furthermore, in our application you can rate and comment foods and servers, tag your friends who are with you,share your activities on social media and calculate running/ swimming distance according to calorie of a meal etc.
