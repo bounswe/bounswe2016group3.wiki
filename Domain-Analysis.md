@@ -57,6 +57,18 @@ _**Some Features:**_
 * Provides personal scores on food products according to your preferences
 * Scan a product barcode
 
+_**Users:**_
+
+People who wants to eat healthier and prepares meal at home.
+
+_**Environment:**_
+
+It provides Android, iOS applications and web site.
+
+_**Differences:**_
+
+The main difference between ShopWell and our application is that ShopWell gives you information about packaged market products whereas our product gives information about meals that are served by food servers. ShopWell is better for people who prepares their own meals at home, our product is better for people who eats outside. ShopWell scores packaged products with their healthiness, in contrast our product does not have such feature
+
 ### Nutrino
 
 <img src=http://a2.mzstatic.com/us/r30/Purple69/v4/5f/e7/93/5fe793f8-3d32-3704-a839-c99f7f5a3bb1/icon175x175.png height="200" width="200">
