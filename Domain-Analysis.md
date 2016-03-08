@@ -2,7 +2,19 @@
 
 In our project, we will create a platform which not only customers can see micro/macro nutrients of what they eat but also food providers can share their products in detail and take action based on customer's comments and ratings. We will provide everyone to keep track of nutritional information of foods they consumed everyday and to filter food choices based on their preferences. There are several applications in this domain which is developed for generally giving healthy food information to their users and bringing food servers and customers together at their platform.
 
-# Customers and Users 
+# Customers&Users
+
+* Food consumers consider about:
+ * Commenting on what they eat and also rating them
+ * Food macronutrients and micronutrients
+ * Calories they take
+ * Learning other people's experiences about food
+ * Recommendations based on their diet
+ * Sharing their diets to other people for global healthy life
+
+# Environment
+
+Android and web applications will be implemented for this project. 
 
 
 # Similar Applications
