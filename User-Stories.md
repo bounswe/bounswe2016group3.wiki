@@ -57,6 +57,8 @@
 * As an allergic person i want to send a warning to server so that that my server or chef is aware that i absolutely can't eat the food i am allergic to, and i need to be completely certain that the meal i order doesn't contain it.
 
 * As an allergic person, I want a publicly open eating log so that in case of my being unconscious doctors can check against possible allergens in my log.
+ * The log entry should contain the posted time.
+ * Number of logs per page is 10.
  
 ### Fat Guy
 
@@ -80,13 +82,14 @@ containing them around me easily.
 * As a social media addict, I want to tag my friends so that people can see whom I am with.
 
 * As a social media addict, I want to comment about meals so that people can see what I think about them.
+ * Comment length cannot exceed 140 characters.
 
 * As a social media addict, I want to follow other people so that I can know what they like.
 
 ### Food Server
 
 * As a food server, I want to see the ratings and comments of the foods at the menu so that I can remove the foods with lowest rates from the menu or advertise the foods with highest rates.
- * Comment length cannot exceed 140 characters.
+
  * Rating should be shown with a decimal showing one precision.
 
 *  As a food server, I want to see the highest ranked foods of regular customer so that I can recommend them foods based on their taste. 
