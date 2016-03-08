@@ -26,11 +26,19 @@ _**Some Features:**_
  * Opening discussions
  * Browse foods
 
-_**Users:**_
+_**Users:**_  
+
 Users scan a product bar code in the grocery store for an instant read on a food’s health value, represented by a letter grade from A to D. Once a food has been scanned and recognized, the app offers healthier alternatives or can compare two products side-by-side.
 
 
-_**Differences:**_
+_**Differences:**_  
+This application is only about losing weight and ways about how to improve health by choosing the most healthiest food available around. Our application is more general and you are free to choose what kind of food you want eat, we just give the amount of nutrition and calories of foods and its up to users to choose the which kind of food they prefer. Moreover in our application you can rate and comment on foods and servers,tag people,share your activities on social media and calculate how much you should run or swim in order to burn the amount of calories that you consumed.
+
+_**Environment:**_
+
+It provides both web and mobile applications(Android,IOS). 
+
+
 
 ### Shopwell
 
