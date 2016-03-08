@@ -67,7 +67,7 @@ It provides Android, iOS applications and web site.
 
 _**Differences:**_
 
-The main difference between ShopWell and our application is that ShopWell gives you information about packaged market products whereas our product gives information about meals that are served by food servers. ShopWell is better for people who prepares their own meals at home, our product is better for people who eats outside. ShopWell scores packaged products with their healthiness, in contrast our product does not have such feature
+The main difference between ShopWell and our application is that ShopWell gives you information about packaged market products whereas our product gives information about meals that are served by food servers. ShopWell is better for people who prepares their own meals at home, our product is better for people who eats outside. ShopWell scores packaged products with their healthiness and suggests products with greater health score that are similar to your choice, in contrast our product does not have such features.
 
 ### Nutrino
 
