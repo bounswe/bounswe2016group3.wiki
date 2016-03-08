@@ -26,7 +26,6 @@ In addition to not having any desire to eat animals, Coffey has a wider concern 
 ...
 ***
 
-### Fit Guy
 
 ***
 ### Athlete
