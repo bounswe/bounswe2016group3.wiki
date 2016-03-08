@@ -56,7 +56,13 @@ Now, he also wants to find restaurants easily for his TV show based on ingredien
 
 <img src="http://i.dailymail.co.uk/i/pix/2015/12/23/15/1E7E206900000578-3372133-image-a-106_1450885885676.jpg" height="300" width="300">
 
+She is 24 years old. She is married after she graduated from Bogazici University. She likes children and wants to be a mother so much. Now, she is pregnant for 2 months. Because of this, she needs to think about what she eats not only for herself but also for her baby.
 
+First, when she goes to meet with her friends who study MS degree in Bogazici University, she worries about her nutrition because she isn’t sure about food served in restaurants near the university. She thinks that if she knows the ingredients, she feels better when she is having food because she can find more nutritious and healthy ones. It is beneficial for her baby and herself.
+
+Second, Aliye cares about her mineral and vitamin levels because she knows that she needs more calcium, iron and vitamins in the time of pregnancy. So, in addition to wanting to know the ingredients, she also wants to know micronutrients in the served food.
+
+Last but not least, when Aliye gets a craving food at the time of meeting with her friends, her friends want to help her find the most appropriate and healthy food she desires. 
 
 ***
 ### Allergic
