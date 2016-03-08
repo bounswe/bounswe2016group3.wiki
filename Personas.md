@@ -111,6 +111,9 @@ Ecemsu would like to have a platform where she can share what food she eats or l
 
 -*Arda Türkmen*-
 
+<img src="http://d.kargohaber.com/news/2321.jpg" width="200">
+
+
 Arda is 41 years old. He graduated from Bilgi University with double major on Management and Performing Arts Management. He organized many events while studying. During these events he focused on food and drinks. Cooking was a hobby for him at these years, later it becames job for him.
 
 In 2003, he founded a catering firm named ‘Roka’ and he served food and drink to many well-known singers and artists during their visits to Turkey. In 2008, he founds a restaurant named ‘Leblon’ and started serving food. He is now also making a TV show named ‘Arda’nın Mutfağı’ on TV8 as a chef.
