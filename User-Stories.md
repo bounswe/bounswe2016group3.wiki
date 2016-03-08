@@ -6,7 +6,10 @@
 
 * As a person on paleo diet, I want to see where can I eat eggs, fish and veggies on campus so that I will not break my diet by consuming processed foods.
 
-* As a vegetarian, I want to attach priority to B12 and protein rich foods so that I can see these foods on top when I enter a food server's profile.
+* As a vegetarian, I want to attach priority to b12 and protein rich foods so that I can see these foods on top when I enter a food server's profile.
+ * There shall be vitamin b12 and protein filter.
+ * These filters shall also have 'minimum nutrient amount' adjustment.
+
 
 * As a person on a rare special diet, I want to prescribe my diet and add among other special diets so that people can view and start my diet.
 
