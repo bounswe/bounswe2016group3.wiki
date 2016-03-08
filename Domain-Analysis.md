@@ -32,7 +32,7 @@ Users scan a product bar code in the grocery store for an instant read on a food
 
 
 _**Differences:**_  
-This application is only about losing weight and ways about how to improve health by choosing the most healthiest food available around. Our application is more general and you are free to choose what kind of food you want eat, we just give the amount of nutrition and calories of foods and its up to users to choose the which kind of food they prefer. Moreover in our application you can rate and comment on foods and servers,tag people,share your activities on social media and calculate how much you should run or swim in order to burn the amount of calories that you consumed.
+This application is only about losing weight and ways about how to improve health by choosing the most healthiest food available around. Our application is more general and you are free to choose what kind of food you want to eat, we just give the amount of nutrition and calories of foods and its up to users to choose which kind of foods they prefer. Moreover in our application you can rate and comment on foods and servers,tag people,share your activities on social media and calculate how much you should run or swim in order to burn the amount of calories that you consumed.
 
 _**Environment:**_
 
