@@ -9,6 +9,13 @@
  * [Kaan Uzdoğan](Kaan)
  * [Muharrem Yeşilyurt](Muharrem)
  
+#Project: #
+
+* [Themes/Features](Themes/Features)
+* [Personas](Personas)
+* [User Stories](User Stories and Acceptance Criteria)
+* [Domain Analysis](Domain Analysis)
+
 #Meetings: #
 
 * [Meeting1-12/02/16](Meeting1)
@@ -32,9 +39,3 @@
 * [Good and Bad Practices](Good and Bad Practices)
 * [Kaizen and 5S](Kaizen-and-5S)
 
-#Project: #
-
-* [Themes/Features](Themes/Features)
-* [Personas](Personas)
-* [User Stories](User Stories and Acceptance Criteria)
-* [Domain Analysis](Domain Analysis)
