@@ -111,7 +111,7 @@ Ecemsu would like to have a platform where she can share what food she eats or l
 
 -*Arda Türkmen*-
 
-<img src="http://d.kargohaber.com/news/2321.jpg" width="200">
+![](http://d.kargohaber.com/news/2321.jpg)
 
 
 Arda is 41 years old. He graduated from Bilgi University with double major on Management and Performing Arts Management. He organized many events while studying. During these events he focused on food and drinks. Cooking was a hobby for him at these years, later it becames job for him.
