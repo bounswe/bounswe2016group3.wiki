@@ -1,29 +1,15 @@
 ### Vegetarian
 
--*Joan Coffey*-
+-*Katy Perl*-
 
-![](http://i66.tinypic.com/igc3yr.jpg)
+![](http://gifgalaksi.com/upload/jkykj.gif)
 
-Joan Coffey has been a devoted vegan for more than 30 years, but did not raise her son that way or insist that her husband join her.
-
-"A lot of vegans won't even cook meat, but I cook meat for my family," Coffey, 64, of Marietta, said. "My dogs and cats eat meat and wear leather collars. I don't."
-
-Her 6-year-old grandson is no stranger to veganism.
-
-"At least he knows what a vegetarian is," she said.
-
-Her own lifestyle began quite by accident.
-
-"It was gradual," she said. "I first gave up red meat, then fowl, then fish. A long time later, I became a vegan. It was all gradual."
-
-Recently Coffey revisited dairy - cheese, milk, eggs -- and soon her weight began to increase.
-
-"On May 1, I quit all dairy products. I've lost 10 pounds already just by giving up cheese," she said. "I feel better, have more energy and more of everything."
-
-In addition to not having any desire to eat animals, Coffey has a wider concern for the world. Most of the livestock that is consumed by humans is grain fed.
-
-"The grain we feed animals could feed a lot of humans all over the world," she said. "And you can buy a lot of black beans for what you would spend on meat."
-
+Katy is an American singer and actress. Now she is 31 and she rose to fame with the single "I kissed a Girl"
+when she was 24. She enjoys travelling, rafting and climbing. She has a boyfriend who is Murat Özçivit from Turkey
+and she spends her holidays in Turkey. She heard a lot the reputation of Turkish kebab but there is a problem
+for her. She is vegetarian and she should eat only vegan foods. So she needs a guide which shows the best vegetarian
+foods and the details of Turkish foods in terms of calories.Also she is a very popular actress around the world, so
+she wants to share what she eats and at which restaurant she eats on social media.
 ***
 ### Athlete
 
