@@ -1,4 +1,9 @@
 ### Vegetarian
+
+-*Joan Coffey*-
+
+![](http://i.picresize.com/UCzl)
+
 Joan Coffey has been a devoted vegan for more than 30 years, but did not raise her son that way or insist that her husband join her.
 
 "A lot of vegans won't even cook meat, but I cook meat for my family," Coffey, 64, of Marietta, said. "My dogs and cats eat meat and wear leather collars. I don't."
