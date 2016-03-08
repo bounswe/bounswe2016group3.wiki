@@ -1,5 +1,24 @@
 ### Vegetarian
+Joan Coffey has been a devoted vegan for more than 30 years, but did not raise her son that way or insist that her husband join her.
 
+"A lot of vegans won't even cook meat, but I cook meat for my family," Coffey, 64, of Marietta, said. "My dogs and cats eat meat and wear leather collars. I don't."
+
+Her 6-year-old grandson is no stranger to veganism.
+
+"At least he knows what a vegetarian is," she said.
+
+Her own lifestyle began quite by accident.
+
+"It was gradual," she said. "I first gave up red meat, then fowl, then fish. A long time later, I became a vegan. It was all gradual."
+
+Recently Coffey revisited dairy - cheese, milk, eggs -- and soon her weight began to increase.
+
+"On May 1, I quit all dairy products. I've lost 10 pounds already just by giving up cheese," she said. "I feel better, have more energy and more of everything."
+
+In addition to not having any desire to eat animals, Coffey has a wider concern for the world. Most of the livestock that is consumed by humans is grain fed.
+
+"The grain we feed animals could feed a lot of humans all over the world," she said. "And you can buy a lot of black beans for what you would spend on meat."
+...
 ***
 
 ### Fit Guy
