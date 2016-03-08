@@ -27,8 +27,7 @@ _**Some Features:**_
  * Browse foods
 
 _**Users:**_
-
-
+Users scan a product bar code in the grocery store for an instant read on a food’s health value, represented by a letter grade from A to D. Once a food has been scanned and recognized, the app offers healthier alternatives or can compare two products side-by-side.
 
 
 _**Differences:**_
