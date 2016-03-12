@@ -36,7 +36,7 @@
 * [Patrick Lencioni: Five Dysfunctions Of A Team](Five Dysfunctions Of A Team)
 * [Software Development Life Cycles](SDLC)
 * [Team Work in Software Engineering](Team Work in Software Engineering) 
-* [The Puzzle Of motivation](The Puzzle Of Motivation)
+* [The Puzzle of Motivation](The Puzzle Of Motivation)
 * [Communication](Communication)
 * [Good and Bad Practices](Good and Bad Practices)
 * [Kaizen and 5S](Kaizen-and-5S)
