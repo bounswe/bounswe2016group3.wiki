@@ -45,11 +45,13 @@
  1. User Requirements
 
    1.1. Individuals
+     * Unregistered users shall be able to sign up.
      * Users shall have a profile page.
      * Users shall have a log of consumed foods in their profile page.
      * Users shall be able to comment on other’s posts.
      * Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
      * Users shall set daily calorie threshold.
+     * Users shall be able to set profile picture and create bio on their profile page.
 
    1.2. Food Servers
      * Food servers shall have a profile page.
