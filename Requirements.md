@@ -39,6 +39,32 @@
 
 * **User:** A customer who will interact with a system either directly or indirectly.
 
+# Requirements
+
+## Functional Requirements
+ 1. User Requirements
+
+   1.1. Individuals
+     * Users shall have a profile page.
+     * Users shall have a log of consumed foods in their profile page.
+     * Users shall be able to comment on other’s posts.
+     * Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
+
+   1.2. Food Servers
+     * Food servers shall have a profile page.
+     * Food servers shall be able to provide recipes.
+ 
+
+ 2. System Requirements
+   * The system shall show ingredients of a food.
+   * The system shall warn users if a recipe has an allergic ingredient.
+   * The system shall show calorie amount in foods.
+   * The system shall show equivalent running distance at a specific pace of total calories in a food.
+   * The system shall permit users to rate foods and food servers.
+   * The system shall permit users to comment on foods and food servers.
+   * The system shall a filtering feature to restrict certain ingredients when users search for meals.
+   * The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
+   * The system shall provide suggested meals according to users’ consumption.
 
 
 References:
