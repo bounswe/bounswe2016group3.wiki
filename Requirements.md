@@ -77,8 +77,20 @@
    * The system should have both Web and Mobile versions.
    * The Web version should be supported by different browsers like Chrome, Firefox, Safari,etc
    * The mobile version should available as android.
+   * The system shall support as early as Android 4.2 Jelly Bean.
  3. Usage
    * There should be help guides and tips to help new users learn about the usage of the application.
+   * Users shall be able to share their meals on social media in one click/tapping.
+   * No more than 3 push notifications per day shall be sent.
+   * The system shall respond users in at most 5 seconds.
+   * Users shall see recommended meals on top.
+   * The system shall warn users about 
+ 4. Design
+   * Fonts shall be sans serif type and easy to read.
+   * Excessive usage of colors in GUI shall be avoided.
+   * Google Material Design guidelines shall be followed for Android version.
+ 5. 
+
  
 
 References:
