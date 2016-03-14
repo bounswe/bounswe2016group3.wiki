@@ -57,6 +57,7 @@
      * Food servers shall have a profile page.
      * Food servers shall be able to provide recipes.
      * Food servers shall have a log of top 20 users who commented and rated most in last 30 days.
+     * Food servers shall be able to create menus.
 
  2. System Requirements
    * The system shall show ingredients of a food.
@@ -69,8 +70,11 @@
    * The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
    * The system shall provide suggested meals according to users’ consumption.
    * The System shall send a warning when the user exceeds calorie threshold.
+   * The mobile application shall be compatible with Android.
+   * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
+   * The system shall provide support for visually-impaired people.
 
-## Nonfunctional Requirements
+## Non-Functional Requirements
  1. Language
    * The system language is in English.(But we may decide later to add Turkish also)
  2. Environment
