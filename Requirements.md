@@ -71,6 +71,15 @@
    * The System shall send a warning when the user exceeds calorie threshold.
 
 ## Nonfunctional Requirements
+ 1. Language
+   * The system language is in English.(But we may decide later to add Turkish also)
+ 2. Environment
+   * The system should have both Web and Mobile versions.
+   * The Web version should be supported by different browsers like Chrome, Firefox, Safari,etc
+   * The mobile version should available as android.
+ 3. Usage
+   * There should be help guides and tips to help new users learn about the usage of the application.
+ 
 
 References:
 
