@@ -77,7 +77,6 @@
    * The system shall provide suggested meals according to users’ consumption.
    * The System shall send a warning when the user exceeds calorie threshold.
    * The mobile application shall be compatible with Android.
-   * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
    * The system shall provide support for visually-impaired people.
 
 ## Non-Functional Requirements
@@ -85,11 +84,11 @@
    * The system language is in English.(But we may decide later to add Turkish also)
  2. Environment
    * The system should have both Web and Mobile versions.
-   * The Web version should be supported by different browsers like Chrome, Firefox, Safari,etc
+   * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
    * The mobile version should available as android.
    * The system shall support as early as Android 4.2 Jelly Bean.
  3. Usage
-   * There should be help guides and tips to help new users learn about the usage of the application.
+   * There shall be help guides and tips to help new users learn about the usage of the application.
    * Users shall be able to share their meals on social media in one click/tapping.
    * No more than 3 push notifications per day shall be sent.
    * The system shall respond users in at most 5 seconds.
