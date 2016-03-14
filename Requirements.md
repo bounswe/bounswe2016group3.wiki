@@ -99,7 +99,8 @@
    * Fonts shall be sans serif type and easy to read.
    * Excessive usage of colors in GUI shall be avoided.
    * Google Material Design guidelines shall be followed for Android version.
- 5. 
+ 5. Privacy
+   * There shall be legal issues involving privacy of information and intellectual property rights.
 
  
 
