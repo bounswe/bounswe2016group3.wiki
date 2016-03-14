@@ -70,6 +70,8 @@
    * The system shall provide suggested meals according to users’ consumption.
    * The System shall send a warning when the user exceeds calorie threshold.
 
+## Functional Requirements
+
 References:
 
 http://www.processimpact.com/UC/Module_3/data/downloads/glossary.html
