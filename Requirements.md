@@ -52,9 +52,12 @@
      * Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
      * Users shall set daily calorie threshold.
      * Users shall be able to set profile picture and create bio on their profile page.
-     * Users shall be able to search meals, other users, food servers, menus and recepies.
+     * Users shall be able to search meals, other users, food servers, menus and recipes.
      * Users shall be able to filter based on their preferences.
      * Users shall be able to follow other users.
+     * Users shall be able to set priority preferences to see top foods based on these preferences at menus.
+     * Users shall be able to add, edit and delete recipes.
+     * Users shall be able to rate foods.  
 
    1.2. Food Servers
      * Food servers shall have a profile page.
