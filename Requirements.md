@@ -70,7 +70,7 @@
    * The system shall provide suggested meals according to users’ consumption.
    * The System shall send a warning when the user exceeds calorie threshold.
 
-## Functional Requirements
+## Nonfunctional Requirements
 
 References:
 
