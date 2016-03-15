@@ -12,7 +12,6 @@
 #Project: #
 
 * [Requirements](Requirements)
-* [Plan](Plan)
 * [Themes/Features](Themes/Features)
 * [Personas](Personas)
 * [User Stories](User Stories and Acceptance Criteria)
@@ -29,6 +28,7 @@
 
 #Group Works: #
 * [03.02.16 Lecture Group Work](03.02.16-Lecture-Group-Work)
+* [Communication Plan](Communication Plan)
 
 #Documentations: #
 
