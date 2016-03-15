@@ -61,16 +61,17 @@
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users.
      * 1.2.3.2. Users shall be able to comment on other’s posts.
-     * 1.2.3.3. Users shall be able to rate/comment foods.   
+     * 1.2.3.3. Users shall be able to rate/comment foods. 
+     * 1.2.3.4. Users shall be able to share their meals on social media in one click/tapping.  
     * **1.2.4. Search & Filter**
      * 1.2.3.1. Users shall be able to search meals, other users, food servers, menus and recipes.
      * 1.2.3.2. Users shall be able to filter based on their preferences.
      
    * **1.3. Food Servers**
-     * Food servers shall have a profile page.
-     * Food servers shall be able to provide, edit and delete recipes.
-     * Food servers shall have a log of top 20 users who commented and rated most in last 30 days.
-     * Food servers shall be able to create menus.
+     * 1.3.1. Food servers shall have a profile page.
+     * 1.3.2. Food servers shall be able to provide, edit and delete recipes.
+     * 1.3.3. Food servers shall have a log of top 20 users who commented and rated most in last 30 days.
+     * 1.3.4. Food servers shall be able to create menus.
 
    * **1.4. Admin**
      * bla
@@ -78,16 +79,17 @@
 **2. System Requirements**
 
   * **2.1. Functional Requirements**
-     * The system shall show ingredients of a food.
-     * The system shall warn users if a recipe has an allergic ingredient.
-     * The system shall show calorie amount in foods.
-     * The system shall show equivalent running distance at a specific pace of total calories in a food.
-     * The system shall permit users to rate foods and food servers.
-     * The system shall permit users to comment on foods and food servers.
-     * The system shall a filtering feature to restrict certain ingredients when users search for meals.
-     * The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
-     * The system shall provide suggested meals according to users’ consumption.
-     * The System shall send a warning when the user exceeds calorie threshold.
+     * 2.1.1. The system shall show ingredients of a food.
+     * 2.1.2. The system shall show recommended meals for each user.
+     * 2.1.3. The system shall warn users if a recipe has an allergic ingredient.
+     * 2.1.4. The system shall show calorie amount in foods.
+     * 2.1.5. The system shall show equivalent running distance at a specific pace of total calories in a food.
+     * 2.1.6. The system shall permit users to rate foods and food servers.
+     * 2.1.7. The system shall permit users to comment on foods and food servers.
+     * 2.1.8. The system shall a filtering feature to restrict certain ingredients when users search for meals.
+     * 2.1.9. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
+     * 2.1.10. The system shall provide suggested meals according to users’ consumption.
+     * 2.1.11. The System shall send a warning when the user exceeds calorie threshold.
   
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
@@ -115,8 +117,7 @@
       * 2.2.7.2. The color scheme shall be selected properly so that colors can be differentiable by color-blind people.
 
     **Uncategorized Requirements
-      * Users shall be able to share their meals on social media in one click/tapping.
-      * Users shall see recommended meals on top.
+     
       * The system shall warn users about 
       * Fonts shall be sans serif type and easy to read.
       * Excessive usage of colors in GUI shall be avoided.
