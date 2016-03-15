@@ -93,21 +93,25 @@
   
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
-      * bla
+      * 2.2.1.1. The system shall be prepared with modular structure in order to introduce new features.
+      * 2.2.1.2. The system shall be designed with Modal-View-Controller(MVC) structure.
+      * 2.2.1.3. The system shall be coded in a readable way and commented properly.
     * **2.2.2. Portability**
-      * The system shall be available on Web and Mobile.
-      * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
-      * The mobile app shall support as early as Android 4.2 Jelly Bean.
+      * 2.2.2.1. The system shall be available on Web and Mobile.
+      * 2.2.2.2. The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
+      * 2.2.2.3. The mobile app shall support as early as Android 4.2 Jelly Bean.
     * **2.2.3. Integrity**
-      * There shall be legal issues involving privacy of information and intellectual property rights.
+      * 2.2.3.1. There shall be legal issues involving privacy of information and intellectual property rights.
+      * 2.2.3.2. User information shall be hashed with an algorithm.
     * **2.2.4. Performance**
-      * The system shall respond users in at most 5 seconds.
+      * 2.2.4.1. The system shall respond users in at most 5 seconds.
     * **2.2.5. Reliability**
-      * bla
+      * 2.2.5.1. The system shall not be crushed more than twice in a month for a single user.
+      * 2.2.5.2. The system shall save last user state before crash whenever possible.
     * **2.2.6. Usability**
-      * There shall be help guides and tips to help new users learn about the usage of the application.
-      * No more than 3 push notifications per day shall be sent.
-      * The system language is in English.
+      * 2.2.6.1. There shall be help guides and tips to help new users learn about the usage of the application.
+      * 2.2.6.2. No more than 3 push notifications per day shall be sent.
+      * 2.2.6.3. The system language is in English.
 
     **Uncategorized Requirements
       * Users shall be able to share their meals on social media in one click/tapping.
