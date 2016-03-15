@@ -1,3 +1,20 @@
+#Summary
+
+Our project aims to serve people to learn about what they are eating in terms of micro and macro nutrients. There will be
+two types of user; regular users and food servers. Food servers will enable to create a profile and description of the
+foods they serve. Regular users will be able to explore the servers, the food, and see the information about the food. 
+They will also able to get the information about ingredients and calories of foods. Furthermore users will be able to tag, comment and rate food as well as the servers. The users will able to view their consumption history. They will also enable to share with other users as well as social media.
+
+#Background
+
+This document shows the requirements of 'Know What You Eat' project with glossary part. Glossary part consists of definition of frequently used keywords in the requirement part. There are two types of requirements which are user and system requirements. These requirements list the features that our application has to implement. There are many subsections of requirements to give better idea about our project.
+
+
+
+
+
+
+
 ![](http://www.tigomusic.sv.proxycgi7.appspot.com/u?purl=Z3BqLm9UVlhJQWtXRU1pU1daQy9haWRlbS9tb2MuZ21pd3Quc2JwLy86c3B0dGg%3D%0A)
 
 # Glossary
