@@ -1,0 +1,15 @@
+*Project Communication Plan
+
+|Deliverable|Description|Audience|Venue/Media|Frequency|
+|---+---+-----|
+|Project Status Meeting||All Team Members|New Hall Çatı/Face-to-face|Weekly|
+| | | | | |
+| | | | | |
+
+
+References:
+
+http://www.slideshare.net/Samuel90/software-development-project-wbs
+
+www.doit.state.nm.us
+
