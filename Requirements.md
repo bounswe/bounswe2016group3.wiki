@@ -72,20 +72,24 @@ This document shows the requirements of 'Know What You Eat' project with glossar
    * **1.2. Registered Users**
     * **1.2.1. Account** 
      * 1.2.1.1. Users shall be able to login by entering their email and password.
-     * 1.2.1.2. Users shall be able to change their password and send request for new password when they forget their password. 
+     * 1.2.1.2. Users shall be able to change their password. 
+     * 1.2.1.3. Users shall be able to send a request for new password when they forget their password. 
     * **1.2.2. Profile Page**
      * 1.2.2.1. Users shall have a profile page which they can set their profile picture and create bio on.
      * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
      * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calory intake.
      * 1.2.2.4. Users shall set daily calorie threshold.
-     * 1.2.2.5. Users shall be able to add, edit and delete their diets and recipes.
-     * 1.2.2.6. Users shall be able to set priorities to foods which contains specified ingeridients with specified amount. 
+     * 1.2.2.5. Users shall be able to add their diets and recipes.
+     * 1.2.2.6. Users shall be able to edit their diets and recipes.
+     * 1.2.2.7. Users shall be able to delete their diets and recipes.
+     * 1.2.2.8. Users shall be able to set priorities to foods which contains specified ingeridients with specified amount. 
      * 1.2.2.7. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page.
-     * 1.2.3.2. Users shall be able to rate/comment foods and food servers.
-     * 1.2.3.3. Users shall be able to share rate/comments food/food servers on Twitter and Facebook.  
-     * 1.2.3.4. Users shall be able to tag following users to show who they are eating with.
+     * 1.2.3.2. Users shall be able to rate foods and food servers.
+     * 1.2.3.3. Users shall be able to comment foods and food servers.
+     * 1.2.3.4. Users shall be able to share rate/comments food/food servers on Twitter and Facebook.  
+     * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
     * **1.2.4. Search & Filter**
      * 1.2.3.1. Registered users shall be able to search as stated 1.1.1.
      * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calory threshold specified on their profile page when they search for specific foods.
@@ -101,8 +105,9 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
 
    * **1.4. Admin**
-     * 1.4.1. Admin shall create new user profile, modify all existing ones.
-     * 1.4.2. Admin shall have an access to every registered user's and food server's profile and log.
+     * 1.4.1. Admin shall be able to create new user profiles
+     * 1.4.2  Admin shall be able to modify all existing profiles.
+     * 1.4.3. Admin shall have an access to every registered user's and food server's profile and log.
  
 **2. System Requirements**
 
@@ -123,17 +128,18 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.14. The system shall keep daily calories treshold of each user.
      * 2.1.15. The system shall send a warning when the user exceeds calorie threshold.
      * 2.1.16. The system shall let users to add recipes.
-     * 2.1.17. The system shall let users to edit and delete their own recipes.
-     * 2.1.18. The system shall keeps information about recipes like ingredients and calories.
-     * 2.1.19. The system shall show recommended meals for each user.
-     * 2.1.20. The system shall warn users if a recipe has an allergic ingredient.
-     * 2.1.21. The system shall show calorie amount in foods.
-     * 2.1.22. The system shall show equivalent running distance at a specific pace of total calories in a food.
-     * 2.1.23. The system shall permit users to rate foods and food servers.
-     * 2.1.24. The system shall permit users to comment on foods and food servers.
-     * 2.1.25. The system shall a filtering feature to restrict certain ingredients when users search for meals.
-     * 2.1.26. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
-     * 2.1.27. The system shall provide suggested meals according to users’ consumption.
+     * 2.1.17. The system shall let users to edit their own recipes.
+     * 2.1.18. The system shall let users to delete their own recipes. 
+     * 2.1.19. The system shall keeps information about recipes like ingredients and calories.
+     * 2.1.20. The system shall show recommended meals for each user.
+     * 2.1.21. The system shall warn users if a recipe has an allergic ingredient.
+     * 2.1.22. The system shall show calorie amount in foods.
+     * 2.1.23. The system shall show equivalent running distance at a specific pace of total calories in a food.
+     * 2.1.24. The system shall permit users to rate foods and food servers.
+     * 2.1.25. The system shall permit users to comment on foods and food servers.
+     * 2.1.26. The system shall a filtering feature to restrict certain ingredients when users search for meals.
+     * 2.1.27. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
+     * 2.1.28. The system shall provide suggested meals according to users’ consumption.
   
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
