@@ -84,8 +84,8 @@
     * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
 
    * **1.4. Admin**
-     * Admin shall create new user profile, modify all existing ones.
-     * Admin shall have an access to every registered user's and food server's profile and log.
+     * 1.4.1. Admin shall create new user profile, modify all existing ones.
+     * 1.4.2. Admin shall have an access to every registered user's and food server's profile and log.
  
 **2. System Requirements**
 
