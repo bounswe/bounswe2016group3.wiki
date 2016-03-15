@@ -91,21 +91,29 @@
      * The mobile application shall be compatible with Android.
      * The system shall provide support for visually-impaired people.
   
-   * **2.2. Nonfunctional Requirements**
-     * **2.2.1. Flexibility**
-     * **2.2.2. Portability**
-       * The system shall be available on Web and Mobile.
-       * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
-       * The mobile app shall support as early as Android 4.2 Jelly Bean.
-     * **2.2.3. Integrity**
-       * There shall be legal issues involving privacy of information and intellectual property rights.
-     * **2.2.4. Performance**
-       * The system shall respond users in at most 5 seconds.
-     * **2.2.5. Reliability**
-     * **2.2.6. Usability**
-       * There shall be help guides and tips to help new users learn about the usage of the application.
-       * No more than 3 push notifications per day shall be sent.
-       * The system language is in English.
+  * **2.2. Nonfunctional Requirements**
+
+    * **2.2.1. Flexibility**
+      * bla
+
+    * **2.2.2. Portability**
+      * The system shall be available on Web and Mobile.
+      * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
+      * The mobile app shall support as early as Android 4.2 Jelly Bean.
+
+    * **2.2.3. Integrity**
+      * There shall be legal issues involving privacy of information and intellectual property rights.
+
+    * **2.2.4. Performance**
+      * The system shall respond users in at most 5 seconds.
+
+    * **2.2.5. Reliability**
+      * bla
+
+    * **2.2.6. Usability**
+      * There shall be help guides and tips to help new users learn about the usage of the application.
+      * No more than 3 push notifications per day shall be sent.
+      * The system language is in English.
 
     **Uncategorized Requirements
       * Users shall be able to share their meals on social media in one click/tapping.
