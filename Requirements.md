@@ -85,6 +85,7 @@
 
    * **1.4. Admin**
      * Admin shall create new user profile, modify all existing ones.
+     * Admin shall have an access to every registered user's and food server's profile and log.
  
 **2. System Requirements**
 
