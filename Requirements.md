@@ -85,27 +85,30 @@
      * 2.1.1. The system shall request email address and password in order to register a user.
      * 2.1.2. The system shall be validate email address by sending a unique code.
      * 2.1.3. The system shall encrypt user password with MD5 hashing before saving user to a database.
-
      * 2.1.4. The system shall let user log in by confirming given email address and password from database.
      * 2.1.5. The system shall block user for 5 minutes after 15 failured log in trials.
      * 2.1.6. The system shall remember user for 60 days if user wants so.
-
      * 2.1.7. The system shall send a unique code to the user if user indicates that he/she forgot password.
      * 2.1.8. The system shall let user to assign a new password if entered reset code matches with that is sent.
      * 2.1.9. The system shall remove all sessions and cookies about user when password is reset.
-
-     * 2.1.10. The system shall show ingredients of a food.
-     * 2.1.11. The system shall show ingredients of a food.
-     * 2.1.12. The system shall show recommended meals for each user.
-     * 2.1.13. The system shall warn users if a recipe has an allergic ingredient.
-     * 2.1.14. The system shall show calorie amount in foods.
-     * 2.1.15. The system shall show equivalent running distance at a specific pace of total calories in a food.
-     * 2.1.16. The system shall permit users to rate foods and food servers.
-     * 2.1.17. The system shall permit users to comment on foods and food servers.
-     * 2.1.18. The system shall a filtering feature to restrict certain ingredients when users search for meals.
-     * 2.1.19. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
-     * 2.1.20. The system shall provide suggested meals according to users’ consumption.
-     * 2.1.21. The System shall send a warning when the user exceeds calorie threshold.
+     * 2.1.10. The system shall let users upload a profile picture with maximum size of 2 MB.
+     * 2.1.11. The system shall let users enter a bio text with maximum of 200 characters.
+     * 2.1.12. The system shall keep diet and food preferences of each user.
+     * 2.1.13. The system shall save foods consumed by each user.
+     * 2.1.14. The system shall keep daily calories treshold of each user.
+     * 2.1.15. The system shall send a warning when the user exceeds calorie threshold.
+     * 2.1.16. The system shall let users to add recipes.
+     * 2.1.17. The system shall let users to edit and delete their own recipes.
+     * 2.1.18. The system shall keeps information about recipes like ingredients and calories.
+     * 2.1.19. The system shall show recommended meals for each user.
+     * 2.1.20. The system shall warn users if a recipe has an allergic ingredient.
+     * 2.1.21. The system shall show calorie amount in foods.
+     * 2.1.22. The system shall show equivalent running distance at a specific pace of total calories in a food.
+     * 2.1.23. The system shall permit users to rate foods and food servers.
+     * 2.1.24. The system shall permit users to comment on foods and food servers.
+     * 2.1.25. The system shall a filtering feature to restrict certain ingredients when users search for meals.
+     * 2.1.26. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
+     * 2.1.27. The system shall provide suggested meals according to users’ consumption.
   
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
