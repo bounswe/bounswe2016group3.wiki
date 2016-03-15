@@ -3,7 +3,7 @@
 |Deliverable|Description|Audience|Venue/Media|Frequency|
 |---+---+-----|
 |Project status meeting| |Project team members|New Hall Çatı/Face-to-face|Weekly|
-|Assignment status meeting| |Assigned team members |Slack|As Needed|
+|Assignment status meeting| |Assigned team members |Slack/WhatsApp/mail|As Needed|
 |Customer meeting| | | |As required|
 
 
