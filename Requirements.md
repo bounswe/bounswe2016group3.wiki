@@ -19,7 +19,7 @@
 
 * **Food Preferences:** The selection of one food over another.
 
-* **Food Provider:** Supplier of food to consumers.
+* **Food Server:** Supplier of food to consumers.
 
 * **Gluten:** A mixture of two proteins present in cereal grains, especially wheat.
 
@@ -37,7 +37,11 @@
 
 * **Recipe:** A set of instructions for preparing a particular dish, including a list of the ingredients required.
 
-* **User:** A customer who will interact with a system either directly or indirectly.
+* **Regular Customer:** A customer who eats from a food server regularly and also comment/rate meals of that food server frequently.
+
+* **Unregistered User:** A customer which is not registered to system and have only search permission in application/website.
+
+* **User:** A registered customer who will interact with a system either directly or indirectly.
 
 # Requirements
 
