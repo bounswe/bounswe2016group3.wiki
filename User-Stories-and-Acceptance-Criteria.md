@@ -20,7 +20,7 @@
  * Number of information entries should not exceed 10.
  * Each information entry should not exceed 140 characters.
 
-* As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals. // This might also be an acceptance criteria
+* As a fit person I want an app that lets me filter food around me by calories and percentage of fat so that I can avoid high calorie meals.
 
 * As a fit person, I want to see how many miles of running and swimming it takes to burn calories that I have just consumed which is calculated according to my pace and weight so that I can reconsider my preferences.
  * Running and swimming symbols should be smaller than the food picture.
