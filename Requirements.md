@@ -88,8 +88,6 @@
      * The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
      * The system shall provide suggested meals according to users’ consumption.
      * The System shall send a warning when the user exceeds calorie threshold.
-     * The mobile application shall be compatible with Android.
-     * The system shall provide support for visually-impaired people.
   
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
@@ -112,6 +110,9 @@
       * 2.2.6.1. There shall be help guides and tips to help new users learn about the usage of the application.
       * 2.2.6.2. No more than 3 push notifications per day shall be sent.
       * 2.2.6.3. The system language is in English.
+    * **2.2.7. Accessibility**
+      * 2.2.7.1. The system shall provide support for visually-impaired people.
+      * 2.2.7.2. The color scheme shall be selected properly so that colors can be differentiable by color-blind people.
 
     **Uncategorized Requirements
       * Users shall be able to share their meals on social media in one click/tapping.
