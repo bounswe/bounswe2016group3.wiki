@@ -41,6 +41,7 @@
 
 # Requirements
 
+
  **1. User Requirements**
 
    * **1.1. Unregistered Users**
@@ -54,19 +55,20 @@
     * **1.2.2. Profile Page**
      * 1.2.2.1. Users shall have a profile page which they can set their profile picture and create bio on.
      * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
-     * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional intake.
+     * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calory intake.
      * 1.2.2.4. Users shall set daily calorie threshold.
-     * 1.2.2.5. Users shall be able to add, edit and delete recipes.
-     * 1.2.2.6. Users shall be able to set priorities foods which contains specified ingeridients with specified amount. 
+     * 1.2.2.5. Users shall be able to add, edit and delete their diets and recipes.
+     * 1.2.2.6. Users shall be able to set priorities to foods which contains specified ingeridients with specified amount. 
+     * 1.2.2.7. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
     * **1.2.3. Actions**
-     * 1.2.3.1. Users shall be able to follow other users to see their profile page and tag them.
-     * 1.2.3.2. Users shall be able to rate/comment foods and food servers. 
+     * 1.2.3.1. Users shall be able to follow other users to see their profile page.
+     * 1.2.3.2. Users shall be able to rate/comment foods and food servers.
      * 1.2.3.3. Users shall be able to share rate/comments food/food servers on Twitter and Facebook.  
+     * 1.2.3.4. Users shall be able to tag following users to show who they are eating with.
     * **1.2.4. Search & Filter**
      * 1.2.3.1. Registered users shall be able to search as stated 1.1.1.
      * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calory threshold specified on their profile page when they search for foods.
      * 1.2.3.3. 
-     
      
    * **1.3. Food Servers**
      * Food servers shall have a profile page.
