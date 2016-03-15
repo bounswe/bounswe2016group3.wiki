@@ -84,7 +84,7 @@
     * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
 
    * **1.4. Admin**
-     * bla
+     * Admin shall create new user profile, modify all existing ones.
  
 **2. System Requirements**
 
