@@ -57,7 +57,7 @@
      * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional intake.
      * 1.2.2.4. Users shall set daily calorie threshold.
      * 1.2.2.5. Users shall be able to add, edit and delete recipes.
-     * 1.2.2.6. Users shall be able to set priorities according to specified ingeridients and 
+     * 1.2.2.6. Users shall be able to set priorities foods which contains specified ingeridients with specified amount. 
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page and tag them.
      * 1.2.3.2. Users shall be able to rate/comment foods and food servers. 
