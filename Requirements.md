@@ -43,7 +43,9 @@
 
  1. User Requirements
 
-   1.1. Individuals
+   1.1. Unregistered Users
+
+   1.2. Registered Users
      * Unregistered users shall be able to sign up by email and password.
      * Users shall have a profile page.
      * Users shall have a log of consumed foods in their profile page.
@@ -58,11 +60,13 @@
      * Users shall be able to add, edit and delete recipes.
      * Users shall be able to rate foods.  
 
-   1.2. Food Servers
+   1.3. Food Servers
      * Food servers shall have a profile page.
      * Food servers shall be able to provide, edit and delete recipes.
      * Food servers shall have a log of top 20 users who commented and rated most in last 30 days.
      * Food servers shall be able to create menus.
+
+   1.4. Admin
 
  2. System Requirements
 
