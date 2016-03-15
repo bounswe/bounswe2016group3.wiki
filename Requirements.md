@@ -67,8 +67,8 @@
      * 1.2.3.4. Users shall be able to tag following users to show who they are eating with.
     * **1.2.4. Search & Filter**
      * 1.2.3.1. Registered users shall be able to search as stated 1.1.1.
-     * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calory threshold specified on their profile page when they search for foods.
-     * 1.2.3.3. 
+     * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calory threshold specified on their profile page when they search for specific foods.
+     * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profil page when they search for specific foods.
      
    * **1.3. Food Servers**
      * Food servers shall have a profile page.
