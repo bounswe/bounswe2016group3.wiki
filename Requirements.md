@@ -71,10 +71,11 @@
      * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profil page when they search for specific foods.
      
    * **1.3. Food Servers**
-     * Food servers shall have a profile page.
-     * Food servers shall be able to provide, edit and delete recipes.
-     * Food servers shall have a log of top 20 users who commented and rated most in last 30 days.
-     * Food servers shall be able to create menus.
+    * 1.3.1. Food servers shall have a profile page which they can publish their menus.
+    * 1.3.2. Food servers shall be able to give recepies to system to determine each food's ingredient and calories on their menu.
+    * 1.3.3. Food servers shall have a log of top 20 users who commented and rated most in last 30 days to give them special offers and discounts.
+    * 1.3.4. Food servers shall be able to receive ratings to foods on menu every week. 
+    * 1.3.5. Food servers shall be able to edit their recipes and menus.
 
    * **1.4. Admin**
      * bla
