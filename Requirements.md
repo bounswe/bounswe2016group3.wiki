@@ -41,7 +41,6 @@
 
 # Requirements
 
-## Functional Requirements
  1. User Requirements
 
    1.1. Individuals
@@ -66,40 +65,42 @@
      * Food servers shall be able to create menus.
 
  2. System Requirements
-   * The system shall show ingredients of a food.
-   * The system shall warn users if a recipe has an allergic ingredient.
-   * The system shall show calorie amount in foods.
-   * The system shall show equivalent running distance at a specific pace of total calories in a food.
-   * The system shall permit users to rate foods and food servers.
-   * The system shall permit users to comment on foods and food servers.
-   * The system shall a filtering feature to restrict certain ingredients when users search for meals.
-   * The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
-   * The system shall provide suggested meals according to users’ consumption.
-   * The System shall send a warning when the user exceeds calorie threshold.
-   * The mobile application shall be compatible with Android.
-   * The system shall provide support for visually-impaired people.
 
-## Non-Functional Requirements
- 1. Language
-   * The system language is in English.(But we may decide later to add Turkish also)
- 2. Environment
-   * The system should have both Web and Mobile versions.
-   * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
-   * The mobile version should available as android.
-   * The system shall support as early as Android 4.2 Jelly Bean.
- 3. Usage
-   * There shall be help guides and tips to help new users learn about the usage of the application.
-   * Users shall be able to share their meals on social media in one click/tapping.
-   * No more than 3 push notifications per day shall be sent.
-   * The system shall respond users in at most 5 seconds.
-   * Users shall see recommended meals on top.
-   * The system shall warn users about 
- 4. Design
-   * Fonts shall be sans serif type and easy to read.
-   * Excessive usage of colors in GUI shall be avoided.
-   * Google Material Design guidelines shall be followed for Android version.
- 5. Privacy
-   * There shall be legal issues involving privacy of information and intellectual property rights.
+   2.1. Functional Requirements
+     * The system shall show ingredients of a food.
+     * The system shall warn users if a recipe has an allergic ingredient.
+     * The system shall show calorie amount in foods.
+     * The system shall show equivalent running distance at a specific pace of total calories in a food.
+     * The system shall permit users to rate foods and food servers.
+     * The system shall permit users to comment on foods and food servers.
+     * The system shall a filtering feature to restrict certain ingredients when users search for meals.
+     * The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
+     * The system shall provide suggested meals according to users’ consumption.
+     * The System shall send a warning when the user exceeds calorie threshold.
+     * The mobile application shall be compatible with Android.
+     * The system shall provide support for visually-impaired people.
+  
+   2.2. Nonfunctional Requirements
+     * Language
+      * The system language is in English.(But we may decide later to add Turkish also)
+     * Environment
+      * The system should have both Web and Mobile versions.
+      * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
+      * The mobile version should available as android.
+      * The system shall support as early as Android 4.2 Jelly Bean.
+     * Usage
+      * There shall be help guides and tips to help new users learn about the usage of the application.
+      * Users shall be able to share their meals on social media in one click/tapping.
+      * No more than 3 push notifications per day shall be sent.
+      * The system shall respond users in at most 5 seconds.
+      * Users shall see recommended meals on top.
+      * The system shall warn users about 
+     * Design
+      * Fonts shall be sans serif type and easy to read.
+      * Excessive usage of colors in GUI shall be avoided.
+      * Google Material Design guidelines shall be followed for Android version.
+     * Privacy
+      * There shall be legal issues involving privacy of information and intellectual property rights.
 
  
 
