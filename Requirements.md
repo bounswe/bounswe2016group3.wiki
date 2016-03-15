@@ -41,36 +41,43 @@
 
 # Requirements
 
- 1. User Requirements
+ **1. User Requirements**
 
-   1.1. Unregistered Users
+   * **1.1. Unregistered Users**
+     * 1.1.1. Unregistered users shall be able to do search for meals, other users, food servers, recipes, menus and the ingeridients of a food.
+     * 1.1.2. Unregistered users shall be able to sign up by email and password.
 
-   1.2. Registered Users
-     * Unregistered users shall be able to sign up by email and password.
-     * Users shall have a profile page.
-     * Users shall have a log of consumed foods in their profile page.
-     * Users shall be able to comment on other’s posts.
-     * Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
-     * Users shall set daily calorie threshold.
-     * Users shall be able to set profile picture and create bio on their profile page.
-     * Users shall be able to search meals, other users, food servers, menus and recipes.
-     * Users shall be able to filter based on their preferences.
-     * Users shall be able to follow other users.
-     * Users shall be able to set priority preferences to see top foods based on these preferences at menus.
-     * Users shall be able to add, edit and delete recipes.
-     * Users shall be able to rate foods.  
-
-   1.3. Food Servers
+   * **1.2. Registered Users**
+    * **1.2.1. Account** 
+     * 1.2.1.1. Users shall be able to login by entering their email and password.
+     * 1.2.1.2. Users shall be able to change their password and send request for new password when they forget their password. 
+    * **1.2.2. Profile Page**
+     * 1.2.2.1. Users shall have a profile page.
+     * 1.2.2.2. Users shall be able to set profile picture and create bio on their profile page.
+     * 1.2.2.3. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
+     * 1.2.2.4. Users shall have a log of consumed foods on their profile page.
+     * 1.2.2.5. Users shall set daily calorie threshold.
+     * 1.2.2.6. Users shall be able to add, edit and delete recipes.
+    * **1.2.3. Actions**
+     * 1.2.3.1. Users shall be able to follow other users.
+     * 1.2.3.2. Users shall be able to comment on other’s posts.
+     * 1.2.3.3. Users shall be able to rate/comment foods.   
+    * **1.2.4. Search & Filter**
+     * 1.2.3.1. Users shall be able to search meals, other users, food servers, menus and recipes.
+     * 1.2.3.2. Users shall be able to filter based on their preferences.
+     
+   * **1.3. Food Servers**
      * Food servers shall have a profile page.
      * Food servers shall be able to provide, edit and delete recipes.
      * Food servers shall have a log of top 20 users who commented and rated most in last 30 days.
      * Food servers shall be able to create menus.
 
-   1.4. Admin
+   * **1.4. Admin**
+     * bla
+ 
+**2. System Requirements**
 
- 2. System Requirements
-
-   2.1. Functional Requirements
+  * **2.1. Functional Requirements**
      * The system shall show ingredients of a food.
      * The system shall warn users if a recipe has an allergic ingredient.
      * The system shall show calorie amount in foods.
@@ -84,7 +91,7 @@
      * The mobile application shall be compatible with Android.
      * The system shall provide support for visually-impaired people.
   
-   2.2. Nonfunctional Requirements
+   * **2.2. Nonfunctional Requirements**
      * Language
       * The system language is in English.(But we may decide later to add Turkish also)
      * Environment
