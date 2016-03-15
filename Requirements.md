@@ -92,26 +92,28 @@
      * The system shall provide support for visually-impaired people.
   
    * **2.2. Nonfunctional Requirements**
-     * Language
-      * The system language is in English.(But we may decide later to add Turkish also)
-     * Environment
-      * The system should have both Web and Mobile versions.
-      * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
-      * The mobile version should available as android.
-      * The system shall support as early as Android 4.2 Jelly Bean.
-     * Usage
-      * There shall be help guides and tips to help new users learn about the usage of the application.
+     * **2.2.1. Flexibility**
+     * **2.2.2. Portability**
+       * The system shall be available on Web and Mobile.
+       * The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
+       * The mobile app shall support as early as Android 4.2 Jelly Bean.
+     * **2.2.3. Integrity**
+       * There shall be legal issues involving privacy of information and intellectual property rights.
+     * **2.2.4. Performance**
+       * The system shall respond users in at most 5 seconds.
+     * **2.2.5. Reliability**
+     * **2.2.6. Usability**
+       * There shall be help guides and tips to help new users learn about the usage of the application.
+       * No more than 3 push notifications per day shall be sent.
+       * The system language is in English.
+
+    **Uncategorized Requirements
       * Users shall be able to share their meals on social media in one click/tapping.
-      * No more than 3 push notifications per day shall be sent.
-      * The system shall respond users in at most 5 seconds.
       * Users shall see recommended meals on top.
       * The system shall warn users about 
-     * Design
       * Fonts shall be sans serif type and easy to read.
       * Excessive usage of colors in GUI shall be avoided.
       * Google Material Design guidelines shall be followed for Android version.
-     * Privacy
-      * There shall be legal issues involving privacy of information and intellectual property rights.
 
  
 
