@@ -28,7 +28,7 @@
 
 #Group Works: #
 * [03.02.16 Lecture Group Work](03.02.16-Lecture-Group-Work)
-* [Communication Plan](Communication Plan)
+* [Project Communication Plan](Project Communication Plan)
 
 #Documentations: #
 
