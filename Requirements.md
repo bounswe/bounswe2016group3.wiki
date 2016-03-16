@@ -125,7 +125,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.11. The system shall let users enter a bio text with maximum of 200 characters.
      * 2.1.12. The system shall keep diet and food preferences of each user.
      * 2.1.13. The system shall save foods consumed by each user.
-     * 2.1.14. The system shall keep daily calories treshold of each user.
+     * 2.1.14. The system shall keep daily calories threshold of each user.
      * 2.1.15. The system shall send a warning when the user exceeds calorie threshold.
      * 2.1.16. The system shall let users to add recipes.
      * 2.1.17. The system shall let users to edit their own recipes.
@@ -146,6 +146,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 2.2.1.1. The system shall be prepared with modular structure in order to introduce new features.
       * 2.2.1.2. The system shall be designed with Modal-View-Controller(MVC) structure.
       * 2.2.1.3. The system shall be coded in a readable way and commented properly.
+      * 2.2.1.4. The system shall be coded in a simple way that another developer can easily understand.
     * **2.2.2. Portability**
       * 2.2.2.1. The system shall be available on Web and Mobile.
       * 2.2.2.2. The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
@@ -161,7 +162,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * **2.2.6. Usability**
       * 2.2.6.1. There shall be help guides and tips to help new users learn about the usage of the application.
       * 2.2.6.2. No more than 3 push notifications per day shall be sent.
-      * 2.2.6.3. The system language is in English.
+      * 2.2.6.3. The system language is English.
     * **2.2.7. Accessibility**
       * 2.2.7.1. The system shall provide support for visually-impaired people.
       * 2.2.7.2. The color scheme shall be selected properly so that colors can be differentiable by color-blind people.
