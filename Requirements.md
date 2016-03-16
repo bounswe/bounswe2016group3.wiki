@@ -167,14 +167,6 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 2.2.7.1. The system shall provide support for visually-impaired people.
       * 2.2.7.2. The color scheme shall be selected properly so that colors can be differentiable by color-blind people.
 
-    **Uncategorized Requirements
-     
-      * The system shall warn users about 
-      * Fonts shall be sans serif type and easy to read.
-      * Excessive usage of colors in GUI shall be avoided.
-      * Google Material Design guidelines shall be followed for Android version.
-
- 
 
 References:
 
