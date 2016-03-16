@@ -17,6 +17,7 @@
 * [Personas](Personas)
 * [User Stories](User Stories and Acceptance Criteria)
 * [Domain Analysis](Domain Analysis)
+* [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 
 #Meetings: #
 
