@@ -18,6 +18,7 @@
 * [User Stories](User Stories and Acceptance Criteria)
 * [Domain Analysis](Domain Analysis)
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
+* [Project Communication Plan](Project Communication Plan)
 
 #Meetings: #
 
@@ -30,7 +31,6 @@
 
 #Group Works: #
 * [03.02.16 Lecture Group Work](03.02.16-Lecture-Group-Work)
-* [Project Communication Plan](Project Communication Plan)
 
 #Documentations: #
 
