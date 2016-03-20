@@ -106,8 +106,9 @@ This document shows the requirements of 'Know What You Eat' project with glossar
 
    * **1.4. Admin**
      * 1.4.1. Admin shall be able to create new user profiles.
-     * 1.4.2  Admin shall be able to modify all existing profiles.
-     * 1.4.3. Admin shall have an access to every registered user's and food server's profile and log.
+     * 1.4.2. Admin shall be able to modify all existing profiles.
+     * 1.4.3. Admin shall be able to delete any existing profiles.
+     * 1.4.4. Admin shall have an access to every registered user's and food server's profile and log.
  
 **2. System Requirements**
 
@@ -118,7 +119,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.4. The system shall let user log in by confirming given email address and password from database.
      * 2.1.5. The system shall block user for 5 minutes after 15 failed log in trials.
      * 2.1.6. The system shall remember user for 60 days if user wants so.
-     * 2.1.7. The system shall send a unique code to the user if user indicates that he/she forgot password.
+     * 2.1.7. The system shall send a unique code to the user email address(which has been saved in the system) if user indicates that he/she forgot password.
      * 2.1.8. The system shall let user to assign a new password if entered reset code matches with that is sent.
      * 2.1.9. The system shall remove all sessions and cookies about user when password is reset.
      * 2.1.10. The system shall let users upload a profile picture with maximum size of 2 MB.
