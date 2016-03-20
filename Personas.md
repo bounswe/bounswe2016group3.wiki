@@ -15,7 +15,7 @@ she wants to share what she eats and at which restaurant she eats on social medi
 
 -*Egemen Can GÖK*-
 
-![](http://picresize.com/images/rsz_10903556_1427715517519491_989999566_n.jpg)
+![](https://scontent.cdninstagram.com/hphotos-xfa1/t51.2885-15/s320x320/e15/11357432_1599243846992380_492924129_n.jpg)
 
  Egemen is a 21 years old MIS student at Bogazici University. He is also a sailor athlete since 2007 and now he prepares for Rio Olympics 2016. He is aware of that how much fitness affects his techniques on boat so he tries to improve his balance, strength, speed, endurance and quick decision making skills with an intense training routine. He goes to gym for weight lifting workouts, runs 5-10 miles, swims, rides bicycle.
 
