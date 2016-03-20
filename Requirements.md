@@ -66,7 +66,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
  **1. User Requirements**
 
    * **1.1. Unregistered Users**
-     * 1.1.1. Unregistered users shall be able to do search  with tags for meals, other users, food servers, recipes, menus and the ingeridients of a food.
+     * 1.1.1. Unregistered users shall be able to do search  with tags for meals, other users, food servers, recipes, menus and the ingredients of a food.
      * 1.1.2. Unregistered users shall be able to sign up by email and password.
 
    * **1.2. Registered Users**
@@ -77,12 +77,12 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * **1.2.2. Profile Page**
      * 1.2.2.1. Users shall have a profile page which they can set their profile picture and create bio on.
      * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
-     * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calory intake.
+     * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calorie intake.
      * 1.2.2.4. Users shall set daily calorie threshold.
      * 1.2.2.5. Users shall be able to add their diets and recipes.
      * 1.2.2.6. Users shall be able to edit their diets and recipes.
      * 1.2.2.7. Users shall be able to delete their diets and recipes.
-     * 1.2.2.8. Users shall be able to set priorities to foods which contains specified ingeridients with specified amount. 
+     * 1.2.2.8. Users shall be able to set priorities to foods which contains specified ingredients with specified amount. 
      * 1.2.2.7. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page.
@@ -92,12 +92,12 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
     * **1.2.4. Search & Filter**
      * 1.2.3.1. Registered users shall be able to search as stated 1.1.1.
-     * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calory threshold specified on their profile page when they search for specific foods.
-     * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profil page when they search for specific foods.
+     * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
+     * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profile page when they search for specific foods.
      
    * **1.3. Food Servers**
     * 1.3.1. Food servers shall have a profile page which they can publish their menus.
-    * 1.3.2. Food servers shall be able to give recepies to system to determine each food's ingredient and calories on their menu.
+    * 1.3.2. Food servers shall be able to give recipes to system to determine each food's ingredient and calories on their menu.
     * 1.3.3. Food servers shall have a log of top 20 users who commented and rated most in last 30 days to give them special offers and discounts.
     * 1.3.4. Food servers shall be able to receive ratings to foods on menu every week. 
     * 1.3.5. Food servers shall be able to edit their recipes and menus.
@@ -105,7 +105,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
 
    * **1.4. Admin**
-     * 1.4.1. Admin shall be able to create new user profiles
+     * 1.4.1. Admin shall be able to create new user profiles.
      * 1.4.2  Admin shall be able to modify all existing profiles.
      * 1.4.3. Admin shall have an access to every registered user's and food server's profile and log.
  
@@ -116,7 +116,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.2. The system shall be validate email address by sending a unique code.
      * 2.1.3. The system shall encrypt user password with MD5 hashing before saving user to a database.
      * 2.1.4. The system shall let user log in by confirming given email address and password from database.
-     * 2.1.5. The system shall block user for 5 minutes after 15 failured log in trials.
+     * 2.1.5. The system shall block user for 5 minutes after 15 failed log in trials.
      * 2.1.6. The system shall remember user for 60 days if user wants so.
      * 2.1.7. The system shall send a unique code to the user if user indicates that he/she forgot password.
      * 2.1.8. The system shall let user to assign a new password if entered reset code matches with that is sent.
