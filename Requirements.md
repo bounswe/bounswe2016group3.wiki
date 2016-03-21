@@ -21,6 +21,8 @@ This document shows the requirements of 'Know What You Eat' project with glossar
 
 * **Allergy:** A damaging immune response by the body to a substance.
 
+* **Block:** Stop somebody from interacting with another user.
+
 * **Calorie:** A measure of the energy released by food as it is digested by the human body.
 
 * **Celiac Disease:** Celiac disease is an autoimmune disorder that can occur in genetically predisposed people where the ingestion of gluten leads to damage in the small intestine.
@@ -59,6 +61,8 @@ This document shows the requirements of 'Know What You Eat' project with glossar
 * **Unregistered User:** A customer which is not registered to system and have only search permission in application/website.
 
 * **User:** A registered customer who will interact with a system either directly or indirectly.
+
+* **Threshold:** Minimum level or value above which something will take place, and below it will not.
 
 # Requirements
 
