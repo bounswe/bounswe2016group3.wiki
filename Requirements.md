@@ -56,13 +56,13 @@ This document shows the requirements of 'Know What You Eat' project with glossar
 
 * **Recipe:** A set of instructions for preparing a particular dish, including a list of the ingredients required.
 
+* **Threshold:** Minimum level or value above which something will take place, and below it will not.
+
 * **Top Customer:** A customer who eats from a specific food server regularly become that food server's top user.
 
 * **Unregistered User:** A customer which is not registered to system and have only search permission in application/website.
 
 * **User:** A registered customer who will interact with a system either directly or indirectly.
-
-* **Threshold:** Minimum level or value above which something will take place, and below it will not.
 
 # Requirements
 
