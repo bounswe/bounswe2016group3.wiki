@@ -56,7 +56,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
 
 * **Recipe:** A set of instructions for preparing a particular dish, including a list of the ingredients required.
 
-* **Regular Customer:** A customer who eats from a food server regularly and also comment/rate meals of that food server frequently.
+* **Top Customer:** A customer who eats from a specific food server regularly become that food server's top user.
 
 * **Unregistered User:** A customer which is not registered to system and have only search permission in application/website.
 
@@ -70,7 +70,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
  **1. User Requirements**
 
    * **1.1. Unregistered Users**
-     * 1.1.1. Unregistered users shall be able to do search  with tags for meals, other users, food servers, recipes, menus and the ingredients of a food.
+     * 1.1.1. Unregistered users shall be able to do search  with semantic tags for meals, other users, food servers, recipes, menus and the ingredients of a food.
      * 1.1.2. Unregistered users shall be able to sign up by email and password.
 
    * **1.2. Registered Users**
@@ -83,36 +83,37 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
      * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calorie intake.
      * 1.2.2.4. Users shall set daily calorie threshold.
-     * 1.2.2.5. Users shall be able to add their diets and recipes.
-     * 1.2.2.6. Users shall be able to edit their diets and recipes.
-     * 1.2.2.7. Users shall be able to delete their diets and recipes.
-     * 1.2.2.8. Users shall be able to set priorities to foods which contains specified ingredients with specified amount. 
-     * 1.2.2.7. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
+     * 1.2.2.5. Users shall be able to set priorities to foods which contains specified ingredients with specified amount. 
+     * 1.2.2.6. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
+     * 1.2.2.7. Users shall be able to set private their diet, food preferences and log of consumed foods.
+     * 1.2.2.8. Users shall be able to set their profile page as public and private.
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page.
      * 1.2.3.2. Users shall be able to rate foods and food servers.
      * 1.2.3.3. Users shall be able to comment foods and food servers.
-     * 1.2.3.4. Users shall be able to share rate/comments food/food servers on Twitter and Facebook.  
+     * 1.2.3.4. Users shall be able to share what they eat on Twitter and Facebook.  
      * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
+     * 1.2.3.5. Users shall be able to report food servers.
+     * 1.2.3.6. Users shall be able to block another users.
     * **1.2.4. Search & Filter**
      * 1.2.3.1. Registered users shall be able to search as stated 1.1.1.
      * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
-     * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profile page when they search for specific foods.
-     
+     * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profile page when they search for foods.
+     * 1.2.3.4. Users shall be able to off their priorities when they search. 
    * **1.3. Food Servers**
     * 1.3.1. Food servers shall have a profile page which they can publish their menus.
     * 1.3.2. Food servers shall be able to give recipes to system to determine each food's ingredient and calories on their menu.
-    * 1.3.3. Food servers shall have a log of top 20 users who commented and rated most in last 30 days to give them special offers and discounts.
+    * 1.3.3. Food servers shall receive top users weekly.
     * 1.3.4. Food servers shall be able to receive ratings to foods on menu every week. 
     * 1.3.5. Food servers shall be able to edit their recipes and menus.
-    * 1.3.6. Food servers shall have regular customer list on their profile page.
-    * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
+    * 1.3.6. Food servers shall be able to share their menu on Facebook and Twitter.
 
    * **1.4. Admin**
      * 1.4.1. Admin shall be able to create new user profiles.
      * 1.4.2. Admin shall be able to modify all existing profiles.
      * 1.4.3. Admin shall be able to delete any existing profiles.
      * 1.4.4. Admin shall have an access to every registered user's and food server's profile and log.
+     * 1.4.5. Admin shall be able to forward reports coming from users to food servers weekly.
  
 **2. System Requirements**
 
@@ -121,7 +122,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.2. The system shall be validate email address by sending a unique code.
      * 2.1.3. The system shall encrypt user password with MD5 hashing before saving user to a database.
      * 2.1.4. The system shall let user log in by confirming given email address and password from database.
-     * 2.1.5. The system shall block user for 5 minutes after 15 failed log in trials.
+     * 2.1.5. The system shall prevent user for 5 minutes after 5 failed log in trials.
      * 2.1.6. The system shall remember user for 60 days if user wants so.
      * 2.1.7. The system shall send a unique code to the user email address(which has been saved in the system) if user indicates that he/she forgot password.
      * 2.1.8. The system shall let user to assign a new password if entered reset code matches with that is sent.
@@ -131,25 +132,22 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.12. The system shall keep diet and food preferences of each user.
      * 2.1.13. The system shall save foods consumed by each user.
      * 2.1.14. The system shall keep daily calories threshold of each user.
-     * 2.1.15. The system shall send a warning when the user exceeds calorie threshold.
-     * 2.1.16. The system shall let users to add recipes.
-     * 2.1.17. The system shall let users to edit their own recipes.
-     * 2.1.18. The system shall let users to delete their own recipes. 
-     * 2.1.19. The system shall keeps information about recipes like ingredients and calories.
-     * 2.1.20. The system shall show recommended meals for each user.
-     * 2.1.21. The system shall warn users if a recipe has an allergic ingredient.
-     * 2.1.22. The system shall show calorie amount in foods.
-     * 2.1.23. The system shall show equivalent running distance at a specific pace of total calories in a food.
-     * 2.1.24. The system shall permit users to rate foods and food servers.
-     * 2.1.25. The system shall permit users to comment on foods and food servers.
-     * 2.1.26. The system shall a filtering feature to restrict certain ingredients when users search for meals.
-     * 2.1.27. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
-     * 2.1.28. The system shall provide suggested meals according to users’ consumption.
+     * 2.1.15. The system shall send a warning when the user exceeds calorie threshold. 
+     * 2.1.16. The system shall keeps information about meals like ingredients and calories.
+     * 2.1.17. The system shall show recommended meals for each user.
+     * 2.1.18. The system shall warn users if a recipe has an allergic ingredient.
+     * 2.1.19. The system shall show calorie amount in foods.
+     * 2.1.20. The system shall show equivalent running distance at a specific pace of total calories in a food.
+     * 2.1.21. The system shall permit users to rate foods and food servers.
+     * 2.1.22. The system shall permit users to comment on foods and food servers.
+     * 2.1.23. The system shall a filtering feature to restrict certain ingredients when users search for meals.
+     * 2.1.24. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
+     * 2.1.25. The system shall provide suggested meals according to users’ consumption.
   
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
       * 2.2.1.1. The system shall be prepared with modular structure in order to introduce new features.
-      * 2.2.1.2. The system shall be designed with Modal-View-Controller(MVC) structure.
+      * 2.2.1.2. The system shall be designed with Model-View-Controller(MVC) structure.
       * 2.2.1.3. The system shall be coded in a readable way and commented properly.
       * 2.2.1.4. The system shall be coded in a simple way that another developer can easily understand.
     * **2.2.2. Portability**
@@ -167,7 +165,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * **2.2.6. Usability**
       * 2.2.6.1. There shall be help guides and tips to help new users learn about the usage of the application.
       * 2.2.6.2. No more than 3 push notifications per day shall be sent.
-      * 2.2.6.3. The system language is English.
+      * 2.2.6.3. The system language shall be English.
     * **2.2.7. Accessibility**
       * 2.2.7.1. The system shall provide support for visually-impaired people.
       * 2.2.7.2. The color scheme shall be selected properly so that colors can be differentiable by color-blind people.
