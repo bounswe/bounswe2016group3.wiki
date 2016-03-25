@@ -6,7 +6,7 @@
  * [Sinem Dalkılıç](Sinem)
  * [Ekrem Öztürk](Ekrem)
  * [Emre Ün](Emre)
- * [Kaan Uzdoğan](Kaan)
+ * [Kaan Uzdoğan (Communicator)](Kaan)
  * [Muharrem Yeşilyurt](Muharrem)
  
 #Project: #
