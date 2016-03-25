@@ -17,7 +17,7 @@
 
 **Action Items:**
    * The structure of requirements is rearranged as follows:
-    * User Requiremenst
+    * User Requirements
      * Unregistered User
      * Registered User
      * Food Server
