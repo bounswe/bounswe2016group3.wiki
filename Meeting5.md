@@ -13,7 +13,7 @@
 **Meeting Objectives:**
    * Discussing about the requirements( outline and scope )
    * Brainstorming about important planning tasks and their expected period
-   * Project name alternatives were discussed
+   * Discussing project name alternatives
 
 **Action Items:**
    * Set the next meeting date: 14/03/2016, Monday at 7.00 pm
