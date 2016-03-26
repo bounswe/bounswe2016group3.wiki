@@ -11,7 +11,7 @@
 
 **Meeting Objectives:**
    * Going over the shortcomings of our Requirements, Plans and RAM.
-   * Division of labor for Use Case Diagrams.
+   * Division of labor for Use Cases.
    
 **Action Items:**
   * Reviewed Requirements, Plans and RAM. Necessary amendments are going to be done as stated below:
@@ -20,7 +20,7 @@
    * Communication Plan: Ekrem, Noor
    * Plan: Sinem, Muharrem
    * **Due Date: 27/03/16 11:00pm**
-  * First draft of Use Case Diagrams is going to be prepared. Features are shared as stated below. Each team member will prepare 2 Use Case Diagrams.
+  * First draft of Use Cases is going to be prepared. Features are shared as stated below. Each team member will prepare 2 Use Cases.
    * **Noor:** 
     * Signing up
     * Logging in 
