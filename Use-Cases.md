@@ -4,7 +4,7 @@
 **Description** : This Use case describes how registered user get login into the system.  
 **Actors** : Any user   
 **Goal** : The registered user logs in to authenticate his or her role in the system.    
-**Preconditions** : A user account has been created for the user before. 
+**Precondition** : A user account has been created for the user before. 
 
    
 **Postconditions** :
