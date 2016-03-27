@@ -134,7 +134,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.14. The system shall keep daily calories threshold of each user.
      * 2.1.15. The system shall send a warning when the user exceeds calorie threshold. 
      * 2.1.16. The system shall keeps information about meals like ingredients and calories.
-     * 2.1.17. The system shall show recommended meals for each user.
+     * 2.1.17. The system shall show recommended meals for each user based on users preferences.
      * 2.1.18. The system shall warn users if a recipe has an allergic ingredient.
      * 2.1.19. The system shall show calorie amount in foods.
      * 2.1.20. The system shall show equivalent running distance at a specific pace of total calories in a food.
