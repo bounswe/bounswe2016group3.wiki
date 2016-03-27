@@ -7,6 +7,6 @@
 **Preconditions** : A user account has been created for the user before.    
 **Postconditions**  
 
-*If email and password both entered correct, user will be logged in to the system, and can access his or her profile.    
-*If any of email or password doesn't match, user will be notified that entered email or password is wrong.
+* If email and password both entered correct, user will be logged in to the system, and can access his or her profile.    
+* If any of email or password doesn't match, user will be notified that entered email or password is wrong.
  
