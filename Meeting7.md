@@ -20,7 +20,7 @@
    * Communication Plan: Ekrem, Noor
    * Plan: Sinem, Muharrem
    * **Due Date: 27/03/16 11:00pm**
-  * First draft of Use Cases is going to be prepared. Features are shared as stated below. Each team member will prepare 2 Use Cases.
+  * First draft of Use Cases is going to be prepared. Features are shared as stated below. Each team member will prepare 2 Use Cases for these features.
    * **Noor:** 
     * Signing up
     * Logging in 
