@@ -70,7 +70,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
  **1. User Requirements**
 
    * **1.1. Unregistered Users**
-     * 1.1.1. Unregistered users shall be able to do search  with semantic tags for meals, other users, food servers, recipes, menus and the ingredients of a food.
+     * 1.1.1. Unregistered users shall be able to do search  with semantic tags for meals, other users, food servers, menus and the ingredients of a food.
      * 1.1.2. Unregistered users shall be able to sign up by email and password.
 
    * **1.2. Registered Users**
