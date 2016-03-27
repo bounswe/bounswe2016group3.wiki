@@ -13,6 +13,7 @@
 
 * [Requirements](Requirements)
 * [Plan](Plan)
+* [Use Cases](Use Cases) 
 * [Themes/Features](Themes/Features)
 * [Personas](Personas)
 * [User Stories](User Stories and Acceptance Criteria)
