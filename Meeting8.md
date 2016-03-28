@@ -30,9 +30,9 @@
      * Advanced Search
      * Add Meal
    * Division of Labor for Diagrams and Use Cases:
-     * Use Case Diagram: **Behiye**
-     * 2 Use Cases' Detail: **Emre**
-     * Class Diagram: **Safa**
+     * Use Case Diagram: **Behiye**   **(Due Date: 29/03/2016 1:00am)**
+     * 2 Use Cases' Detail: **Emre**  **(Due Date: 29/03/2016 1:00am)**
+     * Class Diagram: **Safa**        **(Due Date: 29/03/2016 1:00am)**
      * Sequence Diagram: 
        * New Content: **Sinem**
        * Semantic tagging: **Kaan**
