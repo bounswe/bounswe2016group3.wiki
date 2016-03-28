@@ -5,7 +5,7 @@
 * Description of macronutrients and micronutrients based on recipes ( numerical analysis )
 * Accounts for food servers and users
 * Meal descriptions, daily menus, and a profile page for food servers
-* Profile page for users including diet preferences, daily calorie limit, allergens, liked and disliked foods
+* Profile page for users including diet preferences, daily calorie limit, allergens.
 * Personal log for users so that they can see their meal history 
 * Classification of meals for different diet preferences( Vegan, vegetarian, paleo, pregnant, allergic etc. )
 * Searching foods, restaurants or ingredients
