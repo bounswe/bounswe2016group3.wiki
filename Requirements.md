@@ -82,7 +82,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.2.1. Users shall have a profile page which they can set their profile picture and create bio on.
      * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo, Gluten Intolerance, Celiac Disase, Lactose Intolerance ) and food preferences (include and exclude specified macronutrients).
      * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calorie intake.
-     * 1.2.2.4. Users shall set daily calorie threshold.. 
+     * 1.2.2.4. Users shall set daily calorie threshold.
      * 1.2.2.5. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
      * 1.2.2.6. Users shall be able to set private their diet, food preferences and log of consumed foods.
      * 1.2.2.7. Users shall be able to set their profile page as public and private.
@@ -106,13 +106,10 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * 1.3.4. Food servers shall be able to receive ratings to foods on menu every week. 
     * 1.3.5. Food servers shall be able to edit their recipes and menus.
     * 1.3.6. Food servers shall be able to share their menu on Facebook and Twitter.
-
+    * 1.3.7. Food servers shall have ratings,comments and top users on their home page. 
    * **1.4. Admin**
-     * 1.4.1. Admin shall be able to create new user profiles.
-     * 1.4.2. Admin shall be able to modify all existing profiles.
-     * 1.4.3. Admin shall be able to delete any existing profiles.
-     * 1.4.4. Admin shall have an access to every registered user's and food server's profile and log.
-     * 1.4.5. Admin shall be able to forward reports coming from users to food servers weekly.
+     * 1.4.1. Admin shall be able to forward reports coming from users to food servers weekly.
+     * 1.4.2. Admin shall be able to block users based on complaints from other users.
  
 **2. System Requirements**
 
