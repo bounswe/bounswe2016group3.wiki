@@ -43,7 +43,8 @@
      * Editing plan: **Sinem** 
        * Add milestone after prepare sequence/activity diagrams and validating them.
        * Add milestone for end of the semester.
-       * Add specific requirements for important proporties of project such as implementation of Follow, Search etc.    
+       * Add specific requirements for important proporties of project such as implementation of Follow, Search etc.
+       * Add customer meeting to plan.    
    * **Due Date: 29/03/16 12:00am**
  
    
