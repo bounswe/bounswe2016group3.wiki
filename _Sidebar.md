@@ -20,6 +20,7 @@
 * [Domain Analysis](Domain Analysis)
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 * [Project Communication Plan](Project Communication Plan)
+* [Use Case Diagram](Use Case Diagram)
 
 #Meetings: #
 
