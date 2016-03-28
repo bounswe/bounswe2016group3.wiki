@@ -80,13 +80,12 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.1.3. Users shall be able to send a request for new password when they forget their password. 
     * **1.2.2. Profile Page**
      * 1.2.2.1. Users shall have a profile page which they can set their profile picture and create bio on.
-     * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo ) and food preferences( i.e. allergy, gluten intolerance, celiac disease, high blood pressure ).
+     * 1.2.2.2. Users shall be able to specify their diet( i.e. Vegan, Vegetarian, Paleo, Gluten Intolerance, Celiac Disase, Lactose Intolerance ) and food preferences (include and exclude specified macronutrients).
      * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calorie intake.
-     * 1.2.2.4. Users shall set daily calorie threshold.
-     * 1.2.2.5. Users shall be able to set priorities to foods which contains specified ingredients with specified amount. 
-     * 1.2.2.6. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
-     * 1.2.2.7. Users shall be able to set private their diet, food preferences and log of consumed foods.
-     * 1.2.2.8. Users shall be able to set their profile page as public and private.
+     * 1.2.2.4. Users shall set daily calorie threshold.. 
+     * 1.2.2.5. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
+     * 1.2.2.6. Users shall be able to set private their diet, food preferences and log of consumed foods.
+     * 1.2.2.7. Users shall be able to set their profile page as public and private.
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page.
      * 1.2.3.2. Users shall be able to rate foods and food servers.
@@ -96,10 +95,10 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.3.5. Users shall be able to report food servers.
      * 1.2.3.6. Users shall be able to block another users.
     * **1.2.4. Search & Filter**
-     * 1.2.3.1. Registered users shall be able to search as stated 1.1.1.
-     * 1.2.3.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
-     * 1.2.3.3. Users shall be provided with filtered results which are ordered based on user's priorities specified on their profile page when they search for foods.
-     * 1.2.3.4. Users shall be able to off their priorities when they search. 
+     * 1.2.4.1. Registered users shall be able to search as stated 1.1.1.
+     * 1.2.4.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
+     * 1.2.4.3. Users shall be provided with filtered results which are ordered based on user's preferences specified on their profile page when they search for foods.
+     * 1.2.4.4. Users shall be able to off their preferences when they search. 
    * **1.3. Food Servers**
     * 1.3.1. Food servers shall have a profile page which they can publish their menus.
     * 1.3.2. Food servers shall be able to give recipes to system to determine each food's ingredient and calories on their menu.
