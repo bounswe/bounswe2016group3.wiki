@@ -15,4 +15,4 @@
 * Calculating running/ swimming distance according to calorie of a meal
 * Tagging foods and food servers along tagging a group
 * Commenting on food and food servers, optionally with a photo
-* Marking a consumed meal
+* Following user and food server
