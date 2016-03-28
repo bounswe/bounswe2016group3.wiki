@@ -1,1 +1,1 @@
-[Pdf](https://www.dropbox.com/s/6w54dtg8504z1ih/Use%20Case%20Diagram.pdf?dl=0) version is also available.
+[Pdf](https://www.dropbox.com/s/6w54dtg8504z1ih/Use%20Case%20Diagram.pdf?dl=0) version of use case diagram is available.
