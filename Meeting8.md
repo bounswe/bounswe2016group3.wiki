@@ -26,7 +26,7 @@
      * Food server and Registered user's profile page and home page are structured.
      * Semantic tag and search will be added to requirements.
      * Web annotation requirement will be added.
-   * Use cases are discussed and two use case are specified for detailed explanation:
+   * Use cases are discussed and two use cases are specified for detailed explanation:
      * Advanced Search
      * Add Meal
    * Division of Labor for Diagrams and Use Cases:
@@ -41,7 +41,7 @@
    * Planning revision:
      * Expanding the RAM based on the feeadback: **Kaan**
      * Editing plan: **Sinem** 
-       * Add milestone after prepare sequence/activity diagrams and validating them.
+       * Add milestone after preparing sequence/activity diagrams and validating them.
        * Add milestone for end of the semester.
        * Add specific requirements for important proporties of project such as implementation of Follow, Search etc.
        * Add customer meeting to plan.    
