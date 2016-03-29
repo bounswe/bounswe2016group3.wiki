@@ -1,9 +1,9 @@
 ### USE CASE #1: Advanced Search
 
-**Actors** : Any user, Meal Database System 
-**Description** : Any user can search for meals by keywords and some filtering options such as included/excluded ingredients, diets and ranges for calorie, protein, carbohydrate and fat amounts. If user is registered before his/her default preferences for diet and ingredients shall be selected on search form.  
-**Stimulus** : Search Request (keywords,ingredient options, diet selection, ranges for calorie, protein,carbohydrate and fat)    
-**Response** : Direct Results(Meals that fits search options), Semantically related results(Meals that don't fit search options but having same tags with direct results). 
+**Actors** : Any user, Meal Database System
+**Description** : Any user can search for meals by keywords and some filtering options such as included/excluded ingredients, diets and ranges for calorie, protein, carbohydrate and fat amounts. If user is registered before his/her default preferences for diet and ingredients shall be selected on search form.
+**Stimulus** : Search Request (keywords,ingredient options, diet selection, ranges for calorie, protein,carbohydrate and fat)
+**Response** : Direct Results(Meals that fits search options), Semantically related results(Meals that don't fit search options but having same tags with direct results).
 **Comments** : Results must contain only some of meal information like id, name, calorie amount.
  
 
