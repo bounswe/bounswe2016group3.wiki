@@ -14,22 +14,15 @@
 
 ### USE CASE #2: Add Meal
 
-**Description** : This Use case describes how food servers add a meal.  
-**Actors** : Food Server   
-**Goal** : To create a new meal on database and .    
-**Precondition** : The user should be on advanced search page. 
+**Actors** : Food Server, Meal Database System
 
-**Steps** :
-  - User/Guest will enter a text into keyword field,
-  - Guest will enter included and excluded ingredients,
-  - Guest will select from checkboxes if they have a diet,
-  - Registered users will change their default preferences about ingredients and diet,
-  - User/Guest will enter minimum and maximum values on calorie, protein, carbohydrate and fat amounts if they want,
-  - User/Guest will click on search button,
-  - The system will show meals that fit search options as results on top
-  - The system will show meals that are semantically related with results below results 
-   
-**Postcondition** : If actor is a registered user, search options are saved to the user's history
+**Description** : Food server can add new meal to the system. New meal is created by selecting ingredients with their amounts. The system calculates calories, protein, carbohydrate and fat amounts of the meal from ingredients.
+
+**Stimulus** : Add Request (ingredients with amounts, tags)
+
+**Response** : Confirmation(id of new meal)
+
+**Comments** : While adding a meal, if food server can not find all of ingredients, state of meal adding form must be saved and user shall be directed to ingredient adding page. When user is done with ingredients, he/she must be directed back to meal adding page with previously saved state.
 
 
 ### USE CASE #3
