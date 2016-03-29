@@ -1,8 +1,17 @@
 ### USE CASE #1: Advanced Search
 
-**Description** : This Use case describes how users/guests search meals.  
-**Actors** : Any user   
-**Goal** : To search meals with some filtering options.    
+**Actors** : Any user, Meal Database System 
+**Description** : Any user can search for meals by keywords and some filtering options such as included/excluded ingredients, diets and ranges for calorie, protein, carbohydrate and fat amounts. If user is registered before his/her default preferences for diet and ingredients shall be selected on search form.  
+**Stimulus** : Search Request (keywords,ingredient options, diet selection, ranges for calorie, protein,carbohydrate and fat)    
+**Response** : Direct Results(Meals that fits search options), Semantically related results(Meals that don't fit search options but having same tags with direct results). 
+**Comments** : Results must contain only some of meal information like id, name, calorie amount.
+ 
+
+### USE CASE #2: Add Meal
+
+**Description** : This Use case describes how food servers add a meal.  
+**Actors** : Food Server   
+**Goal** : To create a new meal on database and .    
 **Precondition** : The user should be on advanced search page. 
 
 **Steps** :
@@ -16,9 +25,9 @@
   - The system will show meals that are semantically related with results below results 
    
 **Postcondition** : If actor is a registered user, search options are saved to the user's history
- 
 
-### USE CASE #2
+
+### USE CASE #3
 
 #####  LOGIN :
 **Description** : This Use case describes how registered user get login into the system.  
