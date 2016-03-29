@@ -15,8 +15,7 @@
   - The system will show meals that fit search options as results on top
   - The system will show meals that are semantically related with results below results 
    
-**Postcondition** :
-* If actor is a registered user, search options are saved to the user's history
+**Postcondition** : If actor is a registered user, search options are saved to the user's history
  
 
 ### USE CASE #2
