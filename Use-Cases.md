@@ -8,7 +8,7 @@
 
 **Response** : Direct Results(Meals that fits search options), Semantically related results(Meals that don't fit search options but having same tags with direct results).
 
-**Comments** : Results must contain only some of meal information like id, name, calorie amount.
+**Comments** : Results must contain only some of meal information like name, calorie amount.
 
  
 
