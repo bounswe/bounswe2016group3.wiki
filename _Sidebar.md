@@ -13,20 +13,22 @@
 
 * [Requirements](Requirements)
 * [Plan](Plan)
-* [Use Cases and Use Case Diagram](Use Cases) 
-* [Use Case Drafts](Use Case Drafts)
 * [Themes/Features](Themes/Features)
 * [Personas](Personas)
 * [User Stories](User Stories and Acceptance Criteria)
 * [Domain Analysis](Domain Analysis)
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 * [Project Communication Plan](Project Communication Plan)
+
+#Diagrams: #
+
+* [Use Cases and Use Case Diagram](Use Cases) 
+* [Use Case Drafts](Use Case Drafts)
 * [Class Diagram](Class Diagram)
 * [Activity Diagram](Activity Diagram)
 * [Sequence Diagrams](Sequence Diagrams)
 
 #Meetings: #
-
 * [Meeting1-12/02/16](Meeting1)
 * [Meeting2-19/02/16](Meeting2)
 * [Meeting3-04/03/16](Meeting3)
