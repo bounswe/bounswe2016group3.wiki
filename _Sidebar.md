@@ -22,6 +22,7 @@
 * [Project Communication Plan](Project Communication Plan)
 * [Use Case Diagram](Use Case Diagram)
 * [Class Diagram](Class Diagram)
+* [Activity Diagram](Activity Diagram)
 
 #Meetings: #
 
