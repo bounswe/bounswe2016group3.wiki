@@ -3,7 +3,7 @@
 ### 1. Sign-Up/Login
 
 ### 2. Search
-
+![](http://postimg.org/image/u2qmb2p3p/)
 ### 3. Set Menu
 
 ### 4. Keep Personal Log
