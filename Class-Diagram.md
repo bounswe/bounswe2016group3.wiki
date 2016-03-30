@@ -1,0 +1,1 @@
+You can access pdf version from [here] (https://www.lucidchart.com/publicSegments/view/1bac239b-5a74-4fd9-a5a7-2bc25d2591ae). 
