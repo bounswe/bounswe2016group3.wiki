@@ -3,3 +3,8 @@
 
 ## Add New Content- "Add New Meal"
 [Add New Meal](https://www.dropbox.com/s/krevv34nbk4df7d/Add%20Meal%20Sequence%20Diagram.jpeg?dl=0)
+
+## Search
+![Search Diagram](https://www.dropbox.com/home?preview=Sequence+Chart+-+New+Page+(1).jpeg)
+
+
