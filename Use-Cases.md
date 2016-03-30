@@ -1,3 +1,5 @@
+You can find pdf version of use case diagram [here](https://www.dropbox.com/s/6w54dtg8504z1ih/Use%20Case%20Diagram.pdf?dl=0)
+
 ### USE CASE #1: Advanced Search
 
 **Actors** : Any user, Meal Database System
