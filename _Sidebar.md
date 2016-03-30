@@ -23,6 +23,7 @@
 * [Use Case Diagram](Use Case Diagram)
 * [Class Diagram](Class Diagram)
 * [Activity Diagram](Activity Diagram)
+* [Sequence Diagrams](Sequence Diagrams)
 
 #Meetings: #
 
