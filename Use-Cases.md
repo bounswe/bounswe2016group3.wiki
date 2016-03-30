@@ -25,18 +25,4 @@ You can find pdf version of use case diagram [here](https://www.dropbox.com/s/6w
 **Response** : Confirmation(id of new meal)
 
 **Comments** : While adding a meal, if food server can not find all of ingredients, state of meal adding form must be saved and user shall be directed to ingredient adding page. When user is done with ingredients, he/she must be directed back to meal adding page with previously saved state.
-
-
-### USE CASE #3
-
-#####  LOGIN :
-**Description** : This Use case describes how registered user get login into the system.  
-**Actors** : Any user   
-**Goal** : The registered user logs in to authenticate his or her role in the system.    
-**Precondition** : A user account has been created for the user before. 
-
-   
-**Postconditions** :
-* If email and password both entered correct, user will be logged in to the system, and can access his or her profile.    
-* If any of email or password doesn't match, user will be notified that entered email or password is wrong and system state us unchanged.
  
