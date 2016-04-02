@@ -21,7 +21,7 @@
      * Class Diagram: **Safa**        
      * Sequence Diagram: **Sinem**, **Kaan**, **Ahmed**
      * Activity diagram draft: **Muharrem**, **Ekrem**
-   * Evert two team member will try to  compose the structure of MOCAP for one Activity Diagram. These structures will be discussed on Monday(04/04/2016).
+   * Every pair from the team will try to  compose the structure of MOCAP for three Activity Diagrams. These structures will be discussed on Monday(04/04/2016).
      * Sign-Up/Login, Search, Set Menu :**Safa**, **Ahmed**
      * Keep Personal Log, Change Preferences, Comment and Rate: **Sinem**, **Behiye**
      * Tagging, Follow a User, Set Daily Calorie Limit: **Ekrem**, **Emre**
