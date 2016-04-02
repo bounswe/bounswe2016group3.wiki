@@ -1,4 +1,4 @@
-**Date:** 04/04/16
+**Date:** 01/04/16
 
 **Location & Time :** South Campus Çimler, 7:00pm
 
