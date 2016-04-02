@@ -26,5 +26,5 @@
      * Keep Personal Log, Change Preferences, Comment and Rate: **Sinem**, **Behiye**
      * Tagging, Follow a User, Set Daily Calorie Limit: **Ekrem**, **Emre**
      * Calculating Require Activity to Burn Intake, Check-eat(tagging friends): **Kaan**, **Muharrem**
-     * Next meeting will be on Monday(04/04/2016)   
+   * Next meeting will be on Monday(04/04/2016)   
    * **Due Date: 04/04/16 5:00pm**
