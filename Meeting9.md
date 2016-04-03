@@ -12,7 +12,7 @@
 
 **Meeting Objectives:**
    * Discussing about work sharing for pair review. 
-   * Discussing about MOCAP plan.
+   * Discussing about Mockup plan.
    
 **Action Items:**
    * Each time member will give review about the work he/she done for our project. For this reason, work sharing for review as follows:
@@ -21,7 +21,7 @@
      * Class Diagram: **Safa**        
      * Sequence Diagram: **Sinem**, **Kaan**, **Ahmed**
      * Activity diagram draft: **Muharrem**, **Ekrem**
-   * Every pair from the team will try to  compose the structure of MOCAP for three Activity Diagrams. These structures will be discussed on Monday(04/04/2016).
+   * Every pair from the team will try to  compose the structure of Mockup for three Activity Diagrams. These structures will be discussed on Monday(04/04/2016).
      * Sign-Up/Login, Search, Set Menu :**Safa**, **Ahmed**
      * Keep Personal Log, Change Preferences, Comment and Rate: **Sinem**, **Behiye**
      * Tagging, Follow a User, Set Daily Calorie Limit: **Ekrem**, **Emre**
