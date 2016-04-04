@@ -1,6 +1,6 @@
 **Date:** 28/03/16
 
-**Location & Time :** Pohaçacı, 3:30pm
+**Location & Time :** Poğaçacı, 3:30pm
 
 **Participants:**
    * Noor AHMAD
