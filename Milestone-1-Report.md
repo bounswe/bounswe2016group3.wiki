@@ -1,6 +1,6 @@
 ## Objectives
 * Have a complete and clear requirements before drawing uml diagrams and mockups.
-* Reviewing all requirements based on feedback and customer meeting decision and do necessary adjustments.
+* Reviewing all requirements based on feedback and customer meeting decisions and do necessary adjustments.
 
 ## Major Work
 * Determine the parts and subparts of requirements as follows:
