@@ -16,7 +16,6 @@
 **Action Items:**
    * Every team member will review the UML diagrams of group 9 and open an issue to put these reviews.
    * Work sharing for mockups are rearranged as follows:
-   * Division of Labor for Diagrams and Use Cases:
      * Profile Pages for User/Food Server(Android): **Ekrem** **Due Date: 05/04/2016**  
      * Advanced Search Page (Android/Web): **Emre**
      * Sign-Up, Login, Set Menu (Android/Web): **Ahmed, Safa**
