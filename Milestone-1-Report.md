@@ -26,4 +26,4 @@ Our first draft for requirements was not sufficient. After we improved it, we cl
 For the next milestone 06/04/2016, we are planning to finish all editings of uml diagrams. We also planning to create mockups at the same time.
 
 #Deliverables
-You can find the latest version of our requirements (here)[https://github.com/bounswe/bounswe2016group3/wiki/Requirements].
+You can find the latest version of our requirements [here](https://github.com/bounswe/bounswe2016group3/wiki/Requirements).
