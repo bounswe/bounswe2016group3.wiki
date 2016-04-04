@@ -40,6 +40,9 @@
 * [Meeting9-01/04/16](Meeting9)
 * [Meeting10-04/04/16](Meeting10)
 
+#Milestones: #
+* [Milestone-1 Report](Milestone-1 Report)
+
 #Group Works: #
 * [03.02.16 Lecture Group Work](03.02.16-Lecture-Group-Work)
 
