@@ -1,6 +1,6 @@
-**Date:** 28/03/16
+**Date:** 04/04/16
 
-**Location & Time :** Poğaçacı, 3:30pm
+**Location & Time :** New Hall Çatı Restaurant, 6:30pm
 
 **Participants:**
    * Noor AHMAD
