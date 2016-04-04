@@ -20,7 +20,7 @@
 * Review the requirements based on customer meeting.
 
 ## Assessment
-Our first draft for requirements was not sufficient. After we improve reqirements, the latest version of requirements was ready for its future usage.
+Our first draft for requirements was not sufficient. However we improved requierments to provide a clear requirements for future usage.
 
 ## Brief Description of Next Milestone
 For the next milestone 06/04/2016, we are planning to finish all editings of uml diagrams. We also planning to create mockups at the same time.
