@@ -28,6 +28,11 @@
 * [Activity Diagram](Activity Diagram)
 * [Sequence Diagrams](Sequence Diagrams)
 
+#Mockups: #
+
+* [Web Mockups](Web Mockups) 
+* [Mobile Mockups](Mobile Mockups)
+
 #Meetings: #
 * [Meeting1-12/02/16](Meeting1)
 * [Meeting2-19/02/16](Meeting2)
