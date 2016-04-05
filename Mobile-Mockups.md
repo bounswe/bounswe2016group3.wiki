@@ -17,3 +17,6 @@
 ### Edit Preferences
 
 ![Edit Preferences Mockup](https://www.dropbox.com/s/zom6kzvhrq1644f/Edit-Preferences.png?raw=1)
+
+### Rate&Comment
+![Rate&Comment](https://www.dropbox.com/s/624w82l93kdkbz6/rate%26comment.png?raw=1)
