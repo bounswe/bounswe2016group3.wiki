@@ -20,7 +20,7 @@
      * Advanced Search Page (Android/Web): **Emre**
      * Sign-Up, Login, Set Menu (Android/Web): **Ahmed, Safa**
      * Keep Personal Log, Change Preferences, Change Diet, Comment&Rate (Android/Web): **Behiye, Sinem**    
-     * Check-eat, Home Page for User/Food Server, View Meal Detail (Android/Web), Profile Pages for User/Food Server(Web): **Kaan, Muharrem**
+     * Check-eat, Home Page for User/Food Server, View Meal Detail (Android/Web), Home Pages for User/Food Server(Web): **Kaan, Muharrem**
    * **Due Date: 05/04/16 11:59pm**
  
    
