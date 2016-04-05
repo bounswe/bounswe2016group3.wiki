@@ -31,4 +31,4 @@
 
 
 ### Advanced Search
-![Advanced Search](https://dl.dropboxusercontent.com/u/37014449/androidsearch.png =318x560)
+<img src="https://dl.dropboxusercontent.com/u/37014449/androidsearch.png" width=318 heigth=560></img>
