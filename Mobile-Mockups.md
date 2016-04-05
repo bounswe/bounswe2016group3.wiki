@@ -8,8 +8,12 @@
 
 ### Personal Log
  
-![Personal Log Mockup](https://www.dropbox.com/s/9h2wc5mngjrqhq7/personal%20log%20mockup.png?raw=1)
+![Personal Log Mockup](https://www.dropbox.com/s/lfyehuur7zilrs6/Personal-Log.png?raw=1)
 
 ### Edit Diets
 
-![Edit Diets Mockup](https://www.dropbox.com/s/tdxb5tciikpjtgk/Edit%20Diets%20mockup.png?raw=1)
+![Edit Diets Mockup](https://www.dropbox.com/s/v79y996iq0jk2dd/Edit-Diets.png?raw=1)
+
+### Edit Preferences
+
+![Edit Preferences Mockup](https://www.dropbox.com/s/zom6kzvhrq1644f/Edit-Preferences.png?raw=1)
