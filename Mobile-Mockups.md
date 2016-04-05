@@ -10,6 +10,10 @@
 
 ![FS Profile Page Mockup](http://s15.postimg.org/nlidrrvm3/download_1.jpg)
 
+### Individual User's Profile Page
+
+![IU PP Mockup](http://s30.postimg.org/3lailxjwx/download_2.jpg)
+
 ### Personal Log
  
 ![Personal Log Mockup](https://www.dropbox.com/s/lfyehuur7zilrs6/Personal-Log.png?raw=1)
