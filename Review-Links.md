@@ -3,3 +3,5 @@
 * Behiye Avcı: https://github.com/bounswe/bounswe2016group3/issues/20
 
 * Sinem Dalkılıç: https://github.com/bounswe/bounswe2016group3/issues/21
+
+* Ekrem Öztürk: https://github.com/bounswe/bounswe2016group3/issues/22
