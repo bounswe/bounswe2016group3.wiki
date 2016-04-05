@@ -31,4 +31,4 @@
 
 
 ### Advanced Search
-![Advanced Search](https://dl.dropboxusercontent.com/u/37014449/androidsearch.png?raw=1)
+![Advanced Search](https://dl.dropboxusercontent.com/u/37014449/androidsearch.png)
