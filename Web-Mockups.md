@@ -5,3 +5,7 @@
 ## Comment & Rate
 
 ![Comment & Rate](https://www.dropbox.com/s/dd0l1guknzszydu/rate%26comment%20web.png?raw=1)
+
+## Personal Log
+
+![Personal Log](https://www.dropbox.com/s/hjul2rj5vnrfqid/Personal%20Log.png?raw=1)
