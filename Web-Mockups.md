@@ -17,3 +17,7 @@
 ## Edit Diet
 
 ![Edit Diet](https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1)
+
+## Advanced Search
+
+![Advanced Search](https://dl.dropboxusercontent.com/u/37014449/websearch.png?raw=1)
