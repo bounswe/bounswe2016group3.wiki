@@ -9,3 +9,7 @@
 ## Personal Log
 
 ![Personal Log](https://www.dropbox.com/s/hjul2rj5vnrfqid/Personal%20Log.png?raw=1)
+
+## Edit Preferences
+
+![Edit Preferences](https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1)
