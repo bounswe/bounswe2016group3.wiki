@@ -1,3 +1,7 @@
 ## Edit Preferences
 
 ![Edit Preferences Web](https://www.dropbox.com/s/ob8ti7nvszgupka/Edit-Preferences-Web.png?raw=1)
+
+## Comment & Rate
+
+![Comment & Rate](https://www.dropbox.com/s/dd0l1guknzszydu/rate%26comment%20web.png?raw=1)
