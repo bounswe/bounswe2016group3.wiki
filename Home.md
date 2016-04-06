@@ -2,25 +2,27 @@ Welcome to the bounswe2016group3 wiki!
 
 #### Milestones
 
-[Milestone 1 Report](Milestone 1 Report)
+[Milestone 1 Report](https://github.com/bounswe/bounswe2016group3/wiki/Milestone-1%20Report)
 
 #### What We Did Since Last Milestone
 
 ###### UML Diagrams
 
-[Use Case Diagram](Use Case Diagram)
+[Use Case Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Use%20Cases)
 
-[Activity Diagram](Activity Diagram)
+[Activity Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Activity%20Diagrams)
 
-[Sequence Diagrams](Sequence Diagrams)
+[Sequence Diagrams](https://github.com/bounswe/bounswe2016group3/wiki/Sequence%20Diagrams)
 
-[Class Diagram](Class Diagram)
+[Class Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Class%20Diagrams)
 
 ###### Web & Mobile Mockups
 
-[Mobile Mockups](Mobile Mockups)
+[Mobile Mockups](https://github.com/bounswe/bounswe2016group3/wiki/Mobile%20Mockups)
 
-[Web Mockups](Web Mockups)
+[Web Mockups](https://github.com/bounswe/bounswe2016group3/wiki/Web%20Mockups)
+
+[Assingment 5 Peer Review of Group 9] (https://github.com/bounswe/bounswe2016group3/wiki/Review%20Links)
 
 ### Project Description ###
 
