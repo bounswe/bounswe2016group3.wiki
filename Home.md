@@ -10,11 +10,11 @@ Welcome to the bounswe2016group3 wiki!
 
 [Use Case Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Use%20Cases)
 
-[Activity Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Activity%20Diagrams)
+[Activity Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Activity%20Diagram)
 
 [Sequence Diagrams](https://github.com/bounswe/bounswe2016group3/wiki/Sequence%20Diagrams)
 
-[Class Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Class%20Diagrams)
+[Class Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Class%20Diagram)
 
 ###### Web & Mobile Mockups
 
