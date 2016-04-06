@@ -22,7 +22,7 @@ Welcome to the bounswe2016group3 wiki!
 
 [Web Mockups](https://github.com/bounswe/bounswe2016group3/wiki/Web%20Mockups)
 
-[Assingment 5 Peer Review of Group 9] (https://github.com/bounswe/bounswe2016group3/wiki/Review%20Links)
+[Assingment 5 Peer Review of Group 9] (https://github.com/bounswe/bounswe2016group3/wiki/Assingment--5-Peer-Review-of-Group-9)
 
 ### Project Description ###
 
