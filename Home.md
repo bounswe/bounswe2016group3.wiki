@@ -1,5 +1,27 @@
 Welcome to the bounswe2016group3 wiki!
 
+#### Milestones
+
+[Milestone 1 Report](Milestone 1 Report)
+
+#### What We Did Since Last Milestone
+
+###### UML Diagrams
+
+[Use Case Diagram](Use Case Diagram)
+
+[Activity Diagram](Activity Diagram)
+
+[Sequence Diagrams](Sequence Diagrams)
+
+[Class Diagram](Class Diagram)
+
+###### Web & Mobile Mockups
+
+[Mobile Mockups](Mobile Mockups)
+
+[Web Mockups](Web Mockups)
+
 ### Project Description ###
 
 ##Know What You Eat##
