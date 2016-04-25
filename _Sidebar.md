@@ -19,6 +19,7 @@
 * [Domain Analysis](Domain Analysis)
 * [Responsibility Assignment Matrix](Responsibility Assignment Matrix)
 * [Project Communication Plan](Project Communication Plan)
+* [Test Cases](Test Cases)
 
 #Diagrams: #
 
