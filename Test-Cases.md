@@ -12,8 +12,11 @@ Test cases may be accessed from the following link:
 | Step No  |  Step Description |  Expected Results | P/F|Comments|
 |----------|:-------------|:------|:-----|:-----|
 | 1. |Click on "Advanced Search" button on the current page| The advanced search page shall be displayed. If the user is an unregistered user, preferences will be empty. If the user is a registered user, preferences will be filled according ro user's preferences determined on his/her profile page.|-----:|-----:|
-| 2. | Add included ingredients |   --- |-----:|-----:|
-| 3. | ---- |   --- |-----:|-----:|
+| 2. | Add included ingredients|In the included ingredients part of advanced search page, desired ingredients should be entered.|-----:|-----:|
+| 3. | Remove included ingredients|In the included ingredients part of advanced search page, selected ingredients should be removed.|-----:|-----:|
+| 4. | Add excluded ingredients|In the excluded ingredients part of advanced search page, desired ingredients should be entered.|-----:|-----:|
+| 5. | Remove excluded ingredients|In the excluded ingredients part of advanced search page, selected ingredients should be removed.|-----:|-----:|
+| 6. | Click "Search" button.|The results should be listed based on specified included and excluded ingredients. The resulting list should be sorted based on popularity.|-----:|-----:|
 
   
   
