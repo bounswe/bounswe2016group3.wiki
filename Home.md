@@ -6,6 +6,9 @@ Welcome to the bounswe2016group3 wiki!
 
 #### What We Did Since Last Milestone
 
+###### Test Cases
+
+[Test Cases](https://github.com/bounswe/bounswe2016group3/wiki/Test%20Cases)
 ###### UML Diagrams
 
 [Use Case Diagram](https://github.com/bounswe/bounswe2016group3/wiki/Use%20Cases)
