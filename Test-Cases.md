@@ -25,7 +25,7 @@ Test cases may be accessed from the following link:
 
 **Related Requirements:** 1.2.4.2, 1.2.4.3, 1.2.4.4
 
-**Preconditions:** Every page has advanced searched button, for this reason the only precondition is to be on the website.
+**Preconditions:** To be on advanced search section.
 
 **Design:** Ekrem Öztürk
 
