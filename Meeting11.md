@@ -9,7 +9,7 @@
    * Sinem DALKILIÇ
    * Ekrem ÖZTÜRK
    * Kaan UZDOĞAN
-   * Muherrem YEŞİLYURT
+   * Muharrem YEŞİLYURT
 
 **Meeting Objectives:**
    * Discussing about test cases.
