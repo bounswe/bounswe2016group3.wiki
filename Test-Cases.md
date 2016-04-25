@@ -15,3 +15,27 @@ Test cases may be accessed from the following link:
 | 2. | Add included ingredients |   --- |-----:|-----:|
 | 3. | ---- |   --- |-----:|-----:|
 
+
+
+**Test Case ID:** TC_02_Range_Set
+
+**Test Title:** Calorie and ingredients range setting in advanced search.
+
+**Purpose:** To test if min and max range properties filter search results.
+
+**Related Requirements:** 1.2.4.2, 1.2.4.3, 1.2.4.4
+
+**Preconditions:** Every page has advanced searched button, for this reason the only precondition is to be on the website.
+
+**Design:** Ekrem Öztürk
+
+**Date:** 25.04.2016
+
+| Step No  |  Step Description |  Expected Results | P/F|Comments|
+|----------|:-------------|:------|:-----|:-----|
+| 1. |Enter minimum value for calorie.| Only meals that exceeds minimum calorie will be shown in search results.|-----:|-----:|
+| 2. | Enter maximum value for calorie. Leave minimum value as it be. | Only the meals with calorie amount between minimum and maximum value will be shown. |-----:|-----:|
+| 3. | Set range for carbonhydrate, protein and fat. | Results will be filtered with respect to newly set amount ranges. System will AND two or more specification and show shared results. |-----:|-----:|
+| 4. | Delete one or more min or max value and leave its value empty. | System will take out deleted values from search filters. |-----:|-----:|
+| 5. | Change a value to an abnormal amount. For example 50000 calories minimum. | There should be no results showing. |-----:|-----:|
+
