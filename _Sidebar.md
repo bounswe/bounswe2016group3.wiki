@@ -34,10 +34,6 @@
 * [Web Mockups](Web Mockups) 
 * [Mobile Mockups](Mobile Mockups)
 
-#Tests: #
-
-* [Test Cases](Test Cases)
-
 #Meetings: #
 * [Meeting1-12/02/16](Meeting1)
 * [Meeting2-19/02/16](Meeting2)
