@@ -1,24 +1,28 @@
 Test cases may be accessed from the following link:
 [Test Cases](https://docs.google.com/document/d/1vn6c9IsD5AEQeftAwZ1yhgKXMUs9UPUWrW28T6sy-1o/edit?usp=sharing)
 
-**Test Case ID:** 1
+**Test Case ID:** TC_1_Search_for_Preference
 
 **Test Title:** User searches for specific preferences and finds valid results.
 
+**Purpose:** To test if preferences work correctly in advanced search.
+
 **Related Requirements:** 1.2.4.2, 1.2.4.3, 1.2.4.4
+
+**Designed:** Behiye Avcı
+
+**Tester:** Noor Ahmad
 
 **Preconditions:** Every page has advanced searched button, for this reason the only precondition is to be on the website.
 
 | Step No  |  Step Description |  Expected Results | P/F|Comments|
 |----------|:-------------|:------|:-----|:-----|
-| 1. |Click on "Advanced Search" button on the current page| The advanced search page shall be displayed. If the user is an unregistered user, preferences will be empty. If the user is a registered user, preferences will be filled according ro user's preferences determined on his/her profile page.|-----:|-----:|
+| 1. |Click on "Advanced Search" button on the current page| The advanced search page shall be displayed. If the user is an unregistered user, preferences will be empty. If the user is a registered user, preferences will be filled according to user's preferences determined on his/her profile page.|-----:|-----:|
 | 2. | Add included ingredients|In the included ingredients part of advanced search page, desired ingredients should be entered.|-----:|-----:|
 | 3. | Remove included ingredients|In the included ingredients part of advanced search page, selected ingredients should be removed.|-----:|-----:|
 | 4. | Add excluded ingredients|In the excluded ingredients part of advanced search page, desired ingredients should be entered.|-----:|-----:|
 | 5. | Remove excluded ingredients|In the excluded ingredients part of advanced search page, selected ingredients should be removed.|-----:|-----:|
 | 6. | Click "Search" button.|The results should be listed based on specified included and excluded ingredients. The resulting list should be sorted based on popularity.|-----:|-----:|
-
-  
   
 **Test Case ID:** TC_02_Range_Set
 
@@ -63,4 +67,22 @@ Test cases may be accessed from the following link:
 | 2. | Enter name of the food server you want to search. | System will search food server database and bring the result that matches keyword. |-----:|-----:|
 | 3. | Enter a strange string most likely doesn't exist as a restaurant name. | There should be no results. |-----:|-----:|
 
+**Test Case ID:** TC_4_Search_for_Diet
 
+**Test Title:** User searches for specific diet and finds valid results.
+
+**Purpose:** To test if preferences work correctly in advanced search.
+
+**Related Requirements:** 1.2.4.2
+
+**Designed:** Behiye Avcı
+
+**Tester:** Safa Andaç
+
+**Preconditions:** Every page has advanced searched button, for this reason the only precondition is to be on the website.
+
+| Step No  |  Step Description |  Expected Results | P/F|Comments|
+|----------|:-------------|:------|:-----|:-----|
+| 1. |Click on "Advanced Search" button on the current page| The advanced search page shall be displayed. If the user is an unregistered user, no diet will be selected on diet part of advanced search page. If the user is a registered user, a specific diet will be selected according to user's diet determined on his/her profile page.|-----:|-----:|
+| 2. | Choose Diet|Choose one of the diets from Vegan, Vegetarian, Paleo, Gluten Intolerance, Celiac Disase, Lactose Intolerance. If user is a registered user, he/she can change his/her default diet preference.|-----:|-----:|
+| 3. | Click "Search" button.|The results should be listed based on specified diet. The resulting list should be sorted based on popularity.|-----:|-----:|
