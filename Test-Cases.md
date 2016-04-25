@@ -10,8 +10,8 @@ Test cases may be accessed from the following link:
 **Preconditions:** Every page has advanced searched button, for this reason the only precondition is to be on the website.
 
 | Step No  |  Step Description |  Expected Results | P/F|Comments|
-|----------|:-------------:|------:|-----:|-----:|
+|----------|:-------------:|:------:|:-----:|:-----:|
 | 1. |Click on "Advanced Search" button on the current page| The advanced search page shall be displayed. If the user is an unregistered user, |-----:|-----:|
-| col 2 is |    centered   |   $12 |-----:|-----:|
-| col 3 is | right-aligned |    $1 |-----:|-----:|
+| 2. |    ---  |   --- |-----:|-----:|
+| 3. | ---- |   --- |-----:|-----:|
 
