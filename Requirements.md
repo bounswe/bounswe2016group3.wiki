@@ -144,6 +144,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.24. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
      * 2.1.25. The system shall provide suggested meals according to users’ consumption.
      * 2.1.26. The system should provide users to be able to construct relationship among between semantic tags.
+     * 2.1.27. The system shall let food servers add a meal picture with maximum size of 2 MBs.
 
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
