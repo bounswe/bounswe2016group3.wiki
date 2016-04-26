@@ -1,0 +1,1 @@
+It can be accessed from [here](http://ec2-52-38-54-51.us-west-2.compute.amazonaws.com:8080/group3-demo/)
