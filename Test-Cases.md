@@ -40,9 +40,9 @@ Test cases may be accessed from the following link:
 
 | Step No  |  Step Description |  Expected Results | P/F|Comments|
 |----------|:-------------|:------|:-----|:-----|
-| 1. |Enter minimum value for calorie.| Only meals that exceeds minimum calorie will be shown in search results.|-----:|-----:|
-| 2. | Enter maximum value for calorie. Leave minimum value as it be. | Only the meals with calorie amount between minimum and maximum value will be shown. |-----:|-----:|
-| 3. | Set range for carbonhydrate, protein and fat. | Results will be filtered with respect to newly set amount ranges. System will AND two or more specification and show shared results. |-----:|-----:|
+| 1. |Enter minimum value for calorie.| Only meals that exceeds minimum calorie shall be shown in search results.|-----:|-----:|
+| 2. | Enter maximum value for calorie. Leave minimum value as it be. | Maximum calorie amount filter shall be added. Only the meals with calorie amount between minimum and maximum value shall be shown. |-----:|-----:|
+| 3. | Set range for carbonhydrate, protein and fat. | Results will be filtered with respect to newly set amount ranges. System shall AND two or more range specification and show shared results. |-----:|-----:|
 | 4. | Delete one or more min or max value and leave its value empty. | System will take out deleted values from search filters. |-----:|-----:|
 | 5. | Change a value to an abnormal amount. For example 50000 calories minimum. | There should be no results showing. |-----:|-----:|
 
@@ -51,7 +51,7 @@ Test cases may be accessed from the following link:
 
 **Test Title:** Search for a food server
 
-**Purpose:** To test if user finds a spesific food server by entering its name as keyword.
+**Purpose:** To test if user finds a specific food server by entering its name as keyword.
 
 **Related Requirements:** 1.1.1 and 1.2.4.1
 
@@ -63,8 +63,8 @@ Test cases may be accessed from the following link:
 
 | Step No  |  Step Description |  Expected Results | P/F|Comments|
 |----------|:-------------|:------|:-----|:-----|
-| 1. |Open food server section from advanced search window.| Possible filters for food server search should be active. System will only look food server database in search action. |-----:|-----:|
-| 2. | Enter name of the food server you want to search. | System will search food server database and bring the result that matches keyword. |-----:|-----:|
+| 1. |Open food server section from advanced search window.| Possible filters for food server search shall be displayed. System shall only look food server database in search action. |-----:|-----:|
+| 2. | Enter name of the food server you want to search. | System shall search food server database and bring the result that matches keyword. |-----:|-----:|
 | 3. | Enter a strange string most likely doesn't exist as a restaurant name. | There should be no results. |-----:|-----:|
 
 **Test Case ID:** TC_4_Search_for_Diet
