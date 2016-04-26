@@ -5,6 +5,8 @@ Welcome to the bounswe2016group3 wiki!
 [Milestone 1 Report](https://github.com/bounswe/bounswe2016group3/wiki/Milestone-1%20Report)
 
 #### What We Did Since Last Milestone
+###### Server Main Page
+[Server Main Page](https://github.com/bounswe/bounswe2016group3/wiki/Server-Main-Page)
 
 ###### Test Cases
 
