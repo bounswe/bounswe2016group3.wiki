@@ -109,3 +109,23 @@ Test cases may be accessed from the following link:
 | 3. | Click share icon. | Facebook and Twitter options shall be shown as an alertdialog. |-----:|-----:|
 | 4. | Select Twitter or Facebook. |User shall be in selected app with sharing a new post including our web site link related to consumed food. User can add some comments about the foods.|-----:|-----:|
 | 5. | Click share button.| Consumed food shared on facebook/twitter.|-----:|-----:|
+
+
+**Test Case ID:** TC_6_Check_Eat
+
+**Test Title:** Check eat
+
+**Purpose:** To test whether user can check-eat a meal or not.
+
+**Related Requirements:** 1.2.3.10
+
+**Designed:** Muharrem Yeşilyurt
+
+**Tester:** Kaan Uzdoğan
+
+**Preconditions:** User shall be registered and be on the meal page.
+
+| Step No  |  Step Description |  Expected Results | P/F|Comments|
+|----------|:-------------|:------|:-----|:-----|
+| 1. | Click the "Check-eat" button.| There shall be a message on the screen "Meal has been added succesfully" and the meal shall be added consumed foods log.|-----:|-----:|
+
