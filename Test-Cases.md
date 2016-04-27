@@ -86,3 +86,26 @@ Test cases may be accessed from the following link:
 | 1. |Click on "Advanced Search" button on the current page| The advanced search page shall be displayed. If the user is an unregistered user, no diet will be selected on diet part of advanced search page. If the user is a registered user, a specific diet will be selected according to user's diet determined on his/her profile page.|-----:|-----:|
 | 2. | Choose Diet|Choose one of the diets from Vegan, Vegetarian, Paleo, Gluten Intolerance, Celiac Disase, Lactose Intolerance. If user is a registered user, he/she can change his/her default diet preference.|-----:|-----:|
 | 3. | Click "Search" button.|The results should be listed based on specified diet. The resulting list should be sorted based on popularity.|-----:|-----:|
+
+
+**Test Case ID:** TC_5_Share_Foods_On_Facebook/Twitter
+
+**Test Title:** User shares food on facebook/twitter.
+
+**Purpose:** To test whether users can share foods on twitter/facebook or not.
+
+**Related Requirements:** 1.2.3.4
+
+**Designed:** Muharrem Yeşilyurt
+
+**Tester:** Sinem Dalkılıç
+
+**Preconditions:** User shall be registered and be on the consumed foods section.Also user shall have some consumed foods.
+
+| Step No  |  Step Description |  Expected Results | P/F|Comments|
+|----------|:-------------|:------|:-----|:-----|
+| 1. | Click "consumed foods" button on the profil page.| The logs of consumed foods shall be shown.|-----:|-----:|
+| 2. | Mark the desired food for sharing. | Food shall be marked and share icon shall be visible. |-----:|-----:|
+| 3. | Click share icon. | Facebook and Twitter options shall be shown as an alertdialog. |-----:|-----:|
+| 4. | Select twitter or facebook. |User shall be in selected app with sharing a new post including our web site link. User can add some comments about the foods.|-----:|-----:|
+| 5. | Click share button.| Consumed food shared on facebook/twitter.|-----:|-----:|
