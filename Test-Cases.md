@@ -36,6 +36,8 @@ Test cases may be accessed from the following link:
 
 **Design:** Ekrem Öztürk
 
+**Tester:** Emre Ün
+
 **Date:** 25.04.2016
 
 | Step No  |  Step Description |  Expected Results | P/F|Comments|
@@ -58,6 +60,8 @@ Test cases may be accessed from the following link:
 **Preconditions:** To be on the advanced search section.
 
 **Design:** Ekrem Öztürk
+
+**Tester:** Behiye Avcı
 
 **Date:** 25.04.2016
 
