@@ -92,7 +92,7 @@ Test cases may be accessed from the following link:
 
 **Test Title:** User shares food on facebook/twitter.
 
-**Purpose:** To test whether users can share foods on twitter/facebook or not.
+**Purpose:** To test whether user can share foods on twitter/facebook or not.
 
 **Related Requirements:** 1.2.3.4
 
@@ -107,5 +107,5 @@ Test cases may be accessed from the following link:
 | 1. | Click "consumed foods" button on the profil page.| The logs of consumed foods shall be shown.|-----:|-----:|
 | 2. | Mark the desired food for sharing. | Food shall be marked and share icon shall be visible. |-----:|-----:|
 | 3. | Click share icon. | Facebook and Twitter options shall be shown as an alertdialog. |-----:|-----:|
-| 4. | Select twitter or facebook. |User shall be in selected app with sharing a new post including our web site link. User can add some comments about the foods.|-----:|-----:|
+| 4. | Select Twitter or Facebook. |User shall be in selected app with sharing a new post including our web site link related to consumed food. User can add some comments about the foods.|-----:|-----:|
 | 5. | Click share button.| Consumed food shared on facebook/twitter.|-----:|-----:|
