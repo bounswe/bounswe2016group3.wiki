@@ -94,10 +94,11 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.3.3. Users shall be able to comment foods and food servers.
      * 1.2.3.4. Users shall be able to share what they eat on Twitter and Facebook.  
      * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
-     * 1.2.3.5. Users shall be able to report food servers.
-     * 1.2.3.6. Users shall be able to block another users.
-     * 1.2.3.7. Users shall be able to see recommended restaurants based on user's preferences on their home page.
-     * 1.2.3.8. Users shall tag meals, recipes and special diets semantically.
+     * 1.2.3.6. Users shall be able to report food servers.
+     * 1.2.3.7. Users shall be able to block another users.
+     * 1.2.3.8. Users shall be able to see recommended restaurants based on user's preferences on their home page.
+     * 1.2.3.9. Users shall tag meals, recipes and special diets semantically.
+     * 1.2.3.10 Users shall be able to "check-eat" which adds the meal as a consumed meal. 
     * **1.2.4. Search & Filter**
      * 1.2.4.1. Registered users shall be able to search as stated 1.1.1, 1.1.2, 1.1.3.
      * 1.2.4.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
