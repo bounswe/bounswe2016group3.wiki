@@ -4,9 +4,9 @@
  * [Safa Andaç](Safa Andac)
  * [Behiye Avcı](Behiye)
  * [Sinem Dalkılıç](Sinem)
- * [Ekrem Öztürk](Ekrem)
+ * [Ekrem Öztürk (Communicator)](Ekrem)
  * [Emre Ün](Emre)
- * [Kaan Uzdoğan (Communicator)](Kaan)
+ * [Kaan Uzdoğan](Kaan)
  * [Muharrem Yeşilyurt](Muharrem)
  
 #Project: #
