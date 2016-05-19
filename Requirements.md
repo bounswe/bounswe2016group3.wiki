@@ -72,7 +72,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
    * **1.1. Unregistered Users**
      * 1.1.1. Unregistered users shall be able to do search for meals, other users, food servers, menus and the ingredients of a food.
      * 1.1.2. Unregistered users shall be able to receive filtered results.
-     * 1.1.3. Unregisteren users shall be able to do semantic search for meals to receive meals with same content with searched meal.
+     * 1.1.3. Unregistered users shall be able to do semantic search for meals to receive meals with same content with searched meal.
      * 1.1.4. Unregistered users shall be able to sign up by email and password.
 
    * **1.2. Registered Users**
@@ -86,7 +86,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.2.3. Users shall have a log of consumed foods on their profile page to keep track of their nutritional and calorie intake.
      * 1.2.2.4. Users shall set daily calorie threshold.
      * 1.2.2.5. Users shall have the list of top food servers according to their ratings and comments on their profile page. 
-     * 1.2.2.6. Users shall be able to set private their diet, food preferences and log of consumed foods.
+     * 1.2.2.6. Users shall be able to set private their diet, food preferences, log of consumed foods and calorie threshold.
      * 1.2.2.7. Users shall be able to set their profile page as public and private.
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page.
