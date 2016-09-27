@@ -112,9 +112,6 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * 1.3.5. Food servers shall be able to edit their recipes and menus.
     * 1.3.6. Food servers shall be able to share their menu on Facebook and Twitter.
     * 1.3.7. Food servers shall have ratings,comments and top users on their home page. 
-   * **1.4. Admin**
-     * 1.4.1. Admin shall be able to forward reports coming from users to food servers weekly.
-     * 1.4.2. Admin shall be able to block users based on complaints from other users.
  
 **2. System Requirements**
 
