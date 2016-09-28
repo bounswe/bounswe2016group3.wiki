@@ -1,0 +1,72 @@
+This page describes all the data types and the endpoints that the backend uses
+
+# Data Types
+All data types are represented by JSON Objects. All of the endpoints require the Content-Type header to be application/json.
+## User
+The id field is not required when creating a new user. However, it is returned by the server on a show user or a show all call. It is also required by the update call. Password is not a field stored in the database. However, setting that field updates related fields in the database.
+
+{"id":Integer, "email": String, "password": String, "fullName": String, "bio": String, "userType": Integer, "dietType": Integer}
+
+### User Type Values
+* 0 : Regular(default)
+* 1 : Admin
+* 2 : Food Server
+
+### Diet Type Values
+* 0 : Omnivore(default)
+* 1 : Egg+Diary vegetarian
+* 2 : No mushroom or red meat 
+* 3 : Began
+* 4 : Paleo
+
+## Access Token
+Only returned by the login call. No need to post that.
+
+{"accessToken": String, "userId": Integer, "creationTime": String, "lastAccessTime": String}
+
+For the endpoints that require Authentication, you need to set the Authorization header to "Bearer $token" to authenticate.
+
+## Login Credentials
+Only posted to the login call.
+
+{"email": String, "password": String}
+
+# Endpoints
+All endpoints start with /api/. POST calls that take an input require their input to be in the request body.
+
+## Signup
+POST /api/user
+
+Takes: User
+
+Returns: The created User object, with the id set.
+
+## Update User
+POST /api/user/update
+
+Takes: User
+
+Returns: The updated User
+
+This call requires all the fields of the user be present in the request body. Returns a not authorized response if the token given is not valid. Doesn't modify the user object if the given token is for a different user.
+
+## List All Users
+GET /api/user
+
+Returns: A list of Users
+
+## Show one user
+GET /api/user/:id
+
+Returns: A user Object, if one with the given id exists. If not, a 404 response is returned.
+
+## Login
+POST /api/session/login
+
+Takes: Login Credentials
+Returns: Access Token if the attempt is successful. A Not Authorized (403, I think) response if it is unsuccessful.
+
+## Logout
+POST /api/session/logout
+
+Returns an empty response if the given access token is valid, and then deletes it. Returns a not authorized response if the given token is invalid.
