@@ -118,14 +118,14 @@ This document shows the requirements of 'Know What You Eat' project with glossar
   * **2.1. Functional Requirements**
      * 2.1.1. The system shall request email address and password in order to register a user.
      * 2.1.2. The system shall be validate email address by sending a unique code.
-     * 2.1.3. The system shall encrypt user password with MD5 hashing before saving user to a database.
+     * 2.1.3. The system shall encrypt user password with a hashing algorithm before saving user to a database.
      * 2.1.4. The system shall let user log in by confirming given email address and password from database.
      * 2.1.5. The system shall prevent user for 5 minutes after 5 failed log in trials.
      * 2.1.6. The system shall remember user for 60 days if user wants so.
      * 2.1.7. The system shall send a unique code to the user email address(which has been saved in the system) if user indicates that he/she forgot password.
      * 2.1.8. The system shall let user to assign a new password if entered reset code matches with that is sent.
      * 2.1.9. The system shall remove all sessions and cookies about user when password is reset.
-     * 2.1.10. The system shall let users upload a profile picture with maximum size of 2 MB.
+     * 2.1.10. The system shall let users upload a profile picture with maximum size of 5 MB.
      * 2.1.11. The system shall let users enter a bio text with maximum of 200 characters.
      * 2.1.12. The system shall keep diet and food preferences of each user.
      * 2.1.13. The system shall save foods consumed by each user.
@@ -142,7 +142,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.24. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
      * 2.1.25. The system shall provide suggested meals according to users’ consumption.
      * 2.1.26. The system should provide users to be able to construct relationship among between semantic tags.
-     * 2.1.27. The system shall let food servers add a meal picture with maximum size of 2 MBs.
+     * 2.1.27. The system shall let food servers add a meal picture with maximum size of 5 MBs.
 
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
@@ -155,8 +155,8 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 2.2.2.2. The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
       * 2.2.2.3. The mobile app shall support as early as Android 4.2 Jelly Bean.
     * **2.2.3. Integrity**
-      * 2.2.3.1. There shall be legal issues involving privacy of information and intellectual property rights.
-      * 2.2.3.2. User information shall be hashed with an algorithm.
+      * 2.2.3.1. There shall be no legal issues involving privacy of information and intellectual property rights.
+      * 2.2.3.2. Sensitive user information such as passwords shall be hashed with an algorithm.
     * **2.2.4. Performance**
       * 2.2.4.1. The system shall respond users in at most 5 seconds.
     * **2.2.5. Reliability**
@@ -164,7 +164,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 2.2.5.2. The system shall save last user state before crash whenever possible.
     * **2.2.6. Usability**
       * 2.2.6.1. There shall be help guides and tips to help new users learn about the usage of the application.
-      * 2.2.6.2. No more than 3 push notifications per day shall be sent.
+      * 2.2.6.2. No more than 3 push notifications that are not caused by user actions per day shall be sent.
       * 2.2.6.3. The system language shall be English.
     * **2.2.7. Accessibility**
       * 2.2.7.1. The system shall provide support for visually-impaired people.
@@ -176,5 +176,3 @@ References:
 http://www.processimpact.com/UC/Module_3/data/downloads/glossary.html
 
 http://www.medicinenet.com/script/main/art.asp?articlekey=4602
-
-test test test
