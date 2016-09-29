@@ -5,8 +5,8 @@
  * [Behiye Avcı](Behiye)
  * [Sinem Dalkılıç](Sinem)
  * [Ekrem Öztürk (Communicator)](Ekrem)
- * [Emre Ün](Emre)
- * [Kaan Uzdoğan](Kaan)
+ * [Arda Çınar](Arda)
+ * [Harun Acar](Harun)
  * [Muharrem Yeşilyurt](Muharrem)
  
 #Project: #
