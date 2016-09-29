@@ -160,7 +160,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * **2.2.4. Performance**
       * 2.2.4.1. The system shall respond users in at most 5 seconds.
     * **2.2.5. Reliability**
-      * 2.2.5.1. The system shall not be crushed more than twice in a month for a single user.
+      * 2.2.5.1. The system shall not crash more than twice in a month for a single user.
       * 2.2.5.2. The system shall save last user state before crash whenever possible.
     * **2.2.6. Usability**
       * 2.2.6.1. There shall be help guides and tips to help new users learn about the usage of the application.
