@@ -138,7 +138,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.20. The system shall show equivalent running distance at a specific pace of total calories in a food.
      * 2.1.21. The system shall permit users to rate foods and food servers.
      * 2.1.22. The system shall permit users to comment on foods and food servers.
-     * 2.1.23. The system shall a filtering feature to restrict certain ingredients when users search for meals.
+     * 2.1.23. The system shall have a filtering feature to restrict certain ingredients when users search for meals.
      * 2.1.24. The system shall allow users to tag foods and friends in posts on Facebook and Instagram.
      * 2.1.25. The system shall provide suggested meals according to users’ consumption.
      * 2.1.26. The system should provide users to be able to construct relationship among between semantic tags.
