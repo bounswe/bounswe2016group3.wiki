@@ -91,7 +91,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * **1.2.3. Actions**
      * 1.2.3.1. Users shall be able to follow other users to see their profile page.
      * 1.2.3.2. Users shall be able to rate foods and food servers.
-     * 1.2.3.3. Users shall be able to comment foods and food servers.
+     * 1.2.3.3. Users shall be able to comment on foods and food servers.
      * 1.2.3.4. Users shall be able to share what they eat on Twitter and Facebook.  
      * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
      * 1.2.3.6. Users shall be able to report food servers.
