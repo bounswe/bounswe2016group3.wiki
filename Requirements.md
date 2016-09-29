@@ -152,7 +152,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 2.2.1.4. The system shall be coded in a simple way that another developer can easily understand.
     * **2.2.2. Portability**
       * 2.2.2.1. The system shall be available on Web and Mobile.
-      * 2.2.2.2. The website shall be compatible with IE10, Mozilla Firefox, Google Chrome, Opera, Safari web browsers.
+      * 2.2.2.2. The website shall be compatible with Mozilla Firefox, Google Chrome web browsers.
       * 2.2.2.3. The mobile app shall support as early as Android 4.2 Jelly Bean.
     * **2.2.3. Integrity**
       * 2.2.3.1. There shall be no legal issues involving privacy of information and intellectual property rights.
