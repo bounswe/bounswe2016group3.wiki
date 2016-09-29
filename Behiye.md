@@ -4,7 +4,8 @@ Senior computer engineering student at Bogazici University. I also attended to e
 
 **Experience**
 
-+ Android Developer at Solid ICT (December 2015 - current)
++ Space Application Development Intern at Sapienza Consulting (July 2016 - September 2016)
++ Android Developer at Solid ICT (December 2015 - February 2016)
 + R&D Engineering Intern at Arçelik A.Ş. (August 2015- September 2015)
 + Software Q&A Engineering Intern at sahibinden.com (July 2014 - September 2014) 
 
@@ -14,6 +15,13 @@ Senior computer engineering student at Bogazici University. I also attended to e
 + C#
 + C
 + Perl
+
+**Skills**
++ Android
++ HTML 
++ Javascript
++ CSS
++ AngularJS
 
 **Contact**
 
