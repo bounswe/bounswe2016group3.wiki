@@ -12,7 +12,7 @@
 **Meeting Objectives:**
 
 * Reviewing requirements and mockups.
-* Deciding Backend,Frontend and Mobil groups.
+* Deciding Backend,Frontend and Mobile groups.
 
 **Action Items:**
 * Following changes are going to be done accordingly by Wednesday 11.00pm
