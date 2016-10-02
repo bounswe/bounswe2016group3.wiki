@@ -70,3 +70,8 @@ Returns: Access Token if the attempt is successful. A Not Authorized (403, I thi
 POST /api/session/logout
 
 Returns an empty response if the given access token is valid, and then deletes it. Returns a not authorized response if the given token is invalid.
+
+##Show current user
+GET /api/session/currentUser
+
+Returns the User object referenced by the current Access Token if it is valid. Can be used at startup to check if the token is valid.
