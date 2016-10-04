@@ -5,10 +5,10 @@
  * [Behiye Avcı](Behiye)
  * [Sinem Dalkılıç](Sinem)
  * [Ekrem Öztürk (Communicator)](Ekrem)
- * [Arda Çınar](Arda)
+ * [Arda Cinar](Arda)
  * [Harun Acar](Harun)
  * [Muharrem Yeşilyurt](Muharrem)
- 
+
 #Project: #
 
 * [Requirements](Requirements)
