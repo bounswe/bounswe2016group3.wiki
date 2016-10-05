@@ -1,6 +1,8 @@
 ## Login/Sign up
 <img src=https://www.dropbox.com/s/kso8rl86aboyz1f/Screenshot%20%287%29.png?raw=1 width="800">
 
+When user login/sign up, he/she is directed to the **User Home Page**.
+
 ## User Home Page
 <img src=https://www.dropbox.com/s/5yskobuoal69ozv/Screenshot%20%28111%29.png?raw=1 width="800">
 <img src=https://www.dropbox.com/s/vpi127hatz8co81/Screenshot%20%28112%29.png?raw=1 width="800">
