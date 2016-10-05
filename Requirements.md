@@ -108,11 +108,13 @@ This document shows the requirements of 'Know What You Eat' project with glossar
    * **1.3. Food Servers**
     * 1.3.1. Food servers shall have a profile page which they can publish their menus.
     * 1.3.2. Food servers shall be able to give recipes to system to determine each food's ingredient and calories on their menu.
-    * 1.3.3. Food servers shall receive top users weekly.
-    * 1.3.4. Food servers shall be able to receive ratings to foods on menu every week. 
-    * 1.3.5. Food servers shall be able to edit their recipes and menus.
-    * 1.3.6. Food servers shall be able to share their menu on Facebook and Twitter.
-    * 1.3.7. Food servers shall have ratings,comments and top users on their home page. 
+    * 1.3.3. Food servers shall receive top 10 users weekly based on frequency of users' monthly check-eats.
+    * 1.3.4. Food servers shall be able to receive top 5 meals on menu every week.
+    * 1.3.5. Top meals that food servers receive shall be determined with weight 0.6*(# of check-eats)+0.4*(weekly ratings).
+    * 1.3.6. Analysis that food servers receive shall be updated every Monday.
+    * 1.3.6. Food servers shall be able to edit their recipes and menus.
+    * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
+    * 1.3.8. Food servers shall have ratings,comments and top users on their home page. 
  
 **2. System Requirements**
 
