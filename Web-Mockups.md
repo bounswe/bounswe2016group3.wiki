@@ -4,21 +4,27 @@
 When user login/sign up, he/she is directed to the **User Home Page**.
 
 ## User Home Page
-In the User Home Page, user can find recommended food servers/meals based on his/her history and preferences. Also user can choose the type of the food he/she is looking for at home page.
+On this page, user can find recommended food servers/meals based on his/her history and preferences. Also user can choose the type of the food he/she is looking for at home page.
 
 <img src=https://www.dropbox.com/s/5yskobuoal69ozv/Screenshot%20%28111%29.png?raw=1 width="800">
 <img src=https://www.dropbox.com/s/vpi127hatz8co81/Screenshot%20%28112%29.png?raw=1 width="800">
 
-If user wants to go to **User Profile**, he/she should click username at dropdown menu on the top left of home page.
+* If user wants to go to **User Profile**, he/she should click username at dropdown menu on the top right of the home page.
+
+* If user clicks to one of these foods, he/she will be navigated to **View Meal** page.
+
+* If user clicks the type of the food at "What you are looking for?" part, recommended food servers and meals will be changed based on the chosen type of food.
 
 ## Food Server Profile
 <img src=https://www.dropbox.com/s/v8gvr6brz5jbh2m/Screenshot%20%28113%29.png?raw=1 width="800">
 <img src=https://www.dropbox.com/s/w7bi1kuzxrrzytg/Screenshot%20%28114%29.png?raw=1 width="800">
 
 ## User Profile
-The user can navigate to **Edit Preferences** page by clicking "Preferences". If user clicks "Includes", he/she can see the included ingredient items. If user clicks "Excludes", he/she can see the excluded ingredient items.
 ![](http://i.hizliresim.com/m6p4bV.png)
 
+* If user clicks "Preferences" button, the page will be navigated to **Edit Preferences** page.
+* If user clicks "Includes", he/she can see the included ingredient items.
+* If user clicks "Excludes", he/she can see the excluded ingredient items.
 * If user clicks "Log" button, the page will be navigated to **Personal Log** page.
 * If user clicks "Diet" button, the page will be navigated to **Edit Diet** page.
 
@@ -26,7 +32,8 @@ The user can navigate to **Edit Preferences** page by clicking "Preferences". If
 
 <img src=https://www.dropbox.com/s/ob8ti7nvszgupka/Edit-Preferences-Web.png?raw=1 width="800">
 
-When user clicks the plus icon, he/she can add the ingredient item to includes/excludes. To remove an ingredient, user should click cross icon of related ingredient.
+* If user clicks the plus icon, he/she can add the ingredient item to includes/excludes. 
+* If user clicks cross icon of related ingredient, he/she will remove related ingredient from includes/excludes.
 
 ## View Meal
 
@@ -44,9 +51,9 @@ User can see daily personal food log on this page.
 
 ## Edit Diet
 
-User can edit his/her diet by checking the diets he follows.
-
 <img src=https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1 width="800">
+
+* User can edit his/her diet by checking the diets he follows.
 
 ## Advanced Search
 
