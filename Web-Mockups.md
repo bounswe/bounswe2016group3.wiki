@@ -1,5 +1,6 @@
 ## Login/Sign up
 <img src=https://www.dropbox.com/s/kso8rl86aboyz1f/Screenshot%20%287%29.png?raw=1 width="800">
+
 When user login/sign up, he/she is directed to the **User Home Page**.
 
 ## User Home Page
@@ -18,6 +19,9 @@ If user wants to go to **User Profile**, he/she should click username at dropdow
 The user can navigate to **Edit Preferences** page by clicking "Preferences". If user clicks "Includes", he/she can see the included ingredient items. If user clicks "Excludes", he/she can see the excluded ingredient items.
 ![](http://i.hizliresim.com/m6p4bV.png)
 
+* If user clicks "Log" button, the page will be navigated to **Personal Log** page.
+* If user clicks "Diet" button, the page will be navigated to **Edit Diet** page.
+
 ## Edit Preferences
 
 <img src=https://www.dropbox.com/s/ob8ti7nvszgupka/Edit-Preferences-Web.png?raw=1 width="800">
@@ -28,11 +32,19 @@ When user clicks the plus icon, he/she can add the ingredient item to includes/e
 
 ![](http://i.hizliresim.com/PkNndv.png)
 
+* User can check-eat with his/her friends by clicking "Check-Eat" button.
+* User can rate the food by choosing the number of stars.
+* User can save the comment for a food by clicking "Save" button. 
+
 ## Personal Log
+
+User can see daily personal food log on this page.
 
 <img src=https://www.dropbox.com/s/hjul2rj5vnrfqid/Personal%20Log.png?raw=1 width="800">
 
 ## Edit Diet
+
+User can edit his/her diet by checking the diets he follows.
 
 <img src=https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1 width="800">
 
