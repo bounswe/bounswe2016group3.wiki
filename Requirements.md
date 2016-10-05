@@ -99,6 +99,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.3.8. Users shall be able to see recommended restaurants based on user's preferences on their home page.
      * 1.2.3.9. Users shall tag meals, recipes and special diets semantically.
      * 1.2.3.10 Users shall be able to "check-eat" which adds the meal as a consumed meal. 
+     * 1.2.3.11 Users shall be able to add photos when they comment about food and food servers. 
     * **1.2.4. Search & Filter**
      * 1.2.4.1. Registered users shall be able to search as stated 1.1.1, 1.1.2, 1.1.3.
      * 1.2.4.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
