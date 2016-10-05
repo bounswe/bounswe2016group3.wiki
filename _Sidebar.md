@@ -50,7 +50,7 @@
 * [Meeting10-04/04/16](Meeting10)
 * [Meeting11-25/04/16](Meeting11) 
          
-         Fall Semester 
+        Fall Semester 
 * [Meeting12-30/09/16](Meeting12)
 
 #Milestones: #
