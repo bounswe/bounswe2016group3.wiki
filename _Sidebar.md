@@ -37,6 +37,7 @@
 * [Mobile Mockups](Mobile Mockups)
 
 #Meetings: #
+* [Spring Semester]:
 * [Meeting1-12/02/16](Meeting1)
 * [Meeting2-19/02/16](Meeting2)
 * [Meeting3-04/03/16](Meeting3)
@@ -48,6 +49,7 @@
 * [Meeting9-01/04/16](Meeting9)
 * [Meeting10-04/04/16](Meeting10)
 * [Meeting11-25/04/16](Meeting11)
+* [Fall Semester]:
 * [Meeting12-30/09/16](Meeting12)
 
 #Milestones: #
@@ -68,4 +70,3 @@
 * [Communication](Communication)
 * [Good and Bad Practices](Good and Bad Practices)
 * [Kaizen and 5S](Kaizen-and-5S)
-
