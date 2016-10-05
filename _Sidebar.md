@@ -37,7 +37,7 @@
 * [Mobile Mockups](Mobile Mockups)
 
 #Meetings: #
-       _Spring Semester_
+       Spring Semester
 * [Meeting1-12/02/16](Meeting1)
 * [Meeting2-19/02/16](Meeting2)
 * [Meeting3-04/03/16](Meeting3)
@@ -50,8 +50,7 @@
 * [Meeting10-04/04/16](Meeting10)
 * [Meeting11-25/04/16](Meeting11) 
          
-        _ Fall Semester  _ 
-       
+         Fall Semester 
 * [Meeting12-30/09/16](Meeting12)
 
 #Milestones: #
