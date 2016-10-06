@@ -116,10 +116,9 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 1.3.2.3. Food server shall choose ingredients from database and add each ingredient's amount as grams. In the database, each ingredient's micronutrients and macronutrients values will be present.
     * 1.3.3. Food servers shall receive top 10 users weekly based on frequency of users' monthly check-eats.
     * 1.3.4. Food servers shall be able to receive top 5 meals on menu every week.
-    * 1.3.5. Analysis that food servers receive shall be updated every Monday.
-    * 1.3.6. Food servers shall be able to edit their recipes and menus.
-    * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
-    * 1.3.8. Food servers shall have ratings,comments and top users on their home page. 
+    * 1.3.5. Food servers shall be able to edit their recipes and menus.
+    * 1.3.6. Food servers shall be able to share their menu on Facebook and Twitter.
+    * 1.3.7. Food servers shall have ratings,comments and top users on their home page. 
  
 **2. System Requirements**
 
@@ -154,6 +153,8 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.28. The system shall update recommended meals for each user weekly based on their monthly check-eats.
      * 2.1.29. The system shall update recommended restaurants for each user weekly based on their monthly check-eats.
      * 2.1.30. The system shall be determine top meals that food servers receive with weight 0.6(# of check-eats)+0.4(weekly ratings).
+     * 2.1.31. The system shall update analysis that food servers receive on every Monday.
+     * 2.1.32. The system shall update recommended restaurants and meals that users receive on every Monday.
 
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
