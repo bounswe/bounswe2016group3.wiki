@@ -96,10 +96,12 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
      * 1.2.3.6. Users shall be able to report food servers.
      * 1.2.3.7. Users shall be able to block another users.
-     * 1.2.3.8. Users shall be able to see recommended restaurants based on user's preferences on their home page.
-     * 1.2.3.9. Users shall tag meals, recipes and special diets semantically.
-     * 1.2.3.10 Users shall be able to "check-eat" which adds the meal as a consumed meal. 
-     * 1.2.3.11 Users shall be able to add photos when they comment about foods and food servers. 
+     * 1.2.3.8. Users shall be able to see recommended restaurants based on user's preferences and monthly check-eats on their home page.
+     * 1.2.3.9. Users shall be able to see recommended meals based on user's preferences and monthly check-eats on their home page.
+     * 1.2.3.10. Users shall tag meals, recipes and special diets semantically.
+     * 1.2.3.11. Users shall be able to "check-eat" which adds the meal as a consumed meal. 
+     * 1.2.3.12. Users shall be able to add photos when they comment about foods and food servers. 
+
     * **1.2.4. Search & Filter**
      * 1.2.4.1. Registered users shall be able to search as stated 1.1.1, 1.1.2, 1.1.3.
      * 1.2.4.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
@@ -114,8 +116,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
       * 1.3.2.3. Food server shall choose ingredients from database and add each ingredient's amount as grams. In the database, each ingredient's micronutrients and macronutrients values will be present.
     * 1.3.3. Food servers shall receive top 10 users weekly based on frequency of users' monthly check-eats.
     * 1.3.4. Food servers shall be able to receive top 5 meals on menu every week.
-    * 1.3.5. Top meals that food servers receive shall be determined with weight 0.6*(# of check-eats)+0.4*(weekly ratings).
-    * 1.3.6. Analysis that food servers receive shall be updated every Monday.
+    * 1.3.5. Analysis that food servers receive shall be updated every Monday.
     * 1.3.6. Food servers shall be able to edit their recipes and menus.
     * 1.3.7. Food servers shall be able to share their menu on Facebook and Twitter.
     * 1.3.8. Food servers shall have ratings,comments and top users on their home page. 
@@ -150,6 +151,9 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.25. The system shall provide suggested meals according to users’ consumption.
      * 2.1.26. The system should provide users to be able to construct relationship among between semantic tags.
      * 2.1.27. The system shall let food servers add a meal picture with maximum size of 5 MBs.
+     * 2.1.28. The system shall update recommended meals for each user weekly based on their monthly check-eats.
+     * 2.1.29. The system shall update recommended restaurants for each user weekly based on their monthly check-eats.
+     * 2.1.30. The system shall be determine top meals that food servers receive with weight 0.6(# of check-eats)+0.4(weekly ratings).
 
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
