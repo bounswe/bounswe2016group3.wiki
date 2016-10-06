@@ -60,6 +60,19 @@ GET /api/user/:id
 
 Returns: A user Object, if one with the given id exists. If not, a 404 response is returned.
 
+## Gets one user
+POST /api/user/byEmail
+
+Takes: A single JSON String, the email address
+Returns: A user object, just like getting one by id
+
+## Ban user
+POST /api/user/ban/:id
+
+Requires authorization. Checks if the logged in user is an admin, if it is, bans the user with the given id.
+
+Takes and Returns: Nothing
+
 ## Login
 POST /api/session/login
 
