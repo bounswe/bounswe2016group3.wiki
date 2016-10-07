@@ -52,7 +52,8 @@
          
         Fall Semester 
 * [Meeting12-30/09/16](Meeting12)
-* [Meeting13 (Customer Meeting) - 06/10/16](Meeting13)
+* [Meeting13-06/10/16 (Customer Meeting)](Meeting13)
+* [Meeting14-07/10/16](Meeting14)
 
 #Milestones: #
 * [Milestone-1 Report](Milestone-1 Report)
