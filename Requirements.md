@@ -112,8 +112,8 @@ This document shows the requirements of 'Know What You Eat' project with glossar
     * 1.3.1. Food servers shall have a profile page which they can publish their menus.
     * 1.3.2. Food servers shall be able to give recipes to system to determine each food's ingredient and calories on their menu.  The food server shall take the photo, name of the meal, recipe To add a meal, food server should do following steps:
       * 1.3.2.1. Food server shall have a menu and they can add meals to that menu.
-      * 1.3.2.2. Food server shall add photo, name and recipe of the meal as mandotary.
-      * 1.3.2.3. Food server shall choose ingredients from database and add each ingredient's amount as grams. In the database, each ingredient's micronutrients and macronutrients values will be present.
+      * 1.3.2.2. Food server shall add photo and name of the meal as mandotary.
+      * 1.3.2.3. Food server shall choose ingredients from database and add each ingredient's amount as grams, cup, teaspoon, tablespoon and milliliter. In the database, each ingredient's micronutrients and macronutrients values will be present.
     * 1.3.3. Food servers shall receive top 10 users weekly based on frequency of users' monthly check-eats.
     * 1.3.4. Food servers shall be able to receive top 5 meals on menu every week.
     * 1.3.5. Food servers shall be able to edit their recipes and menus.
