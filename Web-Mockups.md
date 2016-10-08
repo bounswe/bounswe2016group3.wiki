@@ -1,5 +1,5 @@
 ## Login/Sign up
-<img src=https://www.dropbox.com/s/kso8rl86aboyz1f/Screenshot%20%287%29.png?raw=1 width="800">
+![](http://i.hizliresim.com/rED0k3.png)
 
 When user login/sign up, he/she is directed to the **User Home Page**.
 
