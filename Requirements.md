@@ -104,7 +104,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
 
     * **1.2.4. Search & Filter**
      * 1.2.4.1. Registered users shall be able to search as stated 1.1.1, 1.1.2, 1.1.3.
-     * 1.2.4.2. Users shall be able to receive filtered foods based on their food preferences, diet and calorie threshold specified on their profile page when they search for specific foods.
+     * 1.2.4.2. Users shall be able to receive filtered foods based on their food preferences, the amount of food ingredients (protein, carbohydrate etc.), diet and calorie threshold specified on their profile page when they search for specific foods.
      * 1.2.4.3. Users shall be provided with filtered results which are ordered based on user's preferences specified on their profile page when they search for foods.
      * 1.2.4.4. Users shall be able to turn their preferences off when they search. 
      * 1.2.4.5. Users shall be able to change their preferences temporarily when they search.
