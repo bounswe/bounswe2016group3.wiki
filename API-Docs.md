@@ -31,6 +31,11 @@ Only posted to the login call.
 
 {"email": String, "password": String}
 
+## Answer Credentials
+Only posted to the reset password call
+
+{"answer": String, "userId": Integer}
+
 # Endpoints
 All endpoints start with /api/. POST calls that take an input require their input to be in the request body.
 
@@ -73,6 +78,12 @@ Requires authorization. Checks if the logged in user is an admin, if it is, bans
 
 Takes and Returns: Nothing
 
+## Reset Password
+
+Takes: Answer Credentials
+
+Uses the same hashing mechanism as the password system. If the given secret answer matches the one provided by the user, a random password is generated, the user's password is set to that, and a mail containing the new password is sent to the user.
+
 ## Login
 POST /api/session/login
 
@@ -84,7 +95,8 @@ POST /api/session/logout
 
 Returns an empty response if the given access token is valid, and then deletes it. Returns a not authorized response if the given token is invalid.
 
-##Show current user
+## Show current user
 GET /api/session/currentUser
 
 Returns the User object referenced by the current Access Token if it is valid. Can be used at startup to check if the token is valid.
+
