@@ -15,9 +15,17 @@ On this page, user can find recommended food servers/meals based on his/her hist
 
 * If user clicks the type of the food at "What you are looking for?" part, recommended food servers and meals will be changed based on the chosen type of food.
 
-## Food Server Profile
-<img src=https://www.dropbox.com/s/v8gvr6brz5jbh2m/Screenshot%20%28113%29.png?raw=1 width="800">
-<img src=https://www.dropbox.com/s/w7bi1kuzxrrzytg/Screenshot%20%28114%29.png?raw=1 width="800">
+## Advanced Search
+
+<img src=https://dl.dropboxusercontent.com/u/37014449/websearch.png?raw=1 width="800">
+
+## View Meal
+
+![](http://i.hizliresim.com/PkNndv.png)
+
+* User can check-eat with his/her friends by clicking "Check-Eat" button.
+* User can rate the food by choosing the number of stars.
+* User can save the comment for a food by clicking "Save" button. 
 
 ## User Profile
 ![](http://i.hizliresim.com/m6p4bV.png)
@@ -35,14 +43,6 @@ On this page, user can find recommended food servers/meals based on his/her hist
 * If user clicks the plus icon, he/she can add the ingredient item to includes/excludes. 
 * If user clicks cross icon of related ingredient, he/she will remove related ingredient from includes/excludes.
 
-## View Meal
-
-![](http://i.hizliresim.com/PkNndv.png)
-
-* User can check-eat with his/her friends by clicking "Check-Eat" button.
-* User can rate the food by choosing the number of stars.
-* User can save the comment for a food by clicking "Save" button. 
-
 ## Personal Log
 
 User can see daily personal food log on this page.
@@ -55,9 +55,9 @@ User can see daily personal food log on this page.
 
 * User can edit his/her diet by checking the diets he follows.
 
-## Advanced Search
-
-<img src=https://dl.dropboxusercontent.com/u/37014449/websearch.png?raw=1 width="800">
+## Food Server Profile
+<img src=https://www.dropbox.com/s/v8gvr6brz5jbh2m/Screenshot%20%28113%29.png?raw=1 width="800">
+<img src=https://www.dropbox.com/s/w7bi1kuzxrrzytg/Screenshot%20%28114%29.png?raw=1 width="800">
 
 ## Add Meal
 
