@@ -96,7 +96,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 1.2.3.5. Users shall be able to tag following users to show who they are eating with.
      * 1.2.3.6. Users shall be able to report food servers.
      * 1.2.3.7. Users shall be able to block another users.
-     * 1.2.3.8. Users shall be able to see recommended restaurants based on user's preferences and monthly check-eats on their home page.
+     * 1.2.3.8. Users shall be able to see recommended food servers based on user's preferences and monthly check-eats on their home page.
      * 1.2.3.9. Users shall be able to see recommended meals based on user's preferences and monthly check-eats on their home page.
      * 1.2.3.10. Users shall tag meals, recipes and special diets semantically.
      * 1.2.3.11. Users shall be able to "check-eat" which adds the meal as a consumed meal. 
@@ -151,10 +151,10 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.26. The system should provide users to be able to construct relationship among between semantic tags.
      * 2.1.27. The system shall let food servers add a meal picture with maximum size of 5 MBs.
      * 2.1.28. The system shall update recommended meals for each user weekly based on their monthly check-eats.
-     * 2.1.29. The system shall update recommended restaurants for each user weekly based on their monthly check-eats.
+     * 2.1.29. The system shall update recommended food servers for each user weekly based on their monthly check-eats.
      * 2.1.30. The system shall be determine top meals that food servers receive with combinations of check-eats and weekly ratings.
      * 2.1.31. The system shall update analysis that food servers receive on every Monday.
-     * 2.1.32. The system shall update recommended restaurants and meals that users receive on every Monday.
+     * 2.1.32. The system shall update recommended food servers and meals that users receive on every Monday.
 
   * **2.2. Nonfunctional Requirements**
     * **2.2.1. Flexibility**
