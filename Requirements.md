@@ -152,7 +152,7 @@ This document shows the requirements of 'Know What You Eat' project with glossar
      * 2.1.27. The system shall let food servers add a meal picture with maximum size of 5 MBs.
      * 2.1.28. The system shall update recommended meals for each user weekly based on their monthly check-eats.
      * 2.1.29. The system shall update recommended restaurants for each user weekly based on their monthly check-eats.
-     * 2.1.30. The system shall be determine top meals that food servers receive with weight 0.6(# of check-eats)+0.4(weekly ratings).
+     * 2.1.30. The system shall be determine top meals that food servers receive with combinations of check-eats and weekly ratings.
      * 2.1.31. The system shall update analysis that food servers receive on every Monday.
      * 2.1.32. The system shall update recommended restaurants and meals that users receive on every Monday.
 
