@@ -36,6 +36,11 @@ Only posted to the reset password call
 
 {"answer": String, "userId": Integer}
 
+## Follow
+Only returned by follow user endpoint, never needs to be posted
+
+{"followerId": Integer, "followeeId": Integer}
+
 # Endpoints
 All endpoints start with /api/. POST calls that take an input require their input to be in the request body.
 
