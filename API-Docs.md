@@ -81,7 +81,29 @@ POST /api/user/ban/:id
 
 Requires authorization. Checks if the logged in user is an admin, if it is, bans the user with the given id.
 
-Takes and Returns: Nothing
+Takes and returns nothing
+
+## Follow user
+POST api/user/follow/:id
+
+Requires Authorization. Follows the user with the given id if that is possible.
+
+Returns: A Follow object
+
+## Unfollow user
+POST api/user/follow/:id
+
+Requires Authorization. Unfollows the user with the given id if that is possible. Takes and returns nothing
+
+## Get Followers
+GET api/user/followers/:id
+
+Returns a list of users who follow the user with the given id.
+
+## Get Following
+GET api/user/following/:id
+
+Returns a list of users who are followed by te user with the given id.
 
 ## Reset Password
 
