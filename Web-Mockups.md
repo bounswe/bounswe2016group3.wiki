@@ -21,7 +21,7 @@ On this page, user can find recommended food servers/meals based on his/her hist
 
 ## View Meal
 
-![](http://i.hizliresim.com/PkNndv.png)
+![](http://i.hizliresim.com/40oqvL.png)
 
 * User can check-eat with his/her friends by clicking "Check-Eat" button.
 * User can rate the food by choosing the number of stars.
