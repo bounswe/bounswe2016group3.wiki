@@ -17,7 +17,7 @@ On this page, user can find recommended food servers/meals based on his/her hist
 
 ## Advanced Search
 
-<img src=https://dl.dropboxusercontent.com/u/37014449/websearch.png?raw=1 width="800">
+<img src=https://www.dropbox.com/s/h65cyvvzv1aej44/Checkout.png?raw=1 width="800">
 
 ## View Meal
 
