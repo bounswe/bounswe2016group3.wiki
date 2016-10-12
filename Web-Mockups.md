@@ -61,4 +61,4 @@ User can see daily personal food log on this page.
 
 ## Add Meal
 
-![Add Meal](https://www.dropbox.com/s/j2o3eyqo7ws479t/Screenshot%20from%202016-04-06%2013%3A40%3A14.png?raw=1)
+![Add Meal](https://www.dropbox.com/s/5hekh85hm3wnilj/Screenshot%20from%202016-10-12%2018-02-20.png?raw=1)
