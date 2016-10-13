@@ -8,9 +8,10 @@ When regular user login/sign up, he/she is directed to the **Regular User Profil
 
 * When user clicks "Preferences" button, the page will be navigated to **Preferences Page** to see/edit his included/excluded ingredient preferences.
 * When user clicks "Includes" button, he/she can see the included ingredient items.
-* If user clicks "Excludes" button, he/she can see the excluded ingredient items.
-* If user clicks "Log" button, the page will be navigated to **Personal Log Page**.
-* If user clicks "Diet" button, the page will be navigated to **Edit Diet Page**.
+* When user clicks "Excludes" button, he/she can see the excluded ingredient items.
+* When user clicks "Log" button, the page will be navigated to **Personal Log Page**.
+* When user clicks "Diet" button, the page will be navigated to **Edit Diet Page**.
+* After user finishes editing his/her profile page, he/she can click to website logo to go to **Regular User Home Page**. 
 
 ## Preferences Page
 
@@ -31,7 +32,7 @@ User can see daily personal food log on this page.
 
 * User can edit his/her diet by checking the diets he follows.
 
-## User Home Page
+## Regular User Home Page
 On this page, user can find recommended food servers/meals based on his/her history and preferences. Also user can choose the type of the food he/she is looking for at home page.
 
 <img src=https://www.dropbox.com/s/5yskobuoal69ozv/Screenshot%20%28111%29.png?raw=1 width="800">
