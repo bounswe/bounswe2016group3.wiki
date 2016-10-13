@@ -57,7 +57,12 @@
 * [Meeting15-07/10/16 (Android Meeting)](Meeting15)
 
 #Milestones: #
+        Spring Semester
 * [Milestone-1 Report](Milestone-1 Report)
+
+        Fall Semester
+* [Milestone-1 Report](Milestone-2 Report)
+
 
 #Group Works: #
 * [03.02.16 Lecture Group Work](03.02.16-Lecture-Group-Work)
