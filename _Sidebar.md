@@ -55,7 +55,7 @@
 * [Meeting13-06/10/16 (Customer Meeting)](Meeting13)
 * [Meeting14-07/10/16](Meeting14)
 * [Meeting15-07/10/16 (Android Meeting)](Meeting15)
-* [Costumer Meeting Film ](For Educational Purpose only!)
+* [Costumer Meeting Film (For Educational Purpose only!)]
 
 #Milestones: #
         Spring Semester
