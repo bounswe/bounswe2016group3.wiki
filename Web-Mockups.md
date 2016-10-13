@@ -1,4 +1,4 @@
-## Login/Sign up
+## Login/Sign Up Page
 ![](http://i.hizliresim.com/rED0k3.png)
 
 When regular user login/sign up, he/she is directed to the **Regular User Profile Page** to edit his/her profile page.
