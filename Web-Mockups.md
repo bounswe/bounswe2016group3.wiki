@@ -31,7 +31,7 @@ User can see daily personal food log on this page.
 
 <img src=https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1 width="800">
 
-* User can edit his/her diet by checking/ the diets he follows.
+User can edit his/her diet by checking/unchecking the diets he/she follows.
 
 ## Regular User Home Page
 On this page, user can find recommended food servers/meals based on his/her history and preferences. Also user can choose the type of the food he/she is looking for at home page.
