@@ -6,11 +6,30 @@ When regular user login/sign up, he/she is directed to the **Regular User Profil
 ## Regular User Profile Page
 ![](http://i.hizliresim.com/m6p4bV.png)
 
-* If user clicks "Preferences" button, the page will be navigated to **Edit Preferences** page.
-* If user clicks "Includes", he/she can see the included ingredient items.
-* If user clicks "Excludes", he/she can see the excluded ingredient items.
-* If user clicks "Log" button, the page will be navigated to **Personal Log** page.
-* If user clicks "Diet" button, the page will be navigated to **Edit Diet** page.
+* When user clicks "Preferences" button, the page will be navigated to **Preferences Page** to see/edit his included/excluded ingredient preferences.
+* When user clicks "Includes" button, he/she can see the included ingredient items.
+* If user clicks "Excludes" button, he/she can see the excluded ingredient items.
+* If user clicks "Log" button, the page will be navigated to **Personal Log Page**.
+* If user clicks "Diet" button, the page will be navigated to **Edit Diet Page**.
+
+## Preferences Page
+
+<img src=https://www.dropbox.com/s/ob8ti7nvszgupka/Edit-Preferences-Web.png?raw=1 width="800">
+
+* If user clicks the plus icon, he/she can add the ingredient item to includes/excludes. 
+* If user clicks cross icon of related ingredient, he/she will remove related ingredient from includes/excludes.
+
+## Personal Log Page
+
+User can see daily personal food log on this page.
+
+<img src=https://www.dropbox.com/s/hjul2rj5vnrfqid/Personal%20Log.png?raw=1 width="800">
+
+## Edit Diet
+
+<img src=https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1 width="800">
+
+* User can edit his/her diet by checking the diets he follows.
 
 ## User Home Page
 On this page, user can find recommended food servers/meals based on his/her history and preferences. Also user can choose the type of the food he/she is looking for at home page.
@@ -35,25 +54,6 @@ On this page, user can find recommended food servers/meals based on his/her hist
 * User can check-eat with his/her friends by clicking "Check-Eat" button.
 * User can rate the food by choosing the number of stars.
 * User can save the comment for a food by clicking "Save" button. 
-
-## Edit Preferences
-
-<img src=https://www.dropbox.com/s/ob8ti7nvszgupka/Edit-Preferences-Web.png?raw=1 width="800">
-
-* If user clicks the plus icon, he/she can add the ingredient item to includes/excludes. 
-* If user clicks cross icon of related ingredient, he/she will remove related ingredient from includes/excludes.
-
-## Personal Log
-
-User can see daily personal food log on this page.
-
-<img src=https://www.dropbox.com/s/hjul2rj5vnrfqid/Personal%20Log.png?raw=1 width="800">
-
-## Edit Diet
-
-<img src=https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1 width="800">
-
-* User can edit his/her diet by checking the diets he follows.
 
 ## Food Server Profile
 <img src=https://www.dropbox.com/s/v8gvr6brz5jbh2m/Screenshot%20%28113%29.png?raw=1 width="800">
