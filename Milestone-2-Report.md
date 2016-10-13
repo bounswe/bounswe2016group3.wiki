@@ -15,3 +15,23 @@ On this milestone, we have completed reviewing our requirements and mockups.  Ev
 ##### Updates on requirements
 
 Requirements updated.  There are some changes and additions.  Food servers’ and individual users’ analyse and recommendation receive frequency set.  Besides there are obligations for adding meal for food servers now.
+
+### Assessment of Milestone
+
+#### Team Process Management
+
+We shared the tasks between team members according to their desires and personal skills so every team member contributed
+to presentation fairly.
+
+#####Task Distribution
+* Behiye Avcı: Presenting Mockups Part
+* Noor Ahmed: Reviewing Mockups
+* Safa Andaç: Reviewing Mockups
+* Harun Acar: Reviewing Requirements
+* Arda Çınar: Presenting Amazon & Technologies Part
+* Sinem Dalkılıç: Presenting Lessons Learned Part
+* Ekrem Öztürk: Presenting Description of Project and Reviewing Requirements
+* Muharrem Yeşilyurt: Reviewing Mockups   
+
+
+
