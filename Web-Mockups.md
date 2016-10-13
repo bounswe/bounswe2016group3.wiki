@@ -18,6 +18,8 @@ After user finishes editing his/her profile page, he/she can click to website lo
 
 <img src=https://www.dropbox.com/s/ob8ti7nvszgupka/Edit-Preferences-Web.png?raw=1 width="800">
 
+User can see/edit his/her preferences on this page.
+
 * If user clicks the plus icon, he/she can add the ingredient item to includes/excludes. 
 * If user clicks cross icon of related ingredient, he/she will remove related ingredient from includes/excludes.
 
@@ -27,7 +29,7 @@ After user finishes editing his/her profile page, he/she can click to website lo
 
 User can see daily personal food log on this page.
 
-## Edit Diet
+## Diet
 
 <img src=https://www.dropbox.com/s/wxn1lh3e6qzcsmz/Edit%20Diets.png?raw=1 width="800">
 
