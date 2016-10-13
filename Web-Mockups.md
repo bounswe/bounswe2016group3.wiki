@@ -11,7 +11,7 @@ When regular user login/sign up, he/she is directed to the **Regular User Profil
 * When user clicks "Excludes" button, he/she can see the excluded ingredient items.
 * When user clicks "Log" button, the page will be navigated to **Personal Log Page**.
 * When user clicks "Diet" button, the page will be navigated to **Edit Diet Page**.
-* After user finishes editing his/her profile page, he/she can click to website logo to go to **Regular User Home Page**. 
+After user finishes editing his/her profile page, he/she can click to website logo to go to **Regular User Home Page**. 
 
 ## Preferences Page
 
