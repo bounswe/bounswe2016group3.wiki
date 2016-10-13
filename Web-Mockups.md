@@ -1,7 +1,16 @@
 ## Login/Sign up
 ![](http://i.hizliresim.com/rED0k3.png)
 
-When user login/sign up, he/she is directed to the **User Home Page**.
+When regular user login/sign up, he/she is directed to the **Regular User Profile Page** to edit his/her profile page.
+
+## Regular User Profile Page
+![](http://i.hizliresim.com/m6p4bV.png)
+
+* If user clicks "Preferences" button, the page will be navigated to **Edit Preferences** page.
+* If user clicks "Includes", he/she can see the included ingredient items.
+* If user clicks "Excludes", he/she can see the excluded ingredient items.
+* If user clicks "Log" button, the page will be navigated to **Personal Log** page.
+* If user clicks "Diet" button, the page will be navigated to **Edit Diet** page.
 
 ## User Home Page
 On this page, user can find recommended food servers/meals based on his/her history and preferences. Also user can choose the type of the food he/she is looking for at home page.
@@ -26,15 +35,6 @@ On this page, user can find recommended food servers/meals based on his/her hist
 * User can check-eat with his/her friends by clicking "Check-Eat" button.
 * User can rate the food by choosing the number of stars.
 * User can save the comment for a food by clicking "Save" button. 
-
-## User Profile
-![](http://i.hizliresim.com/m6p4bV.png)
-
-* If user clicks "Preferences" button, the page will be navigated to **Edit Preferences** page.
-* If user clicks "Includes", he/she can see the included ingredient items.
-* If user clicks "Excludes", he/she can see the excluded ingredient items.
-* If user clicks "Log" button, the page will be navigated to **Personal Log** page.
-* If user clicks "Diet" button, the page will be navigated to **Edit Diet** page.
 
 ## Edit Preferences
 
