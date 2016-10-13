@@ -23,9 +23,9 @@ After user finishes editing his/her profile page, he/she can click to website lo
 
 ## Personal Log Page
 
-User can see daily personal food log on this page.
-
 <img src=https://www.dropbox.com/s/hjul2rj5vnrfqid/Personal%20Log.png?raw=1 width="800">
+
+User can see daily personal food log on this page.
 
 ## Edit Diet
 
