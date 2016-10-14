@@ -47,8 +47,12 @@ Firstly, there are some problems regarding our planning about implementation of 
 to continue with React+Redux but then as Frontend group we decided to change it to Html+Css+JS.
 But now it seems that we return back to start and continue with React+Redux.
 To be honest i don't know what will happen next week regarding our decision and it may change again.
+I think to solve this issue we have to meet the Back-end team and decide with them together.
+We are going to have a Hangout meeting today (13/10/2016) with Back-end team.
 
 Moreover , we will have some changes in terms of our planning for next milestone scheduled to be next week.
+
+
 
 Secondly, according to our customer presentation with Mockups, we should be more specific and add more detail in daily macro-micro information.
 
