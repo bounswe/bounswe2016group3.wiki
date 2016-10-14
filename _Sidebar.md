@@ -61,7 +61,7 @@
 * [Milestone-1 Report](Milestone-1 Report)
 
         Fall Semester
-* [Milestone-1 Report](Milestone 1 Report)
+* [Milestone-1 Report](Milestone-2 Report)
 
 
 #Group Works: #
