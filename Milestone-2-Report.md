@@ -10,7 +10,17 @@ Noor Ahmad, Safa Andaç, Behiye Avcı, Sinem Dalkılıç, Ekrem Öztürk, Arda �
 
 On this milestone, we have completed reviewing our requirements and mockups.  Everything is ready for implementation except ‘daily nutrition analysis’ which we are still discussing.  We have a trivial sign up/log in system.  From now on we can focus on building specific things to our software.
 
+### Major work associated with milestone
+
+* Reviewing and editing mockups
+* Reviewing the plan 
+* Deciding which technologies we will use
+* Finalize requirements
+
 ### Deliverables of the milestone
+
+* Mockups for everypage
+* Customer Meeting presentation
 
 ##### Updates on requirements
 
