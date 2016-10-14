@@ -2,7 +2,7 @@ Welcome to the bounswe2016group3 wiki!
 
 #### Milestones
 
-[Milestone 1 Report](https://github.com/bounswe/bounswe2016group3/wiki/Milestone-1%20Report)
+[Customer Milestone #1](Milestone 2 Report)
 
 #### What We Did Since Last Milestone
 ###### Server Main Page
