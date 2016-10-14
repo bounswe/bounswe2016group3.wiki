@@ -70,9 +70,10 @@ Moreover , we will have some changes in terms of our planning for next milestone
 Secondly, according to our customer presentation with Mockups, we should be more specific and add more detail in daily macro-micro information.
 
 ####Brief description of next milestone
-*Name: Milestone #2
-*Date: 28th Oct 2016
-*Objective :
+
+* Name: Milestone #2   
+* Date: 28th Oct 2016   
+* Objective :   
  -Implement login and signup systems and design the web-pages according to mockups
  -Implement user and food server profile page.
  -Implement add-food system completely including tagging system.
