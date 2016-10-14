@@ -74,10 +74,10 @@ Secondly, according to our customer presentation with Mockups, we should be more
 * Name: Milestone #2   
 * Date: 28th Oct 2016   
 * Objective :   
- -Implement login and signup systems and design the web-pages according to mockups
- -Implement user and food server profile page.
- -Implement add-food system completely including tagging system.
- -Implement check-eat systems. 
- -Show a demo to customer and collect feedback about the project up to this milestone.
+ -Implement login and signup systems and design the web-pages according to mockups   
+ -Implement user and food server profile page.   
+ -Implement add-food system completely including tagging system.   
+ -Implement check-eat systems.    
+ -Show a demo to customer and collect feedback about the project up to this milestone.   
 
 
