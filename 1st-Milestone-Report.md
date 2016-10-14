@@ -20,7 +20,7 @@ On this milestone, we have completed reviewing our requirements and mockups.  Ev
 ### Deliverables of the milestone
 
 * Mockups for everypage
-* Customer Meeting presentation
+* Customer Meeting [presentation](https://docs.google.com/presentation/d/1iGuLTVEOnwyUT1BDclCwvMhcHOZBc2devLN2t00v1g4/edit?usp=sharing)
 
 ##### Updates on requirements
 
