@@ -1,1 +1,1 @@
-[![Customer Video#1](https://img.youtube.com/vi/OMB1RFzcl5Q&/0.jpg)](https://www.youtube.com/watch?v=OMB1RFzcl5Q&feature=youtu.be)
+[![Customer Video#1](https://img.youtube.com/vi/OMB1RFzcl5Q/0.jpg)](https://www.youtube.com/watch?v=OMB1RFzcl5Q&feature=youtu.be)
