@@ -41,5 +41,15 @@ to presentation fairly.
 
 We have made a presentation to the customer to keep him updated and to prevent misunderstandings. We have presented our mockups which reflect our understanding of requirements and where we stand according to the plan. After the presentation, we have agreed to add macro/micro nutrient intake details in user profile. Apart from that, we have comprised on the other features of the product. 
 
+### Brief description of actions planned based on your assessments(including problems we came across)
+
+Firstly, there are some problems regarding our planning about implementation of Frontend part in our project. At the start we decided 
+to continue with React+Redux but then as Frontend group we decided to change it to Html+Css+JS.
+But now it seems that we return back to start and continue with React+Redux.
+To be honest i don't know what will happen next week regarding our decision and it may change again.
+
+Moreover , we will have some changes in terms of our planning for next milestone scheduled to be next week.
+
+Secondly, according to our customer presentation with Mockups, we should be more specific and add more detail in daily macro-micro information.
 
 
