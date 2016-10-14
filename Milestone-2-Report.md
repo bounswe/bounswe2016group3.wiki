@@ -18,6 +18,10 @@ Requirements updated.  There are some changes and additions.  Food servers’ an
 
 ### Assessment of Milestone
 
+### Execution of Plan
+
+We have finished all tasks that are stated in the plan in given time intervals. 
+
 #### Team Process Management
 
 We shared the tasks between team members according to their desires and personal skills so every team member contributed
@@ -32,6 +36,10 @@ to presentation fairly.
 * Sinem Dalkılıç: Presenting Lessons Learned Part
 * Ekrem Öztürk: Presenting Description of Project and Reviewing Requirements
 * Muharrem Yeşilyurt: Reviewing Mockups   
+
+### Alignment With Customer
+
+We have made a presentation to the customer to keep him updated and to prevent misunderstandings. We have presented our mockups which reflect our understanding of requirements and where we stand according to the plan. After the presentation, we have agreed to add macro/micro nutrient intake details in user profile. Apart from that, we have comprised on the other features of the product. 
 
 
 
