@@ -28,8 +28,8 @@ Requirements updated.  There are some changes and additions.  Food servers’ an
 
 ### Assessment of Milestone
 
-### How well the objectives were met
-* Since the first milestone includes reviewing requirements and mockups, our objectives were mostly met. Moreover, sign up and sign in parts are implemented partially. 
+#### How well the objectives were met
+* Since the first milestone includes reviewing requirements and mockups, our objectives were met. Moreover, sign up and sign in parts are implemented partially. 
 
 ### Execution of Plan
 
