@@ -24,7 +24,7 @@
     * Implementing seach page structure. 
   * **Priority-2**
     * Implementing search for user and meal. 
-  * **Priority-3** Due Date: not urgent
+  * **Priority-3**
     * Nice userface for buttons, icons, textviews etc.
 * **Muharrem**
   * **Priority-1** 
