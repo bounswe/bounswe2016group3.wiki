@@ -32,6 +32,7 @@
   * **Priority-3** Due Date: not urgent
     * Make search possible for also anonim users
     * Recommended food server and meal algorithm.
+    * Food server signup should take location.
 * **Frontend & Android**
   * Login & Signup
   * User & Food Server profile page
