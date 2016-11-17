@@ -56,7 +56,7 @@
 * [Meeting14-07/10/16](Meeting14)
 * [Customer Meeting Film-13/10/16](Meeting Film in class)
 * [Meeting15-17/11/16](Meeting15)
-* [Meeting16-17/11/16](Android Meeting)(Meeting16)
+* [Meeting16-17/11/16 (Android Meeting)](Meeting16)
 
 #Milestones: #
         Spring Semester
