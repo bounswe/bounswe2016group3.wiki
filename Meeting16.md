@@ -27,16 +27,6 @@
   * **Priority-3**
     * Nice userface for buttons, icons, textviews etc.
 * **Muharrem**
-  * **Priority-1** 
-    * Check-eat implementation in MealDetail page.
-    * Adding comment button and using server call for comment in MealDetail page.
-    * Adding calorie info in MealDetail page.
-    * Implementing seach page structure. 
-  * **Priority-2**
-    * Implementing search for user and meal. 
-  * **Priority-3**
-    * Nice userface for buttons, icons, textviews etc.
-* **Muharrem**
   * **Priority-1**
     * Implementing visiting another user's and food server's profile page.
     * Food server homepage structure implementation (Rates & Comments for meals in the menu)
