@@ -60,9 +60,9 @@ Thirdy, backend will focus on advanced search & tagging and semantic search.
 
 ####Brief description of next milestone
 
-* Name: 
-* Date:   
-* Objective :   
+* Name: Milestone-3
+* Date: 15.12.2016  
+* Objective : Implementing all requirements for frontend, backend and android  
  
 
 
