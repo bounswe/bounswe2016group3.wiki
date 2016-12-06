@@ -40,6 +40,7 @@
     * Put comments to Food Server Profile Page
     * Add two tabs to user homepage (recommended meals/recommended food servers)
     * Implement forget password
+    * Edit profile picture and bio of user
   * Bugs to Fix
     * Add scroll view to add meal page.
 * **Every Member**
