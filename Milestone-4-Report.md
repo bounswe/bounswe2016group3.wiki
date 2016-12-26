@@ -38,7 +38,7 @@ We met the customers at least once in 2 weeks and get information about how we w
 Last customer meeting which also included the final presentation of our project, was a success in terms of implementing most of requirements and plans.
 To sum up, We were good in terms of getting opinions and ideas of our customers,preparing the plans,requirements and implementing them in accordingly.
 
-Also, we were good in terms of communication with members of our team and solving the issues we face throughout the project.
+Also, we were good at communicating with members of our team and solving the issues we faced throughout the project work.
 
 
 
