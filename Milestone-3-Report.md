@@ -1,5 +1,3 @@
-### Customer Milestone #1
-
 ### 24.11.2016
 
 ### Team members (who were present):
