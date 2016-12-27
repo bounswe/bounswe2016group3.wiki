@@ -8,7 +8,7 @@ Safa Andaç, Behiye Avcı
 
 ### Objectives of Milestone
 
-Implement all the requirements for frontend, backend and android. 
+For this milestone implementing all the requirements for frontend, backend and android is the objective.  Major requirements related to this milestone are semantic tagging, advanced search, meal and restaurant recommendations. Besides, more detailed meal analyze is the improvement need to be done.
 
 ### Major work associated with milestone
 
