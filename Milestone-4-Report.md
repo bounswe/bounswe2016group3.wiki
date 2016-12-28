@@ -37,7 +37,7 @@ For this milestone implementing all the requirements for frontend, backend and a
 
 ### Execution of Plan
 
-We did necessary tasks. However, only user interfaces are implemented of some important features.
+We did necessary tasks. However, only user interfaces of some important features are implemented.
 
 #### Team Process Management
 
